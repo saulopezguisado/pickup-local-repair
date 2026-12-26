@@ -1,0 +1,6 @@
+config_id,method,seed,kind,runtime_s,threshold_s
+S10_N2000G40,S9-Recovery-Rolling,1301,runtime_above_threshold,164.36682116566226,150.0
+S10_N2000G40,S9-Recovery-Rolling,1303,runtime_above_threshold,154.45909233298153,150.0
+S10_N2000G40,S9-Recovery-Rolling,1307,runtime_above_threshold,235.59407404111695,150.0
+S10_N2000G40,S9-Recovery-Rolling,1316,runtime_above_threshold,370.9584900410846,150.0
+S10_N2000G40,S9-Recovery-Rolling,1321,runtime_above_threshold,153.26307108299807,150.0

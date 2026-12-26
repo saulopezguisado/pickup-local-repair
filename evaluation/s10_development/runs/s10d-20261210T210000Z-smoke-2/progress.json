@@ -1,0 +1,14 @@
+{
+  "completed_replications": 450,
+  "current": {
+    "config_id": "S10_CX_RHO050",
+    "seed": 1302
+  },
+  "elapsed_s": 1687.3010871661827,
+  "estimated_remaining_s": 0.0,
+  "planned_replications": 450,
+  "projected_end_utc": "2026-12-10T22:32:18Z",
+  "projection_label": "estimate from the mean measured time per completed Replication",
+  "run_id": "s10d-20261210T210000Z-smoke-2",
+  "updated_utc": "2026-12-10T22:32:18Z"
+}

@@ -1,0 +1,30 @@
+{
+  "amendment_v1_sha256": "",
+  "amendment_v2_sha256": "",
+  "code_git_commit": "",
+  "command_line": "'/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10/diagnostic.py' --run-id s10d-20261212T011000Z-diag-2",
+  "config_ids": [
+    "S10_BASE"
+  ],
+  "ended_utc": "2026-12-12T06:10:51Z",
+  "evidence_label": "development",
+  "exit_code": 0,
+  "experiment": "S10D",
+  "freeze_record_sha256": "",
+  "row_counts": {
+    "diagnostic/diag_emptied_games.csv": 445,
+    "diagnostic/diag_failures.csv": 0,
+    "diagnostic/diag_lost_games.csv": 58,
+    "diagnostic/diag_replications.csv": 20,
+    "diagnostic/diag_solves.csv": 122
+  },
+  "run_id": "s10d-20261212T011000Z-diag-2",
+  "run_type": "diagnostic",
+  "seed_list_sha256": {
+    "S10_BASE": "23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99"
+  },
+  "start_method": "spawn",
+  "started_utc": "2026-12-12T06:10:27Z",
+  "status": "complete",
+  "worker_model": "fresh_process_per_replication"
+}

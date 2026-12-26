@@ -1,0 +1,17 @@
+{
+  "acs_dataset": "2024 acs/acs5",
+  "acs_variable": "B01003_001E",
+  "acs_label": "Estimate!!Total (Total Population)",
+  "geography": "block group, San Francisco County (06075)",
+  "block_groups": 681,
+  "block_groups_with_zero_population": 5,
+  "population_total": 830235,
+  "tiger_source": "tl_2023_06_bg.shp",
+  "tiger_source_md5": "1a04b9d61dfdc04b091de2c342345c9d",
+  "join_key": "GEOID (state + county + tract + block group)",
+  "licence_tiger": "U.S. Census Bureau TIGER/Line, public domain (U.S. government work)",
+  "licence_acs": "U.S. Census Bureau ACS, public domain (U.S. government work); Census API terms apply",
+  "retrieved_utc": "2026-11-11T01:15:11+00:00",
+  "shapely_version": "2.2.0",
+  "pyshp_version": "3.1.8"
+}

@@ -1,0 +1,39 @@
+# e3_cancellation.toml — E3 cancellation (Req 13.3, 13.14)
+#
+# INPUT PARAMETERS, not results. Run B1,B2,B3,B4,Proposed at EXACTLY
+# p in {0, 0.01, 0.05, 0.10, 0.20, 0.30}, holding every other parameter at the
+# baseline values (Req 13.3). E3 runs through the Simulator so every Method sees
+# the same pre-sampled event stream per seed (Req 13.14, 12.7): simulate = true.
+#
+# ADDED 2026-11-16 (V3.A17, decision D29; Req 20.4): the three cancellation
+# recovery variants Proposed-NER, Proposed-GR and Proposed-BLR are appended to
+# [run].methods after the existing five, so E3 runs eight methods. Each variant
+# sees the same event stream as the other methods. No other value changed.
+#
+# FIXED by Req 13.3: the p sweep below.
+# FROZEN by V3.A14 (D5, D19):
+#   [sim].arrival_rate_per_min, [sim].horizon_min
+#       -> the dynamic simulation's arrival rate (lambda) and pre-kickoff
+#          horizon H in minutes. E3 varies cancellation p; the arrival process
+#          and horizon are frozen at lambda 0.0063 per min and H 180 min (D5, D19).
+
+id = "E3"
+base = "baseline"
+description = "E3 cancellation: dynamic runs at p in {0,0.01,0.05,0.10,0.20,0.30}."
+simulate = true
+
+[run]
+methods = ["B1", "B2", "B3", "B4", "Proposed", "Proposed-NER", "Proposed-GR", "Proposed-BLR"]
+n_seeds = 100                                   # D9 (approved 2026-11-10): primary comparison uses 100 seeds; seeds 1000-1029 are the pilot seeds
+
+[sim]
+# -> evaluation.simulator.SimParams (field names match exactly).
+arrival_rate_per_min = 0.0063                     # lambda = 0.0063 per min over [origin, latest kickoff): about 50 arrivals (PROTOCOL_v3 D5, D5b revised 2026-11-10)
+horizon_min = 180.0                              # H = 180 min before the earliest kickoff (run start); arrivals run from the run start to the latest kickoff (D5b, revised 2026-11-10)
+cancel_prob = 0.0                                # overridden by the sweep below
+cancel_time_dist = "uniform"
+
+[sweep]
+# Overrides sim.cancel_prob; one configuration per value (Req 13.3, FIXED).
+field = "sim.cancel_prob"
+values = [0.0, 0.01, 0.05, 0.10, 0.20, 0.30]

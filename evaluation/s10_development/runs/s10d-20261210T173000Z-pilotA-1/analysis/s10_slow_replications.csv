@@ -1,0 +1,2 @@
+config_id,method,seed,kind,runtime_s,threshold_s
+S10_N2000G40,S9-Recovery-Rolling,1316,runtime_above_threshold,212.96256424998865,150.0

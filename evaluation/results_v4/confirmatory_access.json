@@ -1,0 +1,29 @@
+{
+  "accesses": {
+    "confirmatory": {
+      "first_access_utc": "2026-12-07T06:42:54.040716+00:00",
+      "freeze_record_sha256": "241ef94757e2abddd8f1413c987de1e1794c899007f250ff6f0d7f4a16dcb6e7",
+      "seed_count": 100,
+      "seed_range": [
+        1400,
+        1499
+      ],
+      "seed_set_sha256": "893d3dc57402365e485860428754d02ffb8c02ff7e082ddeb112c8bd184b6958",
+      "study_fingerprint": "e89ba515f0280aaceaf6aeb37e74826a1249f30e2add7879e53b720cc82b6886"
+    },
+    "recovery": {
+      "first_access_utc": "2026-12-07T16:35:33.522061+00:00",
+      "freeze_record_sha256": "241ef94757e2abddd8f1413c987de1e1794c899007f250ff6f0d7f4a16dcb6e7",
+      "seed_count": 200,
+      "seed_range": [
+        1500,
+        1699
+      ],
+      "seed_set_sha256": "2018d24129d34c89c6c03c4e9159cdc2a833730bc304f04adb8f62c57485153f",
+      "study_fingerprint": "e89ba515f0280aaceaf6aeb37e74826a1249f30e2add7879e53b720cc82b6886"
+    }
+  },
+  "amendment_freeze_sha256": "1e845d5538606d678b2cb4501115ae564c741da654b1f9c46898ec3971f669e0",
+  "code_git_commit": "e85f700c9d4ae1d72020543e0ec23f576b94b6cf",
+  "freeze_record_sha256": "241ef94757e2abddd8f1413c987de1e1794c899007f250ff6f0d7f4a16dcb6e7"
+}

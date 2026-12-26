@@ -1,0 +1,6 @@
+config_id,n_total_seeds,n_raw,n_missing,n_failed,n_optimal,n_exact_reference,raw_formation_gap_nonblank,derived_gap_n_defined,derived_gap_zero_n,derived_gap_mean,derived_zero_gap_share,formula,source_csv,note
+S9D_CAND_EXACT_50x5,30,30,0,0,30,30,0,0,0,,,(Y_B5 - Y_B5) / Y_B5 where Y_B5 > 0,exact/s9d_exact_raw.csv,"B5 zero gap is a reference identity derived from Evaluator formed_count, not an observed raw formation_gap"
+S9D_CAND_EXACT_100x10,30,30,0,0,30,30,0,2,2,0.0,1.0,(Y_B5 - Y_B5) / Y_B5 where Y_B5 > 0,exact/s9d_exact_raw.csv,"B5 zero gap is a reference identity derived from Evaluator formed_count, not an observed raw formation_gap"
+S9D_CAND_EXACT_200x20,30,30,0,0,30,30,0,18,18,0.0,1.0,(Y_B5 - Y_B5) / Y_B5 where Y_B5 > 0,exact/s9d_exact_raw.csv,"B5 zero gap is a reference identity derived from Evaluator formed_count, not an observed raw formation_gap"
+S9D_CAND_EXACT_250x25,30,30,0,0,30,30,0,30,30,0.0,1.0,(Y_B5 - Y_B5) / Y_B5 where Y_B5 > 0,exact/s9d_exact_raw.csv,"B5 zero gap is a reference identity derived from Evaluator formed_count, not an observed raw formation_gap"
+S9D_CAND_EXACT_300x30,30,30,0,0,30,30,0,30,30,0.0,1.0,(Y_B5 - Y_B5) / Y_B5 where Y_B5 > 0,exact/s9d_exact_raw.csv,"B5 zero gap is a reference identity derived from Evaluator formed_count, not an observed raw formation_gap"

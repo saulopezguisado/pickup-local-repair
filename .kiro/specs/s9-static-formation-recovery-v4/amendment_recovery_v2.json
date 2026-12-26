@@ -1,0 +1,420 @@
+{
+  "amendment_type": "recovery_competitor_addendum",
+  "amendment_version": 2,
+  "status": "approved",
+  "approved_by": "Saul",
+  "approval_date": "2026-12-06",
+  "parent_amendment_path": ".kiro/specs/s9-static-formation-recovery-v4/amendment.json",
+  "parent_amendment_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "supersedes_path": ".kiro/specs/s9-static-formation-recovery-v4/amendment_recovery.json",
+  "supersedes_sha256": "14de1a3677ab93737c90291ea0b8c243319b7e228d0eff34138e46eecbb66ac2",
+  "active": true,
+  "supplement_statement": "supplements, and does not replace, amendment.json",
+  "mechanism_spec_path": "evaluation/s9_development/competitor_mechanism_spec_v2.md",
+  "mechanism_spec_sha256": "2b2681567d1e5181b87d12089f25750557cb8647a1618f0299a2cafe3697d620",
+  "source_register_path": "evaluation/s9_development/competitor_source_register.csv",
+  "source_register_sha256": "532cc833ea46c09fd188e518d87f66601ac90eaccffb320e1daf30b7f7bd3295",
+  "competitor_methods": [
+    {
+      "development_method_id": "S9D-Recovery-LQ-Greedy",
+      "final_method_id": "S9-Recovery-LQ-Greedy",
+      "mechanism_class": "LQ-Greedy",
+      "development_time_zero_method_id": "S9-V4-LS",
+      "development_time_zero_static_target": "s9_v4_local_search:match",
+      "final_time_zero_static_id": "S9-Static-Main",
+      "development_selection_record_path": "evaluation/s9_development/candidate_selection_freeze_20261204T014526Z.json",
+      "development_selection_record_sha256": "fa44b823c6bbaa2b2aa460003dc4ea7e00dd08a8cc76a1d1f8c6d55f391b8738",
+      "direct_effect": "BaselineHandler(B3)",
+      "method_role": "mechanism_competitor",
+      "time_zero_rule": "Same selected static time-zero assignment as the main recovery id of the run: S9-Recovery-Main in final runs, S9D-Recovery-Main in development runs. A competitor-specific static target is forbidden.",
+      "kickoff_frozen_rule": "A game is frozen at an event when kickoff_s <= event.time_s. Frozen pairs are restored exactly after the direct effect and after repair; frozen games are never targets, sources, donors, or reoptimization choices.",
+      "feasibility_rule": "Every published assignment is eligible, capacity-feasible, duplicate-free, and overlap-feasible; any Evaluator violation aborts the run; frozen-game-aware replay must reproduce the final assignment.",
+      "donor_rule": "Any removal of a player from a Formed_Game other than the cancelling player is a donor move; the donor must stay at or above L_j. Formed_Game is judged at move time, after the event's B3 direct effect: a game the direct effect already left below L_j is the unformed source, not a protected donor, and is recorded with donor_formed_after_direct=false; a game still at or above L_j after the direct effect must end the event at or above L_j.",
+      "runtime_timeout_rule": "End-to-end runtime_s per replication; inherited 300 s worker timeout from fresh single-replication workers; timeouts and worker errors follow R13.7 and the D38 consecutive-failure stop at 20; a failed or timed-out replication has no raw row and counts against the planned-denominator gate; no imputation.",
+      "dynamic_rule_label": "LQ_greedy",
+      "mechanism_definition": "After each event's B3 direct effect, call the extended repair_from_assignment with allowed_sources={free, unformed, surplus}, frozen_game_ids and unavailable_player_ids, then restore frozen pairs and verify. Unchanged B3-repair target order, (edge_cost, player_id) candidate order, source preference, tentative fill and reverse-order rollback. Repeat until no target can be filled; a fill commits only if the target reaches L_j.",
+      "arrival_behavior": "B3 direct effect places the arriving player, then run the repair.",
+      "cancellation_behavior": "B3 direct effect removes the cancelling player's pairs and marks the player ineligible, then run the repair.",
+      "objective": "None beyond the greedy order; scored by the unchanged Evaluator static objective. No beam, no quality exchange, no CP-SAT, no randomness.",
+      "parameters": {},
+      "parameter_selection_grid": null,
+      "donor_audit": "applicable",
+      "required_regression_tests": [
+        "test_lq_greedy_deterministic",
+        "test_lq_greedy_feasible_on_fixtures",
+        "test_lq_greedy_frozen_pairs_preserved",
+        "test_lq_greedy_donor_never_below_L",
+        "test_lq_greedy_unavailable_players_not_moved",
+        "test_lq_greedy_failed_fill_rolls_back_state_keeps_audit",
+        "test_repair_from_assignment_defaults_backward_compatible"
+      ]
+    },
+    {
+      "development_method_id": "S9D-Recovery-CPSAT",
+      "final_method_id": "S9-Recovery-CPSAT",
+      "mechanism_class": "CPSAT",
+      "development_time_zero_method_id": "S9-V4-LS",
+      "development_time_zero_static_target": "s9_v4_local_search:match",
+      "final_time_zero_static_id": "S9-Static-Main",
+      "development_selection_record_path": "evaluation/s9_development/candidate_selection_freeze_20261204T014526Z.json",
+      "development_selection_record_sha256": "fa44b823c6bbaa2b2aa460003dc4ea7e00dd08a8cc76a1d1f8c6d55f391b8738",
+      "direct_effect": "BaselineHandler(B3)",
+      "method_role": "mechanism_competitor",
+      "time_zero_rule": "Same selected static time-zero assignment as the main recovery id of the run: S9-Recovery-Main in final runs, S9D-Recovery-Main in development runs. A competitor-specific static target is forbidden.",
+      "kickoff_frozen_rule": "A game is frozen at an event when kickoff_s <= event.time_s. Frozen pairs are restored exactly after the direct effect and after repair; frozen games are never targets, sources, donors, or reoptimization choices.",
+      "feasibility_rule": "Every published assignment is eligible, capacity-feasible, duplicate-free, and overlap-feasible; any Evaluator violation aborts the run; frozen-game-aware replay must reproduce the final assignment.",
+      "donor_rule": "Any removal of a player from a Formed_Game other than the cancelling player is a donor move; the donor must stay at or above L_j. Formed_Game is judged at move time, after the event's B3 direct effect: a game the direct effect already left below L_j is the unformed source, not a protected donor, and is recorded with donor_formed_after_direct=false; a game still at or above L_j after the direct effect must end the event at or above L_j.",
+      "runtime_timeout_rule": "End-to-end runtime_s per replication; inherited 300 s worker timeout from fresh single-replication workers; timeouts and worker errors follow R13.7 and the D38 consecutive-failure stop at 20; a failed or timed-out replication has no raw row and counts against the planned-denominator gate; no imputation.",
+      "dynamic_rule_label": "CPSAT_global",
+      "mechanism_definition": "B3 direct effect, then one global CP-SAT reoptimization of the post-direct-effect state on each cancellation. Built on _B5Model(reduced_inst, reduced_graph) from b5_exact.py without editing it; reduced working Instance and EligibilityGraph built per solve. Formed fixed game: x fixed to post-direct-effect values and y=1. Unformed fixed game with no raw pairs: y=0 and x=0. Unformed fixed game with raw pairs below L: excluded from the model, pairs on it restored verbatim after the solve, and each holder has x = 0 on every game that overlaps the excluded game (engine Overlapping_Games definition, graph.overlap_pairs); the holder's x on every other non-fixed game is free. Players unavailable (ineligible or arrival_s > t) fixed to 0 on non-frozen games. Donor protection: every non-fixed game formed after the direct effect keeps sum(x) >= L_j.",
+      "arrival_behavior": "B3 direct effect only; no solve.",
+      "cancellation_behavior": "B3 direct effect, then one global reoptimization.",
+      "objective": "Unchanged static lexicographic objective (maximize formed count, then quality) via Config.encoding; no churn term, no arrival term, no change to cost_scale.",
+      "parameters": {
+        "parent_config_path": "evaluation/configs/baseline.toml",
+        "parent_config_sha256": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+        "cpsat_max_time_s": 60.0,
+        "cpsat_max_deterministic_time": 30.0,
+        "cpsat_num_workers": 1,
+        "cpsat_interleave_search": false,
+        "cost_scale": 10000,
+        "encoding": "two-stage",
+        "solver_seed_behavior": "params.random_seed = int(config.seed) as in b5_exact.py",
+        "independently_tuned_solver_limit": false
+      },
+      "parameter_selection_grid": null,
+      "donor_audit": "applicable",
+      "benchmark_only": true,
+      "status_handling": "OPTIMAL applies the solution as exact; FEASIBLE applies it as non_exact; INFEASIBLE, UNKNOWN, MODEL_INVALID or a construction error leaves the assignment unchanged, writes solver_failed, and excludes the replication from raw aggregates. Every solve writes a solver-trace row returned in the picklable worker result.",
+      "required_regression_tests": [
+        "test_cpsat_deterministic_fixed_seed",
+        "test_cpsat_feasible_on_fixtures",
+        "test_cpsat_frozen_pairs_unchanged",
+        "test_cpsat_donor_protection_constraint_holds",
+        "test_cpsat_unformed_fixed_game_excluded_model_conflict_free",
+        "test_cpsat_unavailable_player_not_readded",
+        "test_cpsat_status_optimal_feasible_failed_mapping",
+        "test_multi_solve_status_aggregation",
+        "test_cpsat_solver_trace_returned_from_worker",
+        "test_cpsat_arrival_makes_no_solve",
+        "test_cpsat_does_not_edit_b5_module",
+        "test_holder_rule_blocks_only_overlapping_games",
+        "test_cpsat_holder_keeps_excluded_pair_and_dissolves_unfillable_game",
+        "test_v1_holder_rule_is_infeasible_on_the_same_state",
+        "test_holder_rule_frozen_pairs_and_determinism",
+        "test_all_60_captured_rolling_infeasible_cases_now_feasible"
+      ]
+    },
+    {
+      "development_method_id": "S9D-Recovery-Rolling",
+      "final_method_id": "S9-Recovery-Rolling",
+      "mechanism_class": "Rolling",
+      "development_time_zero_method_id": "S9-V4-LS",
+      "development_time_zero_static_target": "s9_v4_local_search:match",
+      "final_time_zero_static_id": "S9-Static-Main",
+      "development_selection_record_path": "evaluation/s9_development/candidate_selection_freeze_20261204T014526Z.json",
+      "development_selection_record_sha256": "fa44b823c6bbaa2b2aa460003dc4ea7e00dd08a8cc76a1d1f8c6d55f391b8738",
+      "direct_effect": "BaselineHandler(B3)",
+      "method_role": "mechanism_competitor",
+      "time_zero_rule": "Same selected static time-zero assignment as the main recovery id of the run: S9-Recovery-Main in final runs, S9D-Recovery-Main in development runs. A competitor-specific static target is forbidden.",
+      "kickoff_frozen_rule": "A game is frozen at an event when kickoff_s <= event.time_s. Frozen pairs are restored exactly after the direct effect and after repair; frozen games are never targets, sources, donors, or reoptimization choices.",
+      "feasibility_rule": "Every published assignment is eligible, capacity-feasible, duplicate-free, and overlap-feasible; any Evaluator violation aborts the run; frozen-game-aware replay must reproduce the final assignment.",
+      "donor_rule": "Any removal of a player from a Formed_Game other than the cancelling player is a donor move; the donor must stay at or above L_j. Formed_Game is judged at move time, after the event's B3 direct effect: a game the direct effect already left below L_j is the unformed source, not a protected donor, and is recorded with donor_formed_after_direct=false; a game still at or above L_j after the direct effect must end the event at or above L_j.",
+      "runtime_timeout_rule": "End-to-end runtime_s per replication; inherited 300 s worker timeout from fresh single-replication workers; timeouts and worker errors follow R13.7 and the D38 consecutive-failure stop at 20; a failed or timed-out replication has no raw row and counts against the planned-denominator gate; no imputation.",
+      "dynamic_rule_label": "rolling_cpsat",
+      "mechanism_definition": "B3 direct effect on every event, then a reoptimization attempt after every event (arrivals included) when last_reopt_s is None or event.time_s - last_reopt_s >= Delta. last_reopt_s starts None per replication and is updated after every attempted solve, including a failed one. Model as CPSAT plus every pair on a game with kickoff_s > event.time_s + H fixed to its post-direct-effect value. Built on _B5Model(reduced_inst, reduced_graph) from b5_exact.py without editing it; reduced working Instance and EligibilityGraph built per solve. Formed fixed game: x fixed to post-direct-effect values and y=1. Unformed fixed game with no raw pairs: y=0 and x=0. Unformed fixed game with raw pairs below L: excluded from the model, pairs on it restored verbatim after the solve, and each holder has x = 0 on every game that overlaps the excluded game (engine Overlapping_Games definition, graph.overlap_pairs); the holder's x on every other non-fixed game is free. Players unavailable (ineligible or arrival_s > t) fixed to 0 on non-frozen games. Donor protection: every non-fixed game formed after the direct effect keeps sum(x) >= L_j.",
+      "arrival_behavior": "B3 direct effect, then a Delta-gated reoptimization attempt.",
+      "cancellation_behavior": "B3 direct effect, then a Delta-gated reoptimization attempt.",
+      "objective": "Identical to CPSAT; no rolling-specific objective and no churn penalty.",
+      "parameters": {
+        "H_minutes": "selected from [30, 60, 120] on Development_Seeds; not pre-selected",
+        "Delta_minutes": "selected from [15, 30, 60] on Development_Seeds; not pre-selected",
+        "cpsat_solver_limits": "inherited from the CPSAT competitor's frozen Config values"
+      },
+      "parameter_selection_grid": {
+        "rolling_grid_method_ids": [
+          "S9D-Recovery-Rolling-H30-D15",
+          "S9D-Recovery-Rolling-H30-D30",
+          "S9D-Recovery-Rolling-H30-D60",
+          "S9D-Recovery-Rolling-H60-D15",
+          "S9D-Recovery-Rolling-H60-D30",
+          "S9D-Recovery-Rolling-H60-D60",
+          "S9D-Recovery-Rolling-H120-D15",
+          "S9D-Recovery-Rolling-H120-D30",
+          "S9D-Recovery-Rolling-H120-D60"
+        ],
+        "H_minutes": [
+          30,
+          60,
+          120
+        ],
+        "Delta_minutes": [
+          15,
+          30,
+          60
+        ]
+      },
+      "donor_audit": "applicable",
+      "status_handling": "Multi-solve raw status aggregation: all OPTIMAL gives OPTIMAL/exact; at least one FEASIBLE and none failed gives FEASIBLE/non_exact; any failed solve excludes the replication under solver_failed; no solve attempted gives blank/not_applicable; solver_bound blank for every competitor row.",
+      "required_regression_tests": [
+        "test_cpsat_deterministic_fixed_seed",
+        "test_cpsat_feasible_on_fixtures",
+        "test_cpsat_frozen_pairs_unchanged",
+        "test_cpsat_donor_protection_constraint_holds",
+        "test_cpsat_unformed_fixed_game_excluded_model_conflict_free",
+        "test_cpsat_unavailable_player_not_readded",
+        "test_cpsat_status_optimal_feasible_failed_mapping",
+        "test_multi_solve_status_aggregation",
+        "test_cpsat_solver_trace_returned_from_worker",
+        "test_rolling_trigger_first_event_and_delta_gate",
+        "test_rolling_last_reopt_updated_after_failed_solve",
+        "test_rolling_horizon_fixed_pairs_unchanged",
+        "test_rolling_grid_ids_resolve_fixed_h_delta",
+        "test_rolling_not_selected_error_for_final_id_before_selection",
+        "test_rolling_selection_tie_break_order",
+        "test_rolling_all_ineligible_stops_without_selection",
+        "test_holder_rule_blocks_only_overlapping_games",
+        "test_cpsat_holder_keeps_excluded_pair_and_dissolves_unfillable_game",
+        "test_v1_holder_rule_is_infeasible_on_the_same_state",
+        "test_holder_rule_frozen_pairs_and_determinism",
+        "test_all_60_captured_rolling_infeasible_cases_now_feasible",
+        "test_rolling_shares_the_corrected_holder_rule"
+      ]
+    }
+  ],
+  "excluded_competitor_classes": [
+    {
+      "class": "Ramjattan",
+      "status": "excluded_unverified",
+      "source_register_entry": "X01",
+      "reason": "No verifiable source identified under R15.11; no citation, id, mechanism, config entry, or family pair.",
+      "reopening_rule": "Source supplied by Saul, verified under R15, and a superseding approved addendum before any competitor development run."
+    }
+  ],
+  "development_to_final_id_map": {
+    "S9D-Recovery-Main": "S9-Recovery-Main",
+    "S9D-Recovery-no_recovery": "S9-Recovery-no_recovery",
+    "S9D-Recovery-no_arrival_repair": "S9-Recovery-no_arrival_repair",
+    "S9D-Recovery-NER": "S9-Recovery-NER",
+    "S9D-Recovery-GR": "S9-Recovery-GR",
+    "S9D-Recovery-BLR": "S9-Recovery-BLR",
+    "S9D-Recovery-LQ-Greedy": "S9-Recovery-LQ-Greedy",
+    "S9D-Recovery-CPSAT": "S9-Recovery-CPSAT",
+    "S9D-Recovery-Rolling": "S9-Recovery-Rolling"
+  },
+  "development_selection_record": {
+    "path": "evaluation/s9_development/candidate_selection_freeze_20261204T014526Z.json",
+    "sha256": "fa44b823c6bbaa2b2aa460003dc4ea7e00dd08a8cc76a1d1f8c6d55f391b8738",
+    "method_id": "S9-V4-LS",
+    "static_target": "s9_v4_local_search:match"
+  },
+  "parameter_selection": {
+    "development_method_id": "S9D-Recovery-Rolling",
+    "tuning_config_id": "S9R_TUNE_p030",
+    "tuning_config_path": "evaluation/configs/s9/s9_recovery_rolling_tuning.toml",
+    "rolling_grid_method_ids": [
+      "S9D-Recovery-Rolling-H30-D15",
+      "S9D-Recovery-Rolling-H30-D30",
+      "S9D-Recovery-Rolling-H30-D60",
+      "S9D-Recovery-Rolling-H60-D15",
+      "S9D-Recovery-Rolling-H60-D30",
+      "S9D-Recovery-Rolling-H60-D60",
+      "S9D-Recovery-Rolling-H120-D15",
+      "S9D-Recovery-Rolling-H120-D30",
+      "S9D-Recovery-Rolling-H120-D60"
+    ],
+    "development_seed_subset": "1300-1309",
+    "cancel_prob": 0.3,
+    "H_minutes": [
+      30,
+      60,
+      120
+    ],
+    "Delta_minutes": [
+      15,
+      30,
+      60
+    ],
+    "selection_metric": "mean_per_seed_recovery_rate",
+    "tie_break": [
+      "lower mean runtime_s",
+      "smaller H",
+      "smaller Delta"
+    ],
+    "eligibility_rule": "A grid point is ineligible if any replication failed or timed out on the tuning subset or if it has no defined recovery rate; ties are evaluated only among eligible points.",
+    "all_ineligible_rule": "No parameter is selected, no rolling_selection.json is written, and work stops for Saul's decision.",
+    "final_evaluation_plan": "The selected pair is evaluated without further tuning, with the full competitor set, on Development_Seeds 1300-1329 at p=0.20 and p=0.30 using S9D- ids.",
+    "module_constant_binding": {
+      "module": "engine/methods/s9_recovery_competitors.py",
+      "constants": [
+        "SELECTED_H_MINUTES",
+        "SELECTED_DELTA_MINUTES"
+      ],
+      "unselected_value": null,
+      "unselected_behavior": "RollingNotSelectedError"
+    },
+    "rolling_selection_artifact": {
+      "path": "evaluation/s9_development/rolling_selection.json",
+      "required_fields": [
+        "selected_h_minutes",
+        "selected_delta_minutes",
+        "grid_runs",
+        "tuning_config_id",
+        "tuning_config_sha256",
+        "selection_metric",
+        "tie_break",
+        "grid_eligibility",
+        "selected_constants_sha256",
+        "development_selection_record_path",
+        "development_selection_record_sha256",
+        "utc_timestamp",
+        "development_report_path"
+      ],
+      "development_report_path": "rolling_selection_report.md"
+    },
+    "full_development_requires_selection_artifact": true,
+    "pre_selection_allowed_config_ids": [
+      "S9R_TUNE_p030"
+    ]
+  },
+  "families": {
+    "S9_RECOVERY_MECHANISM": {
+      "config_id": "S9R_FINAL_p030",
+      "metric": "recovery_rate",
+      "ordered_pairs": [
+        [
+          "S9-Recovery-Main",
+          "S9-Recovery-LQ-Greedy"
+        ],
+        [
+          "S9-Recovery-Main",
+          "S9-Recovery-CPSAT"
+        ],
+        [
+          "S9-Recovery-Main",
+          "S9-Recovery-Rolling"
+        ]
+      ],
+      "pair_success_rule": "positive mean paired difference, Holm-adjusted p<0.05, and both methods pass 168/200 planned seeds",
+      "family_success_rule": "every pair satisfies the pair rule",
+      "probability": 0.3
+    },
+    "S9_RECOVERY_RUNTIME": {
+      "config_id": "S9R_FINAL_p030",
+      "metric": "runtime_s",
+      "ordered_pairs": [
+        [
+          "S9-Recovery-Main",
+          "S9-Recovery-LQ-Greedy"
+        ],
+        [
+          "S9-Recovery-Main",
+          "S9-Recovery-CPSAT"
+        ],
+        [
+          "S9-Recovery-Main",
+          "S9-Recovery-Rolling"
+        ]
+      ],
+      "pair_success_rule": "negative mean paired runtime difference, Holm-adjusted p<0.05, raw rows for both methods on all 200 planned seeds, and non-missing runtime_s on every one of those rows; failures and timeouts disclosed, no imputation",
+      "probability": 0.3
+    }
+  },
+  "recovery_config_ids": {
+    "development": [
+      "S9R_COMP_p020",
+      "S9R_COMP_p030"
+    ],
+    "rolling_tuning": [
+      "S9R_TUNE_p030"
+    ],
+    "final": [
+      "S9R_FINAL_p020",
+      "S9R_FINAL_p030"
+    ]
+  },
+  "recovery_config_sha256": {
+    "evaluation/configs/s9/s9_development_recovery_competitors.toml": "a38b23f927af950049041b0146f9cba79baaf37e29b7586a2e47b3b2cdc05706",
+    "evaluation/configs/s9/s9_recovery_rolling_tuning.toml": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+    "evaluation/configs/s9/s9_recovery_final.toml": "2d198f01fd94732ed56e61af781a6c2710d048a9cce0c5b6e906cfedfb758716"
+  },
+  "recovery_config_paths": {
+    "development": "evaluation/configs/s9/s9_development_recovery_competitors.toml",
+    "rolling_tuning": "evaluation/configs/s9/s9_recovery_rolling_tuning.toml",
+    "final": "evaluation/configs/s9/s9_recovery_final.toml"
+  },
+  "recovery_output_ids": {
+    "development": [
+      "S9R_COMP_p020",
+      "S9R_COMP_p030",
+      "S9R_TUNE_p030"
+    ],
+    "final": [
+      "S9R_FINAL_p020",
+      "S9R_FINAL_p030"
+    ]
+  },
+  "recovery_output_dirs": {
+    "development": "evaluation/s9_development",
+    "final": "evaluation/results_v4",
+    "run_layout": "<root>/<run_id>/ with sibling Manifests"
+  },
+  "analysis_version": "s9-v1",
+  "approval_note": "Approved by Saul on 2026-12-06 after he reviewed the superseding draft (draft SHA-256 65a9dca12963de89388b36b481c3a937ead57d6f0dbcc11f3446c0a697aa5250). Supersedes amendment_recovery.json (v1, SHA-256 14de1a3677ab93737c90291ea0b8c243319b7e228d0eff34138e46eecbb66ac2), which is preserved byte-identical. Immutable once approved; any change needs a superseding addendum. The only change from v1 is the holder-fixing rule of CPSAT and Rolling. H/Delta are not selected yet, no seed of 1400 or above was used, and S9R_TUNE_p030 is the only config allowed before rolling_selection.json exists.",
+  "deviation": {
+    "summary": "The v1 fixed-holder rule made every captured rolling tuning solve that excluded a sub-L fixed game infeasible. This addendum replaces that rule. Nothing else changes.",
+    "original_rule": "v1 (CPSAT and Rolling mechanism_definition): an unformed fixed game with raw pairs below L is excluded from the model, and holders have other x fixed to their post-direct-effect values. Implemented by _ReoptPlan.fixed_value, which fixed every x of a holder, including pairs on non-fixed games.",
+    "diagnostic_evidence": {
+      "tuning_config_id": "S9R_TUNE_p030",
+      "seeds": "1300-1309",
+      "failed_solves": 60,
+      "failed_solves_infeasible_with_v1_holder_fixings": 60,
+      "failed_solves_optimal_without_holder_fixings": 60,
+      "grid_points_ineligible_under_v1_eligibility_rule": 9,
+      "mechanism_finding": "In all 60 cases every holder pair on a non-fixed game below L (1 to 3 such pairs per case) was fixed to 1. The linking constraint then forces y=1 on that game, and its minimum-roster constraint cannot be met. Dropping only the holder fixings on non-fixed sub-L games gives OPTIMAL in 60 of 60. Dropping only the holder fixings on non-fixed games at or above L leaves 60 of 60 INFEASIBLE (no case had such a pair). The corrected rule gives OPTIMAL in 60 of 60.",
+      "evidence_files": {
+        "rolling_holder_diagnostic.csv": {
+          "path": "evaluation/s9_development/rolling_holder_diagnostic.csv",
+          "sha256": "7d775ec70f1e48d398d580412ba266e0bd314a81e9bb30da1d6c759f99022ddb"
+        },
+        "rolling_holder_diagnostic.py": {
+          "path": "evaluation/s9_development/rolling_holder_diagnostic.py",
+          "sha256": "acebd6491e5a509b60c188e994cf004e52d0cf766f0f2ef8f305f74e32f9908f"
+        },
+        "rolling_holder_mechanism_check.csv": {
+          "path": "evaluation/s9_development/rolling_holder_mechanism_check.csv",
+          "sha256": "4ce039caca80816d4da2338851e675b2f25f8c51e734b2f325fd41009fdee5a7"
+        },
+        "rolling_holder_mechanism_check.py": {
+          "path": "evaluation/s9_development/rolling_holder_mechanism_check.py",
+          "sha256": "dff64030f000e29093042476b7585dafefd8a1f6fe57f5f6b3ea0f42c5a5bf5f"
+        },
+        "rolling_tuning_stop_report.md": {
+          "path": "evaluation/s9_development/rolling_tuning_stop_report.md",
+          "sha256": "939a14a4df9032acbc09fc49a035917f2adbb50541cdb29a824800750b3e158a"
+        }
+      }
+    },
+    "corrected_rule": "The excluded game is still removed from the reduced model and its pairs are restored verbatim after the solve. Each holder has x = 0 on every game that overlaps the excluded game, using the engine Overlapping_Games definition (graph.overlap_pairs of the full instance graph). The holder's x on all other non-fixed games is free, so the solver may keep, move or dissolve those pairs. CPSAT and Rolling share the plan, so the correction applies to both.",
+    "unchanged": {
+      "frozen_rule": "unchanged",
+      "horizon_fixed_rule": "unchanged",
+      "unavailable_player_rule": "unchanged, with precedence over restoration",
+      "donor_protection": "unchanged",
+      "eligibility_rule": "unchanged: a grid point is ineligible if any replication failed or timed out on the tuning subset or has no defined recovery rate",
+      "grid": "unchanged: H in [30, 60, 120] and Delta in [15, 30, 60], nine ids",
+      "tuning_config": "unchanged: evaluation/configs/s9/s9_recovery_rolling_tuning.toml, same SHA-256",
+      "selection_metric_and_tie_break": "unchanged",
+      "all_ineligible_rule": "unchanged"
+    },
+    "scope_of_affected_evidence": "Only development seeds 1300-1309 under S9R_TUNE_p030 were affected. No seed of 1400 or above was used. The v1 tuning run directories are preserved unmodified and are not selection inputs under this addendum; the tuning is rerun under new run ids.",
+    "code_binding": {
+      "module": "engine/methods/s9_recovery_competitors.py",
+      "changed_symbols": [
+        "_ReoptPlan.__init__ (holder_blocked)",
+        "_ReoptPlan.fixed_value"
+      ],
+      "code_hash_note": "The addendum carries no code-hash field. Per-run method_code_sha256 values are written in each run manifest at run time and will reflect the corrected module."
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "active_recovery_addendum_sha256": "76f3faf75b8e30a60640d864846e42cc5dd93818910f70e040998a2e9a1bb190",
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "clean_tree_path_scoped_and_real_commit",
+      "evidence": {
+        "code_git_commit": "e85f700c9d4ae1d72020543e0ec23f576b94b6cf"
+      },
+      "passed": true
+    },
+    {
+      "check": "v2_hash_equals_approved_hash",
+      "evidence": {
+        "expected": "1e845d5538606d678b2cb4501115ae564c741da654b1f9c46898ec3971f669e0",
+        "v2_sha256": "1e845d5538606d678b2cb4501115ae564c741da654b1f9c46898ec3971f669e0"
+      },
+      "passed": true
+    },
+    {
+      "check": "v1_v2_ancestry",
+      "evidence": {
+        "v1_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+        "v2_parent_amendment_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92"
+      },
+      "passed": true
+    },
+    {
+      "check": "active_addendum_path_hash_and_v2_reference",
+      "evidence": {
+        "path": ".kiro/specs/s9-static-formation-recovery-v4/amendment_recovery_v2.json",
+        "sha256": "76f3faf75b8e30a60640d864846e42cc5dd93818910f70e040998a2e9a1bb190"
+      },
+      "passed": true
+    },
+    {
+      "check": "development_to_final_id_mapping",
+      "evidence": {
+        "S9D-Recovery-BLR": "S9-Recovery-BLR",
+        "S9D-Recovery-CPSAT": "S9-Recovery-CPSAT",
+        "S9D-Recovery-GR": "S9-Recovery-GR",
+        "S9D-Recovery-LQ-Greedy": "S9-Recovery-LQ-Greedy",
+        "S9D-Recovery-Main": "S9-Recovery-Main",
+        "S9D-Recovery-NER": "S9-Recovery-NER",
+        "S9D-Recovery-Rolling": "S9-Recovery-Rolling",
+        "S9D-Recovery-no_arrival_repair": "S9-Recovery-no_arrival_repair",
+        "S9D-Recovery-no_recovery": "S9-Recovery-no_recovery"
+      },
+      "passed": true
+    },
+    {
+      "check": "development_selection_record_hash",
+      "evidence": {
+        "n_development_ids_checked": 18,
+        "path": "evaluation/s9_development/candidate_selection_freeze_20261204T014526Z.json",
+        "sha256": "fa44b823c6bbaa2b2aa460003dc4ea7e00dd08a8cc76a1d1f8c6d55f391b8738"
+      },
+      "passed": true
+    },
+    {
+      "check": "rolling_selection_artifact_and_final_H_Delta",
+      "evidence": {
+        "module_constants": {
+          "SELECTED_DELTA_MINUTES": 30,
+          "SELECTED_H_MINUTES": 120
+        },
+        "path": "evaluation/s9_development/rolling_selection.json",
+        "selected_constants_sha256": "3d668937acbbb8014266506add7f59a2c813d101d66f0354cd3b661c3ee30c9b",
+        "sha256": "cba6c549f743fc9398c9d20c0ef8d17c8381471c5b9a41c761010a7a5649eb38"
+      },
+      "passed": true
+    },
+    {
+      "check": "mechanism_runtime_ordered_pairs_match_addendum",
+      "evidence": {
+        "S9_RECOVERY_MECHANISM": [
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-LQ-Greedy"
+          ],
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-CPSAT"
+          ],
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-Rolling"
+          ]
+        ],
+        "S9_RECOVERY_RUNTIME": [
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-LQ-Greedy"
+          ],
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-CPSAT"
+          ],
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-Rolling"
+          ]
+        ]
+      },
+      "passed": true
+    },
+    {
+      "check": "competitor_method_code_hashes",
+      "evidence": {
+        "competitor_module_sha256": "3c07a4747b9583f6ca6183a0f10c8cacb8defb1201a4a3c63ab4949b6ebcfde5",
+        "mismatches": {},
+        "pending_module_sha256_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "check": "final_aliases_resolve_to_selected_target",
+      "evidence": {
+        "resolved_method_id": "B3-repair",
+        "target": "engine.methods.s9_b3_repair_fallback:match"
+      },
+      "passed": true
+    },
+    {
+      "check": "no_prior_confirmatory_access",
+      "evidence": {
+        "results_dir": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/results_v4"
+      },
+      "passed": true
+    },
+    {
+      "check": "frozen_v3_digests",
+      "evidence": {
+        "allowed_changed": [
+          "evaluation/simulator.py"
+        ],
+        "baseline_path": "evaluation/s9_development/frozen_digests.json",
+        "baseline_sha256": "f9c5c10c087a264b28e6d89d55b70db002f21f996de4e44fa8a7d5f5c4da1aa1",
+        "n_files": 584
+      },
+      "passed": true
+    },
+    {
+      "check": "config_method_analysis_hashes_current",
+      "evidence": {
+        "analysis_script_hashes": 10,
+        "config_hashes": 12,
+        "method_code_hashes": 13
+      },
+      "passed": true
+    }
+  ],
+  "code_git_commit": "e85f700c9d4ae1d72020543e0ec23f576b94b6cf",
+  "v1_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "v2_sha256": "1e845d5538606d678b2cb4501115ae564c741da654b1f9c46898ec3971f669e0",
+  "verified_utc": "2026-12-07T06:12:46.715741+00:00"
+}

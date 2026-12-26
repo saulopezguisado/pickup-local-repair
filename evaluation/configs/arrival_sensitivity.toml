@@ -1,0 +1,31 @@
+# arrival_sensitivity.toml — arrival-rate sensitivity (V3.2, decision D5c, 2026-11-10)
+#
+# INPUT PARAMETERS, not results. Dynamic runs at three expected arrival counts per run:
+# 18, 50 (base), and 100. The rate is lambda = expected / (window in minutes), and the baseline
+# window (run start to latest kickoff) is about 7,980 minutes, so:
+#   18 arrivals  -> lambda ≈ 0.0023 per minute
+#   50 arrivals  -> lambda  = 0.0063 per minute (base, D5)
+#   100 arrivals -> lambda ≈ 0.0125 per minute
+# Cancellation probability is fixed at 0.10, as in E7 and gamma. Every other parameter is baseline.
+#
+# FIXED by decision D5c: the three expected counts. The rates above are derived from the baseline window.
+
+id = "E3L"
+base = "baseline"
+description = "E3 arrival-rate sensitivity: expected arrivals per run 18, 50, 100 (D5c) at cancel_prob 0.10."
+simulate = true
+
+[run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+
+[sim]
+# -> evaluation.simulator.SimParams (field names match exactly).
+arrival_rate_per_min = 0.0063                    # base value; overridden by the sweep below
+horizon_min = 180.0                              # H = 180 minutes before the earliest kickoff (run start)
+cancel_prob = 0.10                               # fixed for this sensitivity study
+cancel_time_dist = "uniform"
+
+[sweep]
+# Overrides sim.arrival_rate_per_min; one configuration per value (D5c).
+field = "sim.arrival_rate_per_min"
+values = [0.0023, 0.0063, 0.0125]

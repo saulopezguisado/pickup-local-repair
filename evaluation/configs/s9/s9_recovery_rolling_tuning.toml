@@ -1,0 +1,46 @@
+# s9_recovery_rolling_tuning.toml - rolling H/Delta grid tuning (grid only).
+#
+# The only competitor config allowed before the rolling selection.  It holds
+# exactly the nine fixed-H/Delta development grid ids, p=0.30 only, on
+# Development_Seeds 1300-1309 (the pre-registered tuning subset; the 1310-1329
+# seeds are not used to choose H/Delta).  Canonical config id S9R_TUNE_p030.
+#
+# Each grid point is run under its own run_id (task 19); this file defines the
+# grid, not the selection.  Selection metric: mean per-seed recovery rate;
+# tie-break: lower mean runtime_s, smaller H, smaller Delta.  An ineligible grid
+# point (any failure or timeout, or an undefined recovery rate) cannot be
+# selected.  No seed 1400 or above is used, and no S9-Recovery-* id appears.
+id = "S9R_TUNE_p030"
+description = "Rolling H/Delta grid at p=0.30 on seeds 1300-1309."
+base = "baseline"
+config_ids = ["S9R_TUNE_p030"]
+output_dir = "evaluation/s9_development"
+simulate = true
+[run]
+seed0 = 1300
+n_seeds = 10
+methods = [
+  "S9D-Recovery-Rolling-H30-D15",
+  "S9D-Recovery-Rolling-H30-D30",
+  "S9D-Recovery-Rolling-H30-D60",
+  "S9D-Recovery-Rolling-H60-D15",
+  "S9D-Recovery-Rolling-H60-D30",
+  "S9D-Recovery-Rolling-H60-D60",
+  "S9D-Recovery-Rolling-H120-D15",
+  "S9D-Recovery-Rolling-H120-D30",
+  "S9D-Recovery-Rolling-H120-D60"
+]
+[sim]
+# Frozen v3 dynamic context (D5/D19): lambda, horizon, uniform cancellation
+# timing, and no correlated shock.  Only cancellation probability changes
+# between the canonical cells below.
+arrival_rate_per_min = 0.0063
+horizon_min = 180.0
+cancel_prob = 0.30
+cancel_time_dist = "uniform"
+correlation_rho = 0.0
+[[cells]]
+config_id = "S9R_TUNE_p030"
+cancel_prob = 0.30
+[cells.scenario]
+name = "S9R_TUNE_p030"

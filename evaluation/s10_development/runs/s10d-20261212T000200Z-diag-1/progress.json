@@ -1,0 +1,14 @@
+{
+  "completed_replications": 20,
+  "current": {
+    "config_id": "S10_BASE",
+    "seed": 1309
+  },
+  "elapsed_s": 34.303213249891996,
+  "estimated_remaining_s": 0.0,
+  "planned_replications": 20,
+  "projected_end_utc": "2026-12-12T00:38:53Z",
+  "projection_label": "estimate from the mean measured time per completed Replication",
+  "run_id": "s10d-20261212T000200Z-diag-1",
+  "updated_utc": "2026-12-12T00:38:53Z"
+}

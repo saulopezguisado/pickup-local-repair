@@ -1,0 +1,17 @@
+item,value
+verdict,no_difference
+expected_replications,70
+s10_replications,70
+v4_replications,70
+matched_replications,70
+columns_compared,79
+compared_cells,5530
+different_cells,0
+replications_with_a_difference,0
+rows_only_in_s10,0
+rows_only_in_v4,0
+expected_rows_missing_in_s10,0
+expected_rows_missing_in_v4,0
+excluded_columns,runtime_s;graph_build_s;runtime_total_s;peak_rss_mb;handler_wall_s_mean;wallclock_utc;replication_wall_s;run_id;experiment;family_id
+excluded_reason,"Timing_Columns, and run-naming labels (run_id, experiment, family_id) that differ by design"
+v4_source,evaluation/results_v4/runs/s9c-20261207T082806Z-recovery/recovery/s9r_recovery_raw.csv

@@ -1,0 +1,14 @@
+{
+  "completed_replications": 20,
+  "current": {
+    "method": "S9-Recovery-Main",
+    "seed": 1309
+  },
+  "elapsed_s": 23.316726042423397,
+  "estimated_remaining_s": 0.0,
+  "planned_replications": 20,
+  "projected_end_utc": "2026-12-12T06:10:50Z",
+  "projection_label": "estimate from the mean measured time per completed Replication",
+  "run_id": "s10d-20261212T011000Z-diag-2",
+  "updated_utc": "2026-12-12T06:10:50Z"
+}

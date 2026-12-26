@@ -1,0 +1,193 @@
+{
+  "argv": [
+    "evaluation/s9_development/task12_fallback_checks.py",
+    "--run-id",
+    "s9d-20261204T014600Z-c12dev",
+    "--output",
+    "evaluation/s9_development/runs/s9d-20261204T014600Z-c12dev/static/s9d_fallback_checks.csv",
+    "--summary",
+    "evaluation/s9_development/runs/s9d-20261204T014600Z-c12dev/reports/fallback_determinism_hs1.json"
+  ],
+  "config": {
+    "base": "baseline",
+    "cells": [
+      {
+        "config_id": "S9D_CAND_500x10",
+        "n_games": 10,
+        "n_players": 500,
+        "scenario": {
+          "name": "S9D_CAND_500x10"
+        }
+      },
+      {
+        "config_id": "S9D_CAND_250x25",
+        "n_games": 25,
+        "n_players": 250,
+        "scenario": {
+          "name": "S9D_CAND_250x25"
+        }
+      },
+      {
+        "config_id": "S9D_CAND_EXACT_50x5",
+        "methods": [
+          "B5",
+          "S9-V4-LS",
+          "Proposed",
+          "B3-repair"
+        ],
+        "n_games": 5,
+        "n_players": 50,
+        "scenario": {
+          "name": "S9D_CAND_EXACT_50x5"
+        }
+      },
+      {
+        "config_id": "S9D_CAND_EXACT_100x10",
+        "methods": [
+          "B5",
+          "S9-V4-LS",
+          "Proposed",
+          "B3-repair"
+        ],
+        "n_games": 10,
+        "n_players": 100,
+        "scenario": {
+          "name": "S9D_CAND_EXACT_100x10"
+        }
+      },
+      {
+        "config_id": "S9D_CAND_EXACT_200x20",
+        "methods": [
+          "B5",
+          "S9-V4-LS",
+          "Proposed",
+          "B3-repair"
+        ],
+        "n_games": 20,
+        "n_players": 200,
+        "scenario": {
+          "name": "S9D_CAND_EXACT_200x20"
+        }
+      },
+      {
+        "config_id": "S9D_CAND_EXACT_250x25",
+        "methods": [
+          "B5",
+          "S9-V4-LS",
+          "Proposed",
+          "B3-repair"
+        ],
+        "n_games": 25,
+        "n_players": 250,
+        "scenario": {
+          "name": "S9D_CAND_EXACT_250x25"
+        }
+      },
+      {
+        "config_id": "S9D_CAND_EXACT_300x30",
+        "methods": [
+          "B5",
+          "S9-V4-LS",
+          "Proposed",
+          "B3-repair"
+        ],
+        "n_games": 30,
+        "n_players": 300,
+        "scenario": {
+          "name": "S9D_CAND_EXACT_300x30"
+        }
+      }
+    ],
+    "config_ids": [
+      "S9D_CAND_500x10",
+      "S9D_CAND_250x25",
+      "S9D_CAND_EXACT_50x5",
+      "S9D_CAND_EXACT_100x10",
+      "S9D_CAND_EXACT_200x20",
+      "S9D_CAND_EXACT_250x25",
+      "S9D_CAND_EXACT_300x30"
+    ],
+    "description": "Provisional V4_Local_Search development static and exact cells.",
+    "id": "S9D_candidate_development",
+    "output_dir": "evaluation/s9_development",
+    "run": {
+      "methods": [
+        "S9-V4-LS",
+        "Proposed",
+        "B3-repair"
+      ],
+      "n_seeds": 30,
+      "seed0": 1300
+    },
+    "selection_path": "candidate"
+  },
+  "derivation": "S9-B3-repair structural identity to unchanged B3-repair, Evaluator-scored equality, violations, runtime, edges",
+  "evidence_status": "development-only",
+  "git_commit": "uncommitted",
+  "grids": null,
+  "hardware": {
+    "cpu_model": "Apple M5",
+    "logical_cores": 10,
+    "machine": "arm64",
+    "physical_cores": 10,
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "ram_gb": 24.0
+  },
+  "packages": {
+    "hypothesis": "6.155.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "ortools": "9.15.6755",
+    "pandas": "3.0.3",
+    "pytest": "9.0.3",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2",
+    "statsmodels": "0.15.0"
+  },
+  "protocol_version": "2026-11-19",
+  "python": "3.13.13",
+  "region": null,
+  "result_file": "s9d_fallback_checks.csv",
+  "run_id": "s9d-20261204T014600Z-c12dev",
+  "seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309,
+    1310,
+    1311,
+    1312,
+    1313,
+    1314,
+    1315,
+    1316,
+    1317,
+    1318,
+    1319,
+    1320,
+    1321,
+    1322,
+    1323,
+    1324,
+    1325,
+    1326,
+    1327,
+    1328,
+    1329
+  ],
+  "selection_path": "fallback",
+  "solver": null,
+  "sources": [
+    {
+      "path": "engine/methods/s9_b3_repair_fallback.py"
+    }
+  ],
+  "stats": null,
+  "utc_timestamp": "2026-12-04T08:37:57.332304+00:00"
+}

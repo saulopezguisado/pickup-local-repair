@@ -1,0 +1,22 @@
+config_id,cancel_prob,initial_players,n_seeds,mean_expected_arrivals,mean_realised_arrivals,mean_arrivals_per_initial_player,mean_realised_cancellations,mean_accepted_cancellations,mean_shock_added_cancellations,shock_added_note,evidence_label
+S10_BASE,0.3,500,200,49.380059925,49.445,0.09889,164.415,15.43,,not applicable,descriptive
+S10_TAU075,0.3,500,200,49.380059925,49.445,0.09889,164.415,12.939375,,not applicable,descriptive
+S10_TAU100,0.3,500,200,49.380059925,49.445,0.09889,164.415,9.305,,not applicable,descriptive
+S10_GAM050,0.3,500,200,49.380059925,49.445,0.09889,164.415,13.7725,,not applicable,descriptive
+S10_GAM100,0.3,500,200,49.380059925,49.445,0.09889,164.415,13.7725,,not applicable,descriptive
+S10_GAM200,0.3,500,200,49.380059925,49.445,0.09889,164.415,13.7725,,not applicable,descriptive
+S10_P010,0.1,500,200,49.380059925,49.445,0.09889,54.625,5.11,,not applicable,descriptive
+S10_P020,0.2,500,200,49.380059925,49.445,0.09889,110.42,10.558125,,not applicable,descriptive
+S10_P040,0.4,500,200,49.380059925,49.445,0.09889,219.395,20.835625,,not applicable,descriptive
+S10_P050,0.5,500,200,49.380059925,49.445,0.09889,275.25,25.64375,,not applicable,descriptive
+S10_N250G5,0.3,250,200,40.812535575,40.925,0.16369999999999998,87.365,4.391875,,not applicable,descriptive
+S10_N250G10,0.3,250,200,48.89182095,48.87,0.19548,89.535,8.33,,not applicable,descriptive
+S10_N1000G10,0.3,1000,200,48.989692500000004,48.8,0.048799999999999996,313.935,21.5025,,not applicable,descriptive
+S10_N1000G20,0.3,1000,200,54.457487175,54.305,0.054305,315.745,38.58,,not applicable,descriptive
+S10_N2000G40,0.3,2000,200,56.21349667500001,56.13,0.028065,616.015,83.888125,,not applicable,descriptive
+S10_PL_UNIFORM,0.3,500,200,49.380059925,49.445,0.09889,164.415,15.428125,,not applicable,descriptive
+S10_PL_FIELD,0.3,500,200,49.380059925,49.445,0.09889,164.415,15.344375,,not applicable,descriptive
+S10_AR_PEAK,0.3,500,200,49.380059925,49.39,0.09878,164.26,17.028125,,not applicable,descriptive
+S10_AR_BURST,0.3,500,200,49.380059925,47.005,0.09401000000000001,163.72,15.390625,,not applicable,descriptive
+S10_CX_NEARKO,0.3,500,200,49.380059925,49.445,0.09889,164.415,24.879375,,not applicable,descriptive
+S10_CX_RHO050,0.3,500,200,49.380059925,49.445,0.09889,184.405,34.79875,19.99,added cancellations are the realised count minus the rho = 0 count of the same instance and seed,descriptive

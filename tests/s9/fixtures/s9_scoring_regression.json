@@ -1,0 +1,795 @@
+{
+  "cases": [
+    {
+      "expected": {
+        "final": [
+          [
+            "p024",
+            "g8"
+          ],
+          [
+            "p036",
+            "g4"
+          ],
+          [
+            "p039",
+            "g4"
+          ],
+          [
+            "p046",
+            "g4"
+          ],
+          [
+            "p049",
+            "g1"
+          ],
+          [
+            "p051",
+            "g1"
+          ],
+          [
+            "p055",
+            "g4"
+          ],
+          [
+            "p077",
+            "g1"
+          ],
+          [
+            "p098",
+            "g8"
+          ],
+          [
+            "p105",
+            "g8"
+          ],
+          [
+            "p109",
+            "g4"
+          ],
+          [
+            "p116",
+            "g4"
+          ],
+          [
+            "p122",
+            "g8"
+          ],
+          [
+            "p145",
+            "g4"
+          ],
+          [
+            "p178",
+            "g8"
+          ],
+          [
+            "p189",
+            "g8"
+          ],
+          [
+            "p190",
+            "g4"
+          ],
+          [
+            "p192",
+            "g8"
+          ],
+          [
+            "p193",
+            "g4"
+          ],
+          [
+            "p194",
+            "g1"
+          ],
+          [
+            "p196",
+            "g1"
+          ],
+          [
+            "p229",
+            "g1"
+          ],
+          [
+            "p231",
+            "g8"
+          ],
+          [
+            "p241",
+            "g1"
+          ],
+          [
+            "p251",
+            "g8"
+          ],
+          [
+            "p257",
+            "g8"
+          ],
+          [
+            "p264",
+            "g1"
+          ],
+          [
+            "p265",
+            "g1"
+          ],
+          [
+            "p295",
+            "g4"
+          ]
+        ],
+        "formed": [
+          "g1",
+          "g4",
+          "g8"
+        ],
+        "metrics": {
+          "fill_rate": {
+            "undefined": false,
+            "value": 0.9666666666666667
+          },
+          "formation_gap": {
+            "undefined": true,
+            "value": null
+          },
+          "formation_rate": {
+            "undefined": false,
+            "value": 0.3
+          },
+          "mean_distance_mi": {
+            "undefined": false,
+            "value": 3.1081891757060394
+          },
+          "mean_temporal": {
+            "undefined": false,
+            "value": 0.9526644316730524
+          },
+          "min_roster_margin": {
+            "undefined": false,
+            "value": 0.8333333333333334
+          },
+          "quality_gap": {
+            "undefined": true,
+            "value": null
+          },
+          "runtime_s": {
+            "undefined": false,
+            "value": 0.0
+          },
+          "violations_duplicate": {
+            "undefined": false,
+            "value": 0.0
+          },
+          "violations_ineligible": {
+            "undefined": false,
+            "value": 0.0
+          },
+          "violations_over_capacity": {
+            "undefined": false,
+            "value": 0.0
+          },
+          "violations_overlap": {
+            "undefined": false,
+            "value": 0.0
+          }
+        },
+        "not_formed": [
+          "g0",
+          "g2",
+          "g3",
+          "g5",
+          "g6",
+          "g7",
+          "g9"
+        ],
+        "over_capacity": [],
+        "static_obj": [
+          3,
+          23.806759954485504
+        ],
+        "violations": {
+          "duplicate": 0,
+          "ineligible": 0,
+          "over_capacity": 0,
+          "overlap": 0
+        }
+      },
+      "method": "B3-repair",
+      "raw": [
+        [
+          "p009",
+          "g9"
+        ],
+        [
+          "p024",
+          "g8"
+        ],
+        [
+          "p036",
+          "g4"
+        ],
+        [
+          "p039",
+          "g4"
+        ],
+        [
+          "p046",
+          "g4"
+        ],
+        [
+          "p049",
+          "g1"
+        ],
+        [
+          "p049",
+          "g2"
+        ],
+        [
+          "p051",
+          "g1"
+        ],
+        [
+          "p055",
+          "g4"
+        ],
+        [
+          "p060",
+          "g5"
+        ],
+        [
+          "p077",
+          "g1"
+        ],
+        [
+          "p077",
+          "g2"
+        ],
+        [
+          "p098",
+          "g8"
+        ],
+        [
+          "p105",
+          "g8"
+        ],
+        [
+          "p109",
+          "g4"
+        ],
+        [
+          "p116",
+          "g4"
+        ],
+        [
+          "p118",
+          "g3"
+        ],
+        [
+          "p122",
+          "g8"
+        ],
+        [
+          "p138",
+          "g5"
+        ],
+        [
+          "p145",
+          "g4"
+        ],
+        [
+          "p170",
+          "g0"
+        ],
+        [
+          "p173",
+          "g9"
+        ],
+        [
+          "p174",
+          "g2"
+        ],
+        [
+          "p178",
+          "g8"
+        ],
+        [
+          "p180",
+          "g9"
+        ],
+        [
+          "p189",
+          "g8"
+        ],
+        [
+          "p190",
+          "g4"
+        ],
+        [
+          "p192",
+          "g8"
+        ],
+        [
+          "p193",
+          "g4"
+        ],
+        [
+          "p194",
+          "g1"
+        ],
+        [
+          "p196",
+          "g1"
+        ],
+        [
+          "p222",
+          "g2"
+        ],
+        [
+          "p228",
+          "g9"
+        ],
+        [
+          "p229",
+          "g1"
+        ],
+        [
+          "p229",
+          "g2"
+        ],
+        [
+          "p231",
+          "g8"
+        ],
+        [
+          "p241",
+          "g1"
+        ],
+        [
+          "p241",
+          "g2"
+        ],
+        [
+          "p249",
+          "g2"
+        ],
+        [
+          "p251",
+          "g8"
+        ],
+        [
+          "p257",
+          "g8"
+        ],
+        [
+          "p259",
+          "g3"
+        ],
+        [
+          "p263",
+          "g2"
+        ],
+        [
+          "p264",
+          "g1"
+        ],
+        [
+          "p265",
+          "g1"
+        ],
+        [
+          "p265",
+          "g2"
+        ],
+        [
+          "p279",
+          "g3"
+        ],
+        [
+          "p287",
+          "g3"
+        ],
+        [
+          "p295",
+          "g4"
+        ]
+      ],
+      "runtime_s": 0.0
+    },
+    {
+      "expected": {
+        "final": [
+          [
+            "p024",
+            "g8"
+          ],
+          [
+            "p036",
+            "g4"
+          ],
+          [
+            "p039",
+            "g4"
+          ],
+          [
+            "p046",
+            "g4"
+          ],
+          [
+            "p049",
+            "g1"
+          ],
+          [
+            "p051",
+            "g1"
+          ],
+          [
+            "p055",
+            "g4"
+          ],
+          [
+            "p077",
+            "g1"
+          ],
+          [
+            "p098",
+            "g8"
+          ],
+          [
+            "p105",
+            "g8"
+          ],
+          [
+            "p109",
+            "g4"
+          ],
+          [
+            "p116",
+            "g4"
+          ],
+          [
+            "p122",
+            "g8"
+          ],
+          [
+            "p145",
+            "g4"
+          ],
+          [
+            "p178",
+            "g8"
+          ],
+          [
+            "p189",
+            "g8"
+          ],
+          [
+            "p190",
+            "g4"
+          ],
+          [
+            "p192",
+            "g8"
+          ],
+          [
+            "p193",
+            "g4"
+          ],
+          [
+            "p194",
+            "g1"
+          ],
+          [
+            "p196",
+            "g1"
+          ],
+          [
+            "p229",
+            "g1"
+          ],
+          [
+            "p231",
+            "g8"
+          ],
+          [
+            "p241",
+            "g1"
+          ],
+          [
+            "p251",
+            "g8"
+          ],
+          [
+            "p257",
+            "g8"
+          ],
+          [
+            "p264",
+            "g1"
+          ],
+          [
+            "p265",
+            "g1"
+          ],
+          [
+            "p295",
+            "g4"
+          ]
+        ],
+        "formed": [
+          "g1",
+          "g4",
+          "g8"
+        ],
+        "metrics": {
+          "fill_rate": {
+            "undefined": false,
+            "value": 0.9666666666666667
+          },
+          "formation_gap": {
+            "undefined": true,
+            "value": null
+          },
+          "formation_rate": {
+            "undefined": false,
+            "value": 0.3
+          },
+          "mean_distance_mi": {
+            "undefined": false,
+            "value": 3.1081891757060394
+          },
+          "mean_temporal": {
+            "undefined": false,
+            "value": 0.9526644316730524
+          },
+          "min_roster_margin": {
+            "undefined": false,
+            "value": 0.8333333333333334
+          },
+          "quality_gap": {
+            "undefined": true,
+            "value": null
+          },
+          "runtime_s": {
+            "undefined": false,
+            "value": 0.0
+          },
+          "violations_duplicate": {
+            "undefined": false,
+            "value": 0.0
+          },
+          "violations_ineligible": {
+            "undefined": false,
+            "value": 0.0
+          },
+          "violations_over_capacity": {
+            "undefined": false,
+            "value": 0.0
+          },
+          "violations_overlap": {
+            "undefined": false,
+            "value": 0.0
+          }
+        },
+        "not_formed": [
+          "g0",
+          "g2",
+          "g3",
+          "g5",
+          "g6",
+          "g7",
+          "g9"
+        ],
+        "over_capacity": [],
+        "static_obj": [
+          3,
+          23.806759954485504
+        ],
+        "violations": {
+          "duplicate": 0,
+          "ineligible": 0,
+          "over_capacity": 0,
+          "overlap": 0
+        }
+      },
+      "method": "Proposed",
+      "raw": [
+        [
+          "p049",
+          "g1"
+        ],
+        [
+          "p051",
+          "g1"
+        ],
+        [
+          "p077",
+          "g1"
+        ],
+        [
+          "p194",
+          "g1"
+        ],
+        [
+          "p196",
+          "g1"
+        ],
+        [
+          "p229",
+          "g1"
+        ],
+        [
+          "p241",
+          "g1"
+        ],
+        [
+          "p264",
+          "g1"
+        ],
+        [
+          "p265",
+          "g1"
+        ],
+        [
+          "p036",
+          "g4"
+        ],
+        [
+          "p039",
+          "g4"
+        ],
+        [
+          "p046",
+          "g4"
+        ],
+        [
+          "p055",
+          "g4"
+        ],
+        [
+          "p109",
+          "g4"
+        ],
+        [
+          "p116",
+          "g4"
+        ],
+        [
+          "p145",
+          "g4"
+        ],
+        [
+          "p190",
+          "g4"
+        ],
+        [
+          "p193",
+          "g4"
+        ],
+        [
+          "p295",
+          "g4"
+        ],
+        [
+          "p024",
+          "g8"
+        ],
+        [
+          "p098",
+          "g8"
+        ],
+        [
+          "p105",
+          "g8"
+        ],
+        [
+          "p122",
+          "g8"
+        ],
+        [
+          "p178",
+          "g8"
+        ],
+        [
+          "p189",
+          "g8"
+        ],
+        [
+          "p192",
+          "g8"
+        ],
+        [
+          "p231",
+          "g8"
+        ],
+        [
+          "p251",
+          "g8"
+        ],
+        [
+          "p257",
+          "g8"
+        ]
+      ],
+      "runtime_s": 0.0
+    }
+  ],
+  "config": {
+    "alpha": 0.5,
+    "beta": 0.0,
+    "cost_scale": 10000,
+    "cpsat_interleave_search": false,
+    "cpsat_max_deterministic_time": 30.0,
+    "cpsat_max_time_s": 60.0,
+    "cpsat_num_workers": 1,
+    "encoding": "two-stage",
+    "gamma": 0.0,
+    "radius_mi": 10.0,
+    "tau": 0.5
+  },
+  "description": "Fixed instance/raw assignments scored by unchanged evaluate and static_metrics. S9 score_static_raw must reproduce these values exactly.",
+  "scenario": {
+    "availability": "medium",
+    "bbox": [
+      37.7,
+      -122.52,
+      37.83,
+      -122.36
+    ],
+    "cluster_sd_mi": 2.0,
+    "durations_min": [
+      60,
+      90,
+      120
+    ],
+    "epoch_utc": "2025-06-02T07:00:00Z",
+    "format_mix": {
+      "11v11": 0.2,
+      "5v5": 0.4,
+      "7v7": 0.4
+    },
+    "formats": {
+      "11v11": [
+        18,
+        22
+      ],
+      "5v5": [
+        8,
+        10
+      ],
+      "7v7": [
+        11,
+        14
+      ]
+    },
+    "horizon_days": 7,
+    "kickoff_slots": [
+      [
+        "weekday_evening",
+        3.0
+      ],
+      [
+        "weekend_morning",
+        1.0
+      ],
+      [
+        "weekend_afternoon",
+        1.0
+      ],
+      [
+        "weekend_evening",
+        2.0
+      ]
+    ],
+    "location": "clustered",
+    "mixed_uniform_frac": 0.3,
+    "n_clusters": 4,
+    "n_fields": 8,
+    "n_games": 10,
+    "n_players": 300,
+    "name": "s9_scoring_regression",
+    "region": "bbox"
+  },
+  "seed": 1300
+}

@@ -1,0 +1,29 @@
+headings found: 52; tables: 22; figures: 1
+references checked: {'section': 96, 'table': 111, 'figure': 4, 'appendix': 13}
+
+First reference to each table (line) against the table caption (line):
+  Table 1: caption 429, first reference 73, 5 references
+  Table 2: caption 442, first reference 440, 2 references
+  Table 3: caption 453, first reference 409, 3 references
+  Table 4: caption 470, first reference 409, 2 references
+  Table 5: caption 495, first reference 485, 9 references
+  Table 6: caption 516, first reference 409, 3 references
+  Table 7: caption 529, first reference 409, 3 references
+  Table 8: caption 547, first reference 545, 2 references
+  Table 9: caption 577, first reference 575, 15 references
+  Table 10: caption 597, first reference 409, 4 references
+  Table 10b: caption 609, first reference 591, 6 references
+  Table 11: caption 637, first reference 340, 3 references
+  Table 12: caption 658, first reference 131, 10 references
+  Table 13: caption 683, first reference 681, 1 references
+  Table 14: caption 695, first reference 693, 1 references
+  Table A1: caption 832, first reference 830, 1 references
+  Table A2: caption 849, first reference 485, 3 references
+  Table A3: caption 868, first reference 409, 4 references
+  Table A4: caption 881, first reference 308, 3 references
+  Table A5: caption 902, first reference 714, 3 references
+  Table A6: caption 914, first reference 425, 5 references
+  Table B1: caption 928, first reference 926, 1 references
+  Figure 1: caption 593, references at [399, 591, 840]
+
+No problems.

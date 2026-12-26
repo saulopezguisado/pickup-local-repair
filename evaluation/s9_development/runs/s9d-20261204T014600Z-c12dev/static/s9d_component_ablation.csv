@@ -1,0 +1,11 @@
+config_id,component,full_method,comparison_method,metric,n,mean_paired_diff,median_paired_diff,ci_low,ci_high,status,reason
+S9D_ABLATION_500x10,no_compound,S9-V4-LS,S9-V4-LS-no_compound,formation_rate,30,0.0,0.0,0.0,0.0,measured,
+S9D_ABLATION_500x10,no_donor_macro,S9-V4-LS,S9-V4-LS-no_donor_macro,formation_rate,0,,,,,not_applicable,component is absent from the selected source mask/search specification
+S9D_ABLATION_500x10,no_unformed_rebuild,S9-V4-LS,S9-V4-LS-no_unformed_rebuild,formation_rate,30,0.0,0.0,0.0,0.0,measured,
+S9D_ABLATION_500x10,no_quality,S9-V4-LS,S9-V4-LS-no_quality,formation_rate,30,0.0,0.0,0.0,0.0,measured,
+S9D_ABLATION_500x10,no_surplus,S9-V4-LS,S9-V4-LS-no_surplus,formation_rate,0,,,,,not_applicable,component is absent from the selected source mask/search specification
+S9D_ABLATION_250x25,no_compound,S9-V4-LS,S9-V4-LS-no_compound,formation_rate,30,0.0,0.0,0.0,0.0,measured,
+S9D_ABLATION_250x25,no_donor_macro,S9-V4-LS,S9-V4-LS-no_donor_macro,formation_rate,0,,,,,not_applicable,component is absent from the selected source mask/search specification
+S9D_ABLATION_250x25,no_unformed_rebuild,S9-V4-LS,S9-V4-LS-no_unformed_rebuild,formation_rate,30,0.0,0.0,0.0,0.0,measured,
+S9D_ABLATION_250x25,no_quality,S9-V4-LS,S9-V4-LS-no_quality,formation_rate,30,0.0,0.0,0.0,0.0,measured,
+S9D_ABLATION_250x25,no_surplus,S9-V4-LS,S9-V4-LS-no_surplus,formation_rate,0,,,,,not_applicable,component is absent from the selected source mask/search specification

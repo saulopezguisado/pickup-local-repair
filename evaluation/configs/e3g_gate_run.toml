@@ -1,0 +1,21 @@
+# e3g_gate_run.toml: E3G, decision D40 (2026-11-19).
+# Gate-passing run at p in {0.20, 0.30} on 200 new seeds (1100-1299), with the
+# arrival-repair control. Methods: the eight E3 methods, plus Proposed-no_recovery
+# (cancellation step off, arrival step on) and Proposed-no_arrival_repair (arrival
+# step off, cancellation step on). Raw rows log lost_games and restored_games.
+id = "E3G"
+base = "baseline"
+description = "E3G (D40): p in {0.20, 0.30} on seeds 1100-1299, with the arrival-repair control."
+simulate = true
+[run]
+methods = ["B1", "B2", "B3", "B4", "Proposed", "Proposed-NER", "Proposed-GR", "Proposed-BLR", "Proposed-no_recovery", "Proposed-no_arrival_repair"]
+n_seeds = 200
+seed0 = 1100
+[sim]
+arrival_rate_per_min = 0.0063
+horizon_min = 180.0
+cancel_prob = 0.0
+cancel_time_dist = "uniform"
+[sweep]
+field = "sim.cancel_prob"
+values = [0.20, 0.30]

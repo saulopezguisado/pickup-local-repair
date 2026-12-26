@@ -1,0 +1,343 @@
+{
+  "competitor_module_path": "engine/methods/s9_recovery_competitors.py",
+  "competitor_module_sha256": "3c07a4747b9583f6ca6183a0f10c8cacb8defb1201a4a3c63ab4949b6ebcfde5",
+  "development_report_path": "rolling_selection_report.md",
+  "development_selection_record_path": "evaluation/s9_development/candidate_selection_freeze_20261204T014526Z.json",
+  "development_selection_record_sha256": "fa44b823c6bbaa2b2aa460003dc4ea7e00dd08a8cc76a1d1f8c6d55f391b8738",
+  "eligibility_rule": "A grid point is ineligible if any replication failed or timed out on the tuning subset or if it has no defined recovery rate; ties are evaluated only among eligible points.",
+  "evidence_status": "development-only",
+  "grid_eligibility": [
+    {
+      "defined_rate_seeds": 10,
+      "delta_minutes": 15,
+      "eligible": true,
+      "failed_seeds": [],
+      "failure_types": {},
+      "h_minutes": 30,
+      "ineligibility_reasons": [],
+      "mean_per_seed_recovery_rate": 0.5333333333333333,
+      "mean_runtime_s": 1.0494171792175622,
+      "method_id": "S9D-Recovery-Rolling-H30-D15",
+      "missing_seeds": [],
+      "planned_seeds": [
+        1300,
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309
+      ],
+      "raw_rows": 10
+    },
+    {
+      "defined_rate_seeds": 10,
+      "delta_minutes": 30,
+      "eligible": true,
+      "failed_seeds": [],
+      "failure_types": {},
+      "h_minutes": 30,
+      "ineligibility_reasons": [],
+      "mean_per_seed_recovery_rate": 0.5833333333333333,
+      "mean_runtime_s": 0.8824311085510999,
+      "method_id": "S9D-Recovery-Rolling-H30-D30",
+      "missing_seeds": [],
+      "planned_seeds": [
+        1300,
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309
+      ],
+      "raw_rows": 10
+    },
+    {
+      "defined_rate_seeds": 10,
+      "delta_minutes": 60,
+      "eligible": true,
+      "failed_seeds": [],
+      "failure_types": {},
+      "h_minutes": 30,
+      "ineligibility_reasons": [],
+      "mean_per_seed_recovery_rate": 0.4666666666666667,
+      "mean_runtime_s": 0.7334351084195078,
+      "method_id": "S9D-Recovery-Rolling-H30-D60",
+      "missing_seeds": [],
+      "planned_seeds": [
+        1300,
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309
+      ],
+      "raw_rows": 10
+    },
+    {
+      "defined_rate_seeds": 10,
+      "delta_minutes": 15,
+      "eligible": true,
+      "failed_seeds": [],
+      "failure_types": {},
+      "h_minutes": 60,
+      "ineligibility_reasons": [],
+      "mean_per_seed_recovery_rate": 0.55,
+      "mean_runtime_s": 1.3616519458126277,
+      "method_id": "S9D-Recovery-Rolling-H60-D15",
+      "missing_seeds": [],
+      "planned_seeds": [
+        1300,
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309
+      ],
+      "raw_rows": 10
+    },
+    {
+      "defined_rate_seeds": 10,
+      "delta_minutes": 30,
+      "eligible": true,
+      "failed_seeds": [],
+      "failure_types": {},
+      "h_minutes": 60,
+      "ineligibility_reasons": [],
+      "mean_per_seed_recovery_rate": 0.6,
+      "mean_runtime_s": 1.1123184085357933,
+      "method_id": "S9D-Recovery-Rolling-H60-D30",
+      "missing_seeds": [],
+      "planned_seeds": [
+        1300,
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309
+      ],
+      "raw_rows": 10
+    },
+    {
+      "defined_rate_seeds": 10,
+      "delta_minutes": 60,
+      "eligible": true,
+      "failed_seeds": [],
+      "failure_types": {},
+      "h_minutes": 60,
+      "ineligibility_reasons": [],
+      "mean_per_seed_recovery_rate": 0.55,
+      "mean_runtime_s": 0.7552695874124765,
+      "method_id": "S9D-Recovery-Rolling-H60-D60",
+      "missing_seeds": [],
+      "planned_seeds": [
+        1300,
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309
+      ],
+      "raw_rows": 10
+    },
+    {
+      "defined_rate_seeds": 10,
+      "delta_minutes": 15,
+      "eligible": true,
+      "failed_seeds": [],
+      "failure_types": {},
+      "h_minutes": 120,
+      "ineligibility_reasons": [],
+      "mean_per_seed_recovery_rate": 0.55,
+      "mean_runtime_s": 1.057757987268269,
+      "method_id": "S9D-Recovery-Rolling-H120-D15",
+      "missing_seeds": [],
+      "planned_seeds": [
+        1300,
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309
+      ],
+      "raw_rows": 10
+    },
+    {
+      "defined_rate_seeds": 10,
+      "delta_minutes": 30,
+      "eligible": true,
+      "failed_seeds": [],
+      "failure_types": {},
+      "h_minutes": 120,
+      "ineligibility_reasons": [],
+      "mean_per_seed_recovery_rate": 0.6,
+      "mean_runtime_s": 0.917351700225845,
+      "method_id": "S9D-Recovery-Rolling-H120-D30",
+      "missing_seeds": [],
+      "planned_seeds": [
+        1300,
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309
+      ],
+      "raw_rows": 10
+    },
+    {
+      "defined_rate_seeds": 10,
+      "delta_minutes": 60,
+      "eligible": true,
+      "failed_seeds": [],
+      "failure_types": {},
+      "h_minutes": 120,
+      "ineligibility_reasons": [],
+      "mean_per_seed_recovery_rate": 0.5,
+      "mean_runtime_s": 0.7397978456225246,
+      "method_id": "S9D-Recovery-Rolling-H120-D60",
+      "missing_seeds": [],
+      "planned_seeds": [
+        1300,
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309
+      ],
+      "raw_rows": 10
+    }
+  ],
+  "grid_runs": [
+    {
+      "config_id": "S9R_TUNE_p030",
+      "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "method_code_sha256": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25",
+      "method_id": "S9D-Recovery-Rolling-H30-D15",
+      "run_id": "s9d-20261207T011906Z-tune3"
+    },
+    {
+      "config_id": "S9R_TUNE_p030",
+      "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "method_code_sha256": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25",
+      "method_id": "S9D-Recovery-Rolling-H30-D30",
+      "run_id": "s9d-20261207T011906Z-tune3"
+    },
+    {
+      "config_id": "S9R_TUNE_p030",
+      "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "method_code_sha256": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25",
+      "method_id": "S9D-Recovery-Rolling-H30-D60",
+      "run_id": "s9d-20261207T011906Z-tune3"
+    },
+    {
+      "config_id": "S9R_TUNE_p030",
+      "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "method_code_sha256": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25",
+      "method_id": "S9D-Recovery-Rolling-H60-D15",
+      "run_id": "s9d-20261207T011906Z-tune3"
+    },
+    {
+      "config_id": "S9R_TUNE_p030",
+      "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "method_code_sha256": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25",
+      "method_id": "S9D-Recovery-Rolling-H60-D30",
+      "run_id": "s9d-20261207T011906Z-tune3"
+    },
+    {
+      "config_id": "S9R_TUNE_p030",
+      "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "method_code_sha256": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25",
+      "method_id": "S9D-Recovery-Rolling-H60-D60",
+      "run_id": "s9d-20261207T011906Z-tune3"
+    },
+    {
+      "config_id": "S9R_TUNE_p030",
+      "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "method_code_sha256": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25",
+      "method_id": "S9D-Recovery-Rolling-H120-D15",
+      "run_id": "s9d-20261207T011906Z-tune3"
+    },
+    {
+      "config_id": "S9R_TUNE_p030",
+      "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "method_code_sha256": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25",
+      "method_id": "S9D-Recovery-Rolling-H120-D30",
+      "run_id": "s9d-20261207T011906Z-tune3"
+    },
+    {
+      "config_id": "S9R_TUNE_p030",
+      "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "method_code_sha256": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25",
+      "method_id": "S9D-Recovery-Rolling-H120-D60",
+      "run_id": "s9d-20261207T011906Z-tune3"
+    }
+  ],
+  "recovery_addendum_path": ".kiro/specs/s9-static-formation-recovery-v4/amendment_recovery_v2.json",
+  "recovery_addendum_sha256": "76f3faf75b8e30a60640d864846e42cc5dd93818910f70e040998a2e9a1bb190",
+  "selected_constants_sha256": "3d668937acbbb8014266506add7f59a2c813d101d66f0354cd3b661c3ee30c9b",
+  "selected_delta_minutes": 30,
+  "selected_h_minutes": 120,
+  "selected_method_id": "S9D-Recovery-Rolling-H120-D30",
+  "selection_metric": "mean_per_seed_recovery_rate",
+  "tie_break": [
+    "lower mean runtime_s",
+    "smaller H",
+    "smaller Delta"
+  ],
+  "tied_on_metric": [
+    "S9D-Recovery-Rolling-H60-D30",
+    "S9D-Recovery-Rolling-H120-D30"
+  ],
+  "tuning_config_id": "S9R_TUNE_p030",
+  "tuning_config_path": "evaluation/configs/s9/s9_recovery_rolling_tuning.toml",
+  "tuning_config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+  "tuning_run_exit_code": 0,
+  "tuning_seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309
+  ],
+  "utc_timestamp": "2026-12-07T01:48:21.797346+00:00"
+}

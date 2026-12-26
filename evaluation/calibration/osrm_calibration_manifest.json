@@ -1,0 +1,162 @@
+{
+  "generated_utc": "2026-11-14T17:29:20+00:00",
+  "run_started_utc": "2026-11-14T17:29:18+00:00",
+  "script": "evaluation/calibration/make_calibration.py",
+  "protocol_version": "2026-11-14",
+  "protocol_version_source": "evaluation/PROTOCOL_v3.md",
+  "protocol_sha256": "9d681e56561a07819a06c47cb1f73a031a17a71f91a413e5cf4a61a3fead99a4",
+  "docker": {
+    "image": "osrm/osrm-backend:v5.25.0",
+    "image_digest": "sha256:bdfa60e64ae1376bff6ff5605991be50600132a27469a4a9e77c23afd3a6d555",
+    "image_id": "sha256:264acb7eb3274127c6d424c04225083846d50e7f4f8c201138ffe2e38005dd49",
+    "container_name": "osrm_sf_calib"
+  },
+  "osrm": {
+    "server_url_used": "http://127.0.0.1:5001",
+    "host_port": 5001,
+    "container_port": 5000,
+    "profile": "/opt/car.lua",
+    "algorithm": "mld",
+    "commands": [
+      "osrm-extract -p /opt/car.lua /data/sf_clip.osm.pbf",
+      "osrm-partition /data/sf_clip.osrm",
+      "osrm-customize /data/sf_clip.osrm",
+      "osrm-routed --algorithm mld /data/sf_clip.osrm"
+    ],
+    "request": "/route/v1/driving/{lon1},{lat1};{lon2},{lat2}?overview=false",
+    "distance_field": "routes[0].distance (metres)",
+    "duration_field": "routes[0].duration (seconds)",
+    "build_record": "/tmp/osrm_work/build_record.txt"
+  },
+  "osmium": {
+    "cli_version": "osmium version 1.19.1 libosmium version 2.23.1",
+    "cli_version_from_build_record": "1.19.1 (libosmium 2.23.1)",
+    "clip_command": "osmium extract -b -122.54,37.68,-122.34,37.85 <source> -o /tmp/osrm_work/sf_clip.osm.pbf",
+    "clip_bbox_left_bottom_right_top": "-122.54,37.68,-122.34,37.85",
+    "clip_bbox_note": "core box [37.70, -122.52, 37.83, -122.36] plus 0.02 degree margin"
+  },
+  "pbf": {
+    "source": {
+      "path": "evaluation/data/raw/california-latest.osm.pbf",
+      "sha256": "a57cd1265bf249be047839a694402b726ad9c3b3698d3eb19a762913b0c87cf8",
+      "bytes": 1335418542
+    },
+    "clipped": {
+      "path": "/tmp/osrm_work/sf_clip.osm.pbf",
+      "sha256": "e1a5ef82d8cab6c3dca6c245bad767c709dbac24fe08a2728f9f91aef1a40f06",
+      "bytes": 19649757,
+      "present": true
+    }
+  },
+  "sources": {
+    "pitches": {
+      "path": "evaluation/data/derived/sf_soccer_pitches.csv",
+      "sha256": "a67bf49f0bca267ce98310e1436d83f9fe70eb08a5abe57341027e2427d49df7",
+      "md5": "c4be78c7e425c7f972755f5498e15576",
+      "rows": 97,
+      "manifest_path": "evaluation/data/derived/sf_soccer_pitches.manifest.json",
+      "manifest_sha256": "29bf28ebcc9acb6f48e5040f820392c9c817118b8cf83a8fcc859b5bc5d555c2",
+      "licence": "Contains information from OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0",
+      "generated_utc": "2026-11-10T23:17:20+00:00"
+    },
+    "block_groups": {
+      "path": "evaluation/data/derived/sf_block_groups.csv",
+      "sha256": "f9633f27e0127899849fcb31f6ce109e377d6f859390a8b6e6936bcd3d41c91a",
+      "md5": "0d09667635c2516b227d5444f07ebdcf",
+      "rows": 681,
+      "manifest_path": "evaluation/data/derived/sf_block_groups.manifest.json",
+      "manifest_sha256": "bba477c0f19d265ff8ee44bb2025ab2575c647ddcc6f2da376c25f637a33a266",
+      "tiger_source_md5": "1a04b9d61dfdc04b091de2c342345c9d",
+      "acs_dataset": "2024 acs/acs5",
+      "retrieved_utc": "2026-11-11T01:15:11+00:00",
+      "centroid_method": "shapely Polygon.centroid of each WKT polygon (lon/lat degrees), rounded to 7 decimals",
+      "centroids_outside_own_polygon": 2
+    }
+  },
+  "haversine": {
+    "function": "engine.cost.haversine_mi_np",
+    "earth_radius_mi": 3958.7613338105457,
+    "unit": "miles, converted to metres with 1 mile = 1609.344 m"
+  },
+  "sample": {
+    "design": "D32: every pitch with every block-group centroid, stratified by Haversine distance in miles",
+    "seed": 20250602,
+    "rng": "numpy.random.default_rng(seed), one Generator; strata drawn in the order listed; Generator.choice(n, size=k, replace=False) on the candidate list sorted by (pitch_id, geoid)",
+    "strata": {
+      "0-2": {
+        "lower_mi": 0.0,
+        "upper_mi": 2.0,
+        "upper_inclusive": false,
+        "candidates": 15010,
+        "drawn": 67,
+        "routed_ok": 67
+      },
+      "2-5": {
+        "lower_mi": 2.0,
+        "upper_mi": 5.0,
+        "upper_inclusive": false,
+        "candidates": 38458,
+        "drawn": 67,
+        "routed_ok": 67
+      },
+      "5-10": {
+        "lower_mi": 5.0,
+        "upper_mi": 10.0,
+        "upper_inclusive": true,
+        "candidates": 12480,
+        "drawn": 66,
+        "routed_ok": 66
+      }
+    },
+    "pairs_total": 66057,
+    "pairs_beyond_10_mi_outside_frame": 109,
+    "zero_distance_pairs": 0,
+    "pairs_sampled": 200
+  },
+  "routing": {
+    "routes_requested": 200,
+    "routes_ok": 200,
+    "routes_failed": 0,
+    "failed_pairs": [],
+    "raw_responses": "/tmp/osrm_work/calibration_responses.jsonl"
+  },
+  "summary": {
+    "status": "computed",
+    "n_pairs": 200,
+    "ratio_mean": 1.483267286384933,
+    "ratio_median": 1.4137493900475855,
+    "ratio_mean_ci95_bca": {
+      "statistic": "mean",
+      "low": 1.4502570470035232,
+      "high": 1.5263968459678297,
+      "confidence_level": 0.95,
+      "method": "BCa",
+      "n_resamples": 9999,
+      "random_state_seed": 20250602,
+      "implementation": "scipy.stats.bootstrap"
+    },
+    "ratio_median_ci95_bca": {
+      "statistic": "median",
+      "low": 1.3945001025696695,
+      "high": 1.4442964460477667,
+      "confidence_level": 0.95,
+      "method": "BCa",
+      "n_resamples": 9999,
+      "random_state_seed": 20250602,
+      "implementation": "scipy.stats.bootstrap"
+    },
+    "ratio_min": 1.0902752310602317,
+    "ratio_max": 2.9887665943965334
+  },
+  "versions": {
+    "python": "3.13.13",
+    "numpy": "2.4.6",
+    "scipy": "1.18.1",
+    "shapely": "2.2.0"
+  },
+  "outputs": {
+    "sample_csv": "evaluation/calibration/osrm_sample.csv",
+    "manifest": "evaluation/calibration/osrm_calibration_manifest.json"
+  },
+  "exit_code": 0
+}

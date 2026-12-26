@@ -1,0 +1,4 @@
+comparison,metric,config_id,label,n,mean_diff,median_diff,ci_low,ci_high,p_uncorrected,p_holm,rank_biserial_r,r_ci_low,r_ci_high,wins_main_higher,ties,losses_main_lower
+Main vs LQ-Greedy,churn_total,S9R_FINAL_p030,post hoc (not pre-registered),200,-1.34,0.0,-1.881504516647828,-0.9100000000000001,2.699782122045002e-08,2.699782122045002e-08,-0.5534290271132376,-0.6935653041692147,-0.3840808612663942,40,68,92
+Main vs CP-SAT,churn_total,S9R_FINAL_p030,post hoc (not pre-registered),200,-37.93,-37.0,-40.15,-35.88,1.4197130936975725e-34,4.23275687429552e-34,-1.0,,,0,0,200
+Main vs Rolling,churn_total,S9R_FINAL_p030,post hoc (not pre-registered),200,-32.13,-32.0,-33.78,-30.56,1.4109189580985069e-34,4.23275687429552e-34,-1.0,,,0,0,200

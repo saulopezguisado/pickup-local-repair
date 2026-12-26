@@ -1,0 +1,6 @@
+config_id,n_players,n_games,n_total_seeds,n_optimal,n_exact_label_exact,n_solver_status_blank,n_non_exact,n_failed,min_required,kept,cell_gap_status,source_csv
+S9D_CAND_EXACT_50x5,50,5,30,30,30,0,0,0,0,True,development_no_keep_rule,exact/s9d_exact_raw.csv
+S9D_CAND_EXACT_100x10,100,10,30,30,30,0,0,0,0,True,development_no_keep_rule,exact/s9d_exact_raw.csv
+S9D_CAND_EXACT_200x20,200,20,30,30,30,0,0,0,0,True,development_no_keep_rule,exact/s9d_exact_raw.csv
+S9D_CAND_EXACT_250x25,250,25,30,30,30,0,0,0,0,True,development_no_keep_rule,exact/s9d_exact_raw.csv
+S9D_CAND_EXACT_300x30,300,30,30,30,30,0,0,0,0,True,development_no_keep_rule,exact/s9d_exact_raw.csv

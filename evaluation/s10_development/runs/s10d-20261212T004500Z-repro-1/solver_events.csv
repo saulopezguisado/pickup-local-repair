@@ -1,0 +1,1 @@
+run_id,config_id,method,seed,event_index,event_time_s,event_kind,solver_status,solver_bound,exact_label,stage_status,solve_runtime_s,H,Delta,applied,reason

@@ -1,0 +1,3 @@
+family_id,config_id,method_pair,p_uncorrected,p_holm_statsmodels,p_holm_manual,abs_difference,tolerance,check_passed,paired_seed_set_hash,n_paired,paired_seed_set_exact,primary_failure_count,full_100_seed_rule_met,seed_set_check_passed
+S9_FALLBACK_STATIC,S9C_STATIC_500x10,S9-Static-Main vs Proposed,1.6802412626356365e-11,1.6802412626356365e-11,1.6802412626356365e-11,0.0,1e-15,True,893d3dc57402365e485860428754d02ffb8c02ff7e082ddeb112c8bd184b6958,100,True,0,True,True
+S9_FALLBACK_STATIC,S9C_STATIC_250x25,S9-Static-Main vs Proposed,1.3540717279505021e-15,2.7081434559010042e-15,2.7081434559010042e-15,0.0,1e-15,True,893d3dc57402365e485860428754d02ffb8c02ff7e082ddeb112c8bd184b6958,100,True,0,True,True

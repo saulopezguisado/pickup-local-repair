@@ -1,0 +1,25 @@
+factor,config_id,method,metric,n_paired,mean_cell,mean_baseline,mean_diff,ci_low,ci_high,p_uncorrected,p_correction,status,pairing_note,evidence_label
+gamma,S10_GAM050,S9-Recovery-Main,recovery_rate,192,0.4787955823112073,0.4787955823112073,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM050,S9-Recovery-Main,churn_total,200,0.915,0.915,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM050,S9-Recovery-Main,runtime_s,200,0.05499198934994633,0.07201612545875828,-0.01702413610881195,-0.02028891664207128,-0.014104477199266195,3.225716069023668e-17,uncorrected,tested,,descriptive
+gamma,S10_GAM050,S9-Recovery-Main,formation_rate_t0,200,0.523,0.523,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM050,Proposed,recovery_rate,180,0.571192680776014,0.571192680776014,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM050,Proposed,churn_total,200,2.24,2.24,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM050,Proposed,runtime_s,200,0.03794555829372252,0.04909040834056208,-0.011144850046839563,-0.013431984225136681,-0.008960769669062858,2.340602670494144e-16,uncorrected,tested,,descriptive
+gamma,S10_GAM050,Proposed,formation_rate_t0,200,0.4715,0.4715,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM100,S9-Recovery-Main,recovery_rate,192,0.4787955823112073,0.4787955823112073,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM100,S9-Recovery-Main,churn_total,200,0.915,0.915,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM100,S9-Recovery-Main,runtime_s,200,0.05562948688399043,0.07201612545875828,-0.016386638574767857,-0.019764117496053665,-0.013364055625827277,1.43569348382207e-15,uncorrected,tested,,descriptive
+gamma,S10_GAM100,S9-Recovery-Main,formation_rate_t0,200,0.523,0.523,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM100,Proposed,recovery_rate,180,0.571192680776014,0.571192680776014,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM100,Proposed,churn_total,200,2.24,2.24,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM100,Proposed,runtime_s,200,0.03801234937505792,0.04909040834056208,-0.01107805896550417,-0.013344858805166214,-0.009014216352290917,1.930209562138138e-15,uncorrected,tested,,descriptive
+gamma,S10_GAM100,Proposed,formation_rate_t0,200,0.4715,0.4715,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM200,S9-Recovery-Main,recovery_rate,192,0.4787955823112073,0.4787955823112073,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM200,S9-Recovery-Main,churn_total,200,0.915,0.915,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM200,S9-Recovery-Main,runtime_s,200,0.05475387600017706,0.07201612545875828,-0.017262249458581215,-0.02064019296636603,-0.014138248098023116,2.866791105955237e-16,uncorrected,tested,,descriptive
+gamma,S10_GAM200,S9-Recovery-Main,formation_rate_t0,200,0.523,0.523,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM200,Proposed,recovery_rate,180,0.571192680776014,0.571192680776014,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM200,Proposed,churn_total,200,2.24,2.24,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+gamma,S10_GAM200,Proposed,runtime_s,200,0.0376133783254772,0.04909040834056208,-0.011477030015084887,-0.01379133492572333,-0.009300392842599781,6.723951423445394e-15,uncorrected,tested,,descriptive
+gamma,S10_GAM200,Proposed,formation_rate_t0,200,0.4715,0.4715,0.0,0.0,0.0,,uncorrected,no difference,,descriptive

@@ -1,0 +1,42 @@
+# RETIRED: this beta study is retired (design D26, task V3.A10) and cannot run.
+# `python -m evaluation.run_all --only beta` rejects "beta" as an unknown item
+# (Req 13.13). The file is kept only as a record. Its values are unchanged.
+# evaluation/smoke_run.py also refuses this file ("grid" kind).
+#
+# beta.toml — beta sensitivity study, part (ii) of the sensitivity study (Req 14.1(ii))
+#
+# INPUT PARAMETERS, not results. Use the Weighted_Variant over the grid
+# alpha in {0,0.25,0.5,0.75,1} x a beta grid (>= 3 values, including beta = 0),
+# solved by the Exact_Solver (B5) on Small_Instances with >= 30 paired seeds,
+# reporting formation rate, fill rate, mean Haversine_Distance, and mean
+# Temporal_Compatibility per Replication and per cell (Req 14.1(ii)). The same
+# seed list is used for every cell (paired design, Req 14.7). Inherits
+# baseline.toml, but B5 runs on the small instance below.
+#
+# FIXED by Req 14.1(ii): the alpha grid, the "beta grid has >= 3 values and
+# includes 0" rule, the Weighted_Variant via B5, and the Small_Instance scope.
+# RETIRED (D26, V3.A10): the values below are kept for reference only and are not run.
+#   [grid].beta = [0.0, 0.5, 1.0, 2.0]
+#       -> the beta grid points (only "at least 3 values including 0" is fixed).
+#          Retired by D26; no point is chosen here.
+#   [small_instance].n_players = 50, n_games = 5
+#       -> the Small_Instance size B5 solves on. Matches the smallest E6 size.
+#          Retired by D26; kept for reference only.
+
+id = "beta"
+base = "baseline"
+description = "Beta sensitivity: Weighted_Variant (B5) over alpha x beta on small instances."
+
+[run]
+methods = ["B5"]                                 # Weighted_Variant is solved by the Exact_Solver
+encoding = "weighted_variant"                    # select the single-solve weighted objective (Req 9.12)
+
+[grid]
+# Full cross product alpha x beta (Req 14.1(ii)).
+alpha = [0.0, 0.25, 0.5, 0.75, 1.0]              # FIXED by Req 14.1(ii)
+beta = [0.0, 0.5, 1.0, 2.0]                      # retired (D26): kept for reference only, not run
+
+# Small_Instance that B5 solves on (Req 14.1(ii)).
+[small_instance]
+n_players = 50                                   # retired (D26): kept for reference only, not run
+n_games = 5                                      # retired (D26): kept for reference only, not run

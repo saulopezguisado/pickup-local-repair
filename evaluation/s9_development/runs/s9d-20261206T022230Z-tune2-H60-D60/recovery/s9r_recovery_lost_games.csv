@@ -1,0 +1,8 @@
+config_id,cancel_prob,method,seed,lost_games,restored_games,recovery_rate,recovery_rate_undefined_reason,identity_applicable,identity_passed,source_csv
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H60-D60,1301,4.0,2.0,0.5,,True,True,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H60-D60,1302,2.0,2.0,1.0,,True,True,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H60-D60,1304,6.0,4.0,0.6666666666666666,,True,True,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H60-D60,1306,2.0,1.0,0.5,,True,True,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H60-D60,1307,2.0,2.0,1.0,,True,True,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H60-D60,1308,1.0,0.0,0.0,,True,True,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H60-D60,1309,2.0,0.0,0.0,,True,True,recovery/s9r_recovery_raw.csv

@@ -1,0 +1,32 @@
+# e3c_correlated.toml — E3C correlated cancellation (Req 12.11, decision D23)
+#
+# INPUT PARAMETERS, not results. Run B1,B2,B3,B4,Proposed at p = 0.10 with the
+# correlation between cancellation events swept over rho in {0, 0.25, 0.5}.
+# Every other parameter is held at the E3 values. simulate = true, so every
+# Method sees the same pre-sampled event stream per seed (Req 13.14, 12.7).
+
+# ADDED 2026-11-16 (V3.A17, decision D29; Req 20.4): the three cancellation
+# recovery variants Proposed-NER, Proposed-GR and Proposed-BLR are appended to
+# [run].methods after the existing five, so E3C runs eight methods. Each variant
+# sees the same event stream as the other methods. No other value changed.
+id = "E3C"
+base = "baseline"
+description = "E3C correlated cancellation (Req 12.11, decision D23): rho in {0, 0.25, 0.5} at p = 0.10."
+simulate = true
+
+[run]
+methods = ["B1", "B2", "B3", "B4", "Proposed", "Proposed-NER", "Proposed-GR", "Proposed-BLR"]
+n_seeds = 30                                    # seeds 1000-1029, inherited from baseline
+
+[sim]
+# -> evaluation.simulator.SimParams (field names match exactly).
+arrival_rate_per_min = 0.0063                   # same lambda as e3_cancellation.toml
+horizon_min = 180.0                             # same horizon H as e3_cancellation.toml
+cancel_prob = 0.10                              # p = 0.10 for every sweep point
+cancel_time_dist = "uniform"
+correlation_rho = 0.0                           # overridden by the sweep below
+
+[sweep]
+# Overrides sim.correlation_rho; one configuration per value.
+field = "sim.correlation_rho"
+values = [0.0, 0.25, 0.5]

@@ -1,0 +1,10 @@
+config_id,cancel_prob,method,n_planned,n_raw,n_missing,n_defined,min_required,gate_rule,gate_passed,evidence_status,defined_seed_list_hash
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H30-D15,10,10,0,10,9,10:9,True,development-only,23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H30-D30,10,10,0,10,9,10:9,True,development-only,23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H30-D60,10,10,0,10,9,10:9,True,development-only,23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H60-D15,10,10,0,10,9,10:9,True,development-only,23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H60-D30,10,10,0,10,9,10:9,True,development-only,23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H60-D60,10,10,0,10,9,10:9,True,development-only,23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H120-D15,10,10,0,10,9,10:9,True,development-only,23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H120-D30,10,10,0,10,9,10:9,True,development-only,23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H120-D60,10,10,0,10,9,10:9,True,development-only,23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99

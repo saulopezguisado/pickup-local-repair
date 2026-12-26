@@ -1,0 +1,3 @@
+method,replications,seeds_with_lost_game,lost_games,lost_formed_at_kickoff,share_lost_formed_at_kickoff,lost_emptied_in_event,share_lost_emptied_in_event,lost_recovered_in_event,share_lost_recovered_in_event,emptied_games,emptied_partial_roster_games,emptied_formed_at_kickoff,emptied_refilled_before_kickoff,players_in_emptied_games,players_moved,players_cancelled,players_none,solves,solves_feasible,solves_failed,solve_runtime_max_s,share_of_limit_max
+S9-Recovery-CPSAT,10,9,16,2,0.125,15,0.9375,1,0.0625,59,44,2,31,445,37,19,389,122,0,0,0.0094627500511705,0.0001577125008528
+S9-Recovery-Main,10,10,42,21,0.5,0,0.0,18,0.42857142857142855,0,0,0,0,0,0,0,0,0,0,0,,

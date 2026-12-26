@@ -1,0 +1,9 @@
+# Global-CP development diagnostic (R14): Baseline_Cell, seeds 1300 to 1309.
+# 900 s because Global-CP took up to 282 s in v4 (task 3 text).
+run_type = "diagnostic"
+cells = ["S10_BASE"]
+methods = ["S9-Recovery-CPSAT", "S9-Recovery-Main"]
+default_timeout_s = 900.0
+[run]
+seed0 = 1300
+n_seeds = 10

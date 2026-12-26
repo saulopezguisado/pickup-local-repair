@@ -1,0 +1,7 @@
+config_id,method,seed,identity_checked,recovery_identity_ok,replay_consistent,event_replay_mismatch,time_zero_raw_sha256,failure_reason
+S9R_TUNE_p030,S9D-Recovery-Rolling-H120-D15,1302,True,True,True,False,2a6c379ec0c45ec0cc422a6b43cfb1bc33a4326d73f8a723cf6f9757cc71748b,
+S9R_TUNE_p030,S9D-Recovery-Rolling-H120-D15,1304,True,True,True,False,1dfa44e2a935928153f6ba40254ccade5b25c5cd2a10cdd011b7ba267b2d7fdb,
+S9R_TUNE_p030,S9D-Recovery-Rolling-H120-D15,1306,True,True,True,False,7fa88f128b4b62e65c3d04bc74aa42cff139432234e155e9ef051e814291b14c,
+S9R_TUNE_p030,S9D-Recovery-Rolling-H120-D15,1307,True,True,True,False,266f1d70580fb4583ec5ce503819e451ffefa9b0c2b15affc9458be975c9e9c0,
+S9R_TUNE_p030,S9D-Recovery-Rolling-H120-D15,1308,True,True,True,False,b94a302a88a386b2c6181d075529fe2a146fb5d62300204772d4e2450d214fe9,
+S9R_TUNE_p030,S9D-Recovery-Rolling-H120-D15,1309,True,True,True,False,272dde8abf58d766a11b81034f9c189127b36f283db4f9528441f11762423e46,

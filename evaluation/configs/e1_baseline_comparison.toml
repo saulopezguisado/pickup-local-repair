@@ -1,0 +1,29 @@
+# e1_baseline_comparison.toml — E1 baseline comparison (Req 13.1)
+#
+# INPUT PARAMETERS, not results. E1 runs B1,B2,B3,B4,Proposed on every seed of
+# every E1 configuration, and B5 ONLY on the named Small_Instance configuration,
+# with >= 30 seeds per configuration (Req 13.1; Appendix A1).
+#
+# Everything not set here is inherited from baseline.toml.
+#
+# [small_instance] is 250 players x 25 games, frozen by D20 (V3.A14, 2026-11-14 reopening).
+#   Reason: 50 x 5 forms no games for any method in the pilot (V3.10 gate (a)); 250 x 25 is the instance the professor reviewed in v2 (E6_250x25: B5 formation rate 0.113).
+# FIXED by requirements: n_seeds >= 30 (inherited). B5 runs on the small instance only.
+# B3-repair is in the methods list on all E1 configs, and on the small instance it is
+# reported beside B3 and B5 (D31, confirmed by Saul 2026-11-11).
+
+id = "E1"
+base = "baseline"
+description = "E1 baseline comparison across all methods; B5 on the small instance only."
+
+[run]
+methods = ["B1", "B2", "B3", "B3-repair", "B4", "Proposed"]
+n_seeds = 100                                   # D9 (approved 2026-11-10): primary comparison uses 100 seeds; seeds 1000-1029 are the pilot seeds
+
+# B5 runs only on this named small configuration (Req 13.1, Appendix A1).
+[small_instance]
+methods = ["B1", "B2", "B3", "B3-repair", "B4", "Proposed", "B5"]
+[small_instance.scenario]
+name = "E1_exact"
+n_players = 250                                  # frozen by D20 (V3.A14)
+n_games = 25                                     # frozen by D20 (V3.A14)

@@ -1,0 +1,65 @@
+factor,config_id,method,metric,n_paired,mean_cell,mean_baseline,mean_diff,ci_low,ci_high,p_uncorrected,p_correction,status,pairing_note,evidence_label
+arrivals,S10_AR_PEAK,B1,recovery_rate,176,0.86875,0.287594696969697,0.581155303030303,0.521401522202481,0.6395861207398411,7.510523987377081e-25,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,B1,churn_total,200,0.0,0.0,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,B1,runtime_s,200,0.05411504293791945,0.05752243831753726,-0.0034073953796178113,-0.0057312708802564625,-0.0012101863645110737,0.028597907880714913,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,B1,formation_rate_t0,200,0.4675,0.4675,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,B2,recovery_rate,182,0.8792124542124543,0.3012166405023548,0.5779958137100994,0.5173469517502003,0.6342292049944966,3.453173555489855e-25,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,B2,churn_total,200,0.0,0.0,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,B2,runtime_s,200,0.05465767169604074,0.05727212209487329,-0.0026144503988325585,-0.004965919869501715,-0.0002666092262214872,0.11255081915570728,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,B2,formation_rate_t0,200,0.491,0.491,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,B3,recovery_rate,179,0.8540037243947859,0.25977653631284914,0.5942271880819366,0.5332402213231898,0.6486033572262632,2.9484817945702036e-26,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,B3,churn_total,200,0.0,0.0,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,B3,runtime_s,200,0.059095086457673404,0.062480975571088455,-0.0033858891134150347,-0.00604194149462337,-0.0005008625370105537,0.013071094443603534,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,B3,formation_rate_t0,200,0.4635,0.4635,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,B4,recovery_rate,187,0.8378978864272982,0.2484848484848485,0.5894130379424497,0.5350590803272184,0.6422841967981763,7.323467477000704e-28,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,B4,churn_total,200,0.0,0.0,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,B4,runtime_s,200,0.05351734939264128,0.056799604829866394,-0.0032822554372251055,-0.005666800537194988,-0.0010167412206979172,0.04061435624058597,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,B4,formation_rate_t0,200,0.5089999999999999,0.5089999999999999,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-Main,recovery_rate,192,0.8446759259259258,0.4787955823112073,0.3658803436147186,0.3155704779569707,0.417937574858599,1.5543743851892295e-22,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-Main,churn_total,200,1.98,0.915,1.065,0.865,1.305,9.473644980367093e-17,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-Main,runtime_s,200,0.06897698436863715,0.07201612545875828,-0.0030391410901211245,-0.006252871598009611,0.0001353748764353873,0.17639177071900836,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-Main,formation_rate_t0,200,0.523,0.523,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,Proposed,recovery_rate,180,0.8997773368606703,0.571192680776014,0.3285846560846561,0.2675132626532788,0.3891945012994997,4.06649805848539e-16,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,Proposed,churn_total,200,4.69,2.24,2.45,2.08,2.885,6.599164869794519e-23,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,Proposed,runtime_s,200,0.05401760626817117,0.04909040834056208,0.0049271979276090845,0.0025047061448668657,0.007154206155124312,1.377634119352999e-06,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,Proposed,formation_rate_t0,200,0.4715,0.4715,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-LQ-Greedy,recovery_rate,190,0.9201355661881977,0.6340470494417862,0.2860885167464115,0.2395979426632162,0.33500627796719207,7.179348828325123e-19,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-LQ-Greedy,churn_total,200,4.845,2.14,2.705,2.275,3.1849999999999996,1.3572717213675436e-22,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-LQ-Greedy,runtime_s,200,0.15949469520011916,0.1716091653960757,-0.012114470195956527,-0.018922812798104517,-0.005510201123635727,0.003433861475412195,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-LQ-Greedy,formation_rate_t0,200,0.523,0.523,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-Rolling,recovery_rate,190,0.8742982456140351,0.565,0.30929824561403507,0.2589739071654604,0.35982453299135897,1.0837560547668857e-18,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-Rolling,churn_total,200,51.98,32.865,19.115,17.59,20.635,1.1187840844339067e-33,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-Rolling,runtime_s,200,1.6133622694481164,0.4737274595606141,1.1396348098875024,0.6105028428430127,2.096863965650453,0.006157352284613258,uncorrected,tested,,descriptive
+arrivals,S10_AR_PEAK,S9-Recovery-Rolling,formation_rate_t0,200,0.523,0.523,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,B1,recovery_rate,177,0.16045197740112993,0.285969868173258,-0.12551789077212808,-0.19182870189846699,-0.059322023410192395,0.00045643711221888514,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,B1,churn_total,200,0.0,0.0,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,B1,runtime_s,200,0.039959764613304236,0.05752243831753726,-0.017562673704233023,-0.020175942318067255,-0.015097589444957364,1.5826829193716044e-27,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,B1,formation_rate_t0,200,0.4675,0.4675,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,B2,recovery_rate,182,0.1389194139194139,0.3012166405023548,-0.16229722658294085,-0.22613131574288176,-0.10272931246219069,2.8993578367414093e-06,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,B2,churn_total,200,0.0,0.0,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,B2,runtime_s,200,0.040033456301316564,0.05727212209487329,-0.01723866579355672,-0.019829665986811622,-0.014767384066591551,2.475313139446084e-27,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,B2,formation_rate_t0,200,0.491,0.491,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,B3,recovery_rate,180,0.137037037037037,0.25833333333333336,-0.12129629629629629,-0.18194442777777778,-0.06388887443598638,7.249983932638508e-05,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,B3,churn_total,200,0.0,0.0,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,B3,runtime_s,200,0.04424094247398893,0.062480975571088455,-0.01824003309709952,-0.021080636150927864,-0.015549312087523586,7.240392713943393e-26,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,B3,formation_rate_t0,200,0.4635,0.4635,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,B4,recovery_rate,187,0.12067736185383242,0.2484848484848485,-0.12780748663101604,-0.18217465596581203,-0.07332560402275057,3.0793618916844175e-05,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,B4,churn_total,200,0.0,0.0,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,B4,runtime_s,200,0.039649829966947395,0.056799604829866394,-0.017149774862919,-0.019741784213883496,-0.014697172576799462,5.072294462867146e-27,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,B4,formation_rate_t0,200,0.5089999999999999,0.5089999999999999,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-Main,recovery_rate,192,0.40841281114718614,0.4787955823112073,-0.07038277116402115,-0.11337028109512376,-0.029561450738960084,0.0019206663349261585,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-Main,churn_total,200,0.74,0.915,-0.175,-0.285,-0.08,0.0012916826820862039,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-Main,runtime_s,200,0.04967959896195676,0.07201612545875828,-0.022336526496801526,-0.025898001686295153,-0.01905973482460248,1.6530447906649871e-25,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-Main,formation_rate_t0,200,0.523,0.523,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,Proposed,recovery_rate,180,0.4849162257495591,0.571192680776014,-0.08627645502645503,-0.13950679455525478,-0.03922823233434967,0.0017941367687721928,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,Proposed,churn_total,200,0.95,2.24,-1.29,-1.6950000000000003,-0.95,2.3740587854023415e-11,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,Proposed,runtime_s,200,0.03176126671023662,0.04909040834056208,-0.017329141630325468,-0.019880848369734732,-0.014906941623009703,2.165901090669062e-28,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,Proposed,formation_rate_t0,200,0.4715,0.4715,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-LQ-Greedy,recovery_rate,190,0.5677836052836052,0.6340470494417862,-0.06626344415818099,-0.1084181389181709,-0.02805703869468506,0.0016934093312011215,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-LQ-Greedy,churn_total,200,2.2,2.14,0.06,-0.03,0.165,0.21737881661770442,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-LQ-Greedy,runtime_s,200,0.12031158621422942,0.1716091653960757,-0.05129757918184623,-0.05905999351084537,-0.044040608987774045,1.2442203834778038e-26,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-LQ-Greedy,formation_rate_t0,200,0.523,0.523,0.0,0.0,0.0,,uncorrected,no difference,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-Rolling,recovery_rate,190,0.4858521303258146,0.565,-0.07914786967418545,-0.11983372859552499,-0.041353390486936384,0.00014659848229943827,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-Rolling,churn_total,200,31.83,32.865,-1.035,-1.985,-0.105,0.017678342493765268,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-Rolling,runtime_s,200,0.31086586603196337,0.4737274595606141,-0.1628615935286507,-0.18497894335639342,-0.14288460913746198,4.962749613726e-33,uncorrected,tested,,descriptive
+arrivals,S10_AR_BURST,S9-Recovery-Rolling,formation_rate_t0,200,0.523,0.523,0.0,0.0,0.0,,uncorrected,no difference,,descriptive

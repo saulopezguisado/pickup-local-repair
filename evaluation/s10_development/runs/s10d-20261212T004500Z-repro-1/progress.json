@@ -1,0 +1,14 @@
+{
+  "completed_replications": 70,
+  "current": {
+    "config_id": "S9R_FINAL_p030",
+    "seed": 1509
+  },
+  "elapsed_s": 90.12037470797077,
+  "estimated_remaining_s": 0.0,
+  "planned_replications": 70,
+  "projected_end_utc": "2026-12-12T01:04:12Z",
+  "projection_label": "estimate from the mean measured time per completed Replication",
+  "run_id": "s10d-20261212T004500Z-repro-1",
+  "updated_utc": "2026-12-12T01:04:12Z"
+}

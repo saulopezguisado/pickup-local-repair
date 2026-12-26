@@ -1,0 +1,19 @@
+# e4_search_radius.toml — E4 search radius (Req 13.4)
+#
+# INPUT PARAMETERS, not results. Run B1,B2,B3,B4,Proposed at EXACTLY
+# r in {2, 5, 10, 20} miles, holding every other parameter at the baseline
+# values (Req 13.4). Everything else is inherited from baseline.toml.
+#
+# FIXED by Req 13.4: the radius sweep below.
+
+id = "E4"
+base = "baseline"
+description = "E4 search radius: methods at r in {2,5,10,20} miles."
+
+[run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+
+[sweep]
+# Overrides config.radius_mi; one configuration per value (Req 13.4, FIXED).
+field = "config.radius_mi"
+values = [2.0, 5.0, 10.0, 20.0]

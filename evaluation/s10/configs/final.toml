@@ -1,0 +1,11 @@
+# S10 run type "final" (operating rule 7). All 21 Cells; methods from base.toml and cells.toml.
+run_type = "final"
+cells = "all"
+default_timeout_s = 300.0
+
+[run]
+seed0 = 1700
+n_seeds = 200
+
+# Extension_Seeds (1900 to 2299) are read from S10_Amendment_V2 only (R2.2, R12.12).
+extension_seeds_from_v2 = true

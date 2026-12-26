@@ -1,0 +1,18 @@
+{
+  "determinism_identical": true,
+  "evaluator_obj_equal_all": true,
+  "hash_seeds": [
+    1,
+    2,
+    3
+  ],
+  "identity_all": true,
+  "method": "S9-B3-repair",
+  "n_edges_mean": 133.45,
+  "n_rows": 60,
+  "run_id": "s9d-20261204T014600Z-c12dev",
+  "runtime_mean": 0.0018247750820592045,
+  "runtime_median": 0.0017700835596770048,
+  "selection_path": "fallback",
+  "violations_zero": true
+}

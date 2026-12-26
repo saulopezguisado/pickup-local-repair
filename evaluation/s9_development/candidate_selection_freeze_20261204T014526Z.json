@@ -1,0 +1,72 @@
+{
+  "all_zero_source_effect": false,
+  "all_zero_source_effect_status": "measured",
+  "all_zero_stop_rule_met": false,
+  "alternative_mechanism_approved": false,
+  "diagnostic_run_id": "s9d-20261203T205410Z-7db67d211c",
+  "frozen_utc": "2026-12-04T01:45:26.079564+00:00",
+  "method_code_sha256": "191af059383f7f82ced3a651eed49894e50e48c9a608ad7c7575c90ce8885797",
+  "method_id": "S9-V4-LS",
+  "note": "Frozen before any candidate/ablation run; no candidate effect inspected.",
+  "provenance": {
+    "additive_marginal": {
+      "free": {
+        "250x25": 0.04933333333333335,
+        "500x10": 0.07
+      },
+      "surplus": {
+        "250x25": 0.0,
+        "500x10": 0.0
+      },
+      "unformed": {
+        "250x25": 0.0,
+        "500x10": 0.0
+      }
+    },
+    "component_switches": {
+      "direct_source_fill": true,
+      "donor_supported_fill": false,
+      "quality_exchange": true,
+      "unformed_rebuild": true
+    },
+    "diagnostic_run_id": "s9d-20261203T205410Z-7db67d211c",
+    "donor_macro_sources": [],
+    "donor_macro_switches": {
+      "free": false,
+      "unformed": false
+    },
+    "pair_synergy_min": {
+      "free_surplus": {
+        "250x25": 0.0013333333333333333,
+        "500x10": 0.0033333333333333335
+      },
+      "unformed_surplus": {
+        "250x25": 0.0,
+        "500x10": 0.0
+      }
+    },
+    "rule": "actual-start additive marginal mean(Add-s - Add-none) > 0 at either primary size; union across 500x10 and 250x25; subtractive diagnostics kept separate",
+    "seed_range": [
+      1300,
+      1329
+    ],
+    "source_mask": [
+      "free"
+    ]
+  },
+  "search_spec": {
+    "beam_width": 8,
+    "donor_macro_sources": [],
+    "enable_direct_source_fill": true,
+    "enable_donor_supported_fill": false,
+    "enable_quality_exchange": true,
+    "enable_unformed_rebuild": true,
+    "source_mask": [
+      "free"
+    ],
+    "start_tie": "B3-repair"
+  },
+  "search_spec_sha256": "579aae42976b00fdcecb81c198ffe5ee68e1e60994ac5a56fa974f02c252febc",
+  "selection_path": "candidate",
+  "stage": "candidate_selection_freeze"
+}

@@ -1,0 +1,1 @@
+config_id,method,seed,seed_block,reason,description,excluded_from_aggregates,viol_ineligible,viol_over_capacity,viol_overlap,viol_duplicate,run_id,stage,timestamp_utc,consecutive_excluded,counter_values

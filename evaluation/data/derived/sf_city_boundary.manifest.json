@@ -1,0 +1,22 @@
+{
+  "source_file": "tl_2023_06_place.shp",
+  "source_md5": "571ed92f021e375366496dbdbcf8db08",
+  "boundary": {
+    "kind": "TIGER/Line place (legal boundary, includes bay water)",
+    "source": "tl_2023_06_place.shp",
+    "placefp": "67000",
+    "geoid": "0667000",
+    "aland_km2": 121.0,
+    "awater_km2": 479.7
+  },
+  "geometry_type": "MultiPolygon",
+  "bounds_min_lon_min_lat_max_lon_max_lat": [
+    -123.173825,
+    37.63983,
+    -122.28178,
+    37.929824
+  ],
+  "licence": "U.S. Census Bureau TIGER/Line, public domain (U.S. government work)",
+  "generated_utc": "2026-11-11T01:03:32+00:00",
+  "shapely_version": "2.2.0"
+}

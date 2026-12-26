@@ -1,0 +1,32 @@
+# e3k_near_kickoff.toml — E3K near-kickoff cancellation timing (V3.A9, Req 12.3, 20.4)
+#
+# Same grid, arrival process and horizon as E3 (e3_cancellation.toml). The only
+# change is the timing of cancellations: a cancelling Player cancels in the 60 minutes
+# before the earliest eligible kickoff still ahead of that Player (Simulator
+# `near_kickoff`, evaluation/simulator.py). Players with no such Game keep the
+# uniform window.
+#
+# FIXED by the V3.A9 task text: the p sweep, cancel_time_dist = "near_kickoff",
+# and the 30 seeds below.
+# Arrival rate and horizon are copied from E3 (lambda = 0.0063 per min, H = 180 min).
+
+id = "E3K"
+base = "baseline"
+description = "E3K near-kickoff cancellations: dynamic runs at p in {0,0.01,0.05,0.10,0.20,0.30}, cancellations within the 60 minutes before kickoff."
+simulate = true
+
+[run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+n_seeds = 30                                    # V3.A9: 30 seeds (seeds 1000-1029 from the baseline seed0)
+
+[sim]
+# -> evaluation.simulator.SimParams (field names match exactly). Copied from E3.
+arrival_rate_per_min = 0.0063                     # lambda = 0.0063 per min over [origin, latest kickoff), as in E3
+horizon_min = 180.0                              # H = 180 min before the earliest kickoff (run start), as in E3
+cancel_prob = 0.0                                # overridden by the sweep below
+cancel_time_dist = "near_kickoff"                # Req 12.3: cancellation falls in the 60 minutes before kickoff
+
+[sweep]
+# Overrides sim.cancel_prob; the E3 grid (Req 13.3).
+field = "sim.cancel_prob"
+values = [0.0, 0.01, 0.05, 0.10, 0.20, 0.30]

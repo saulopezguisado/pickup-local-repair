@@ -1,0 +1,117 @@
+{
+  "amendment_ancestor_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "amendment_path": "/Users/saullopez/LTU Assignments/Senior Project/.kiro/specs/s9-static-formation-recovery-v4/amendment.json",
+  "amendment_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "code_git_commit": "",
+  "command_line": "'/Users/saullopez/LTU Assignments/Senior Project/evaluation/s9/runner.py' --config evaluation/configs/s9/s9_candidate_ablation.toml --run-type candidate_ablation --run-id s9d-20261204T024300Z-c12abl --diagnostic-run-id s9d-20261203T205410Z-7db67d211c",
+  "config_ids": [
+    "S9D_ABLATION_500x10",
+    "S9D_ABLATION_250x25"
+  ],
+  "config_sha256": "1b5c58d09234310049688ccab6dad2f0ca6e17982f3baaaa48d8268791873459",
+  "diagnostic_run_id": "s9d-20261203T205410Z-7db67d211c",
+  "ended_utc": "2026-12-04T08:55:49.326557+00:00",
+  "evidence_status": "development-only",
+  "exit_code": 0,
+  "experiment": "S9D",
+  "family_definitions": {
+    "development": "S9_DEVELOPMENT",
+    "recovery_exploratory": "S9_RECOVERY_EXPLORATORY",
+    "recovery_primary": "S9_RECOVERY_PRIMARY",
+    "secondary_descriptive": "S9_SECONDARY_DESCRIPTIVE",
+    "static_fallback": "S9_FALLBACK_STATIC",
+    "static_primary": "S9_PRIMARY_STATIC"
+  },
+  "family_id": "S9_DEVELOPMENT",
+  "freeze_record_sha256": "",
+  "method_code_sha256": {
+    "S9-V4-LS": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2",
+    "S9-V4-LS-no_compound": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2",
+    "S9-V4-LS-no_donor_macro": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2",
+    "S9-V4-LS-no_quality": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2",
+    "S9-V4-LS-no_surplus": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2",
+    "S9-V4-LS-no_unformed_rebuild": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2"
+  },
+  "method_ids": [
+    "S9-V4-LS",
+    "S9-V4-LS-no_compound",
+    "S9-V4-LS-no_donor_macro",
+    "S9-V4-LS-no_unformed_rebuild",
+    "S9-V4-LS-no_quality",
+    "S9-V4-LS-no_surplus"
+  ],
+  "method_roles": {
+    "S9-V4-LS": "candidate",
+    "S9-V4-LS-no_compound": "candidate",
+    "S9-V4-LS-no_donor_macro": "candidate",
+    "S9-V4-LS-no_quality": "candidate",
+    "S9-V4-LS-no_surplus": "candidate",
+    "S9-V4-LS-no_unformed_rebuild": "candidate"
+  },
+  "method_versions": {
+    "S9-V4-LS": "s9-v1",
+    "S9-V4-LS-no_compound": "s9-v1",
+    "S9-V4-LS-no_donor_macro": "s9-v1",
+    "S9-V4-LS-no_quality": "s9-v1",
+    "S9-V4-LS-no_surplus": "s9-v1",
+    "S9-V4-LS-no_unformed_rebuild": "s9-v1"
+  },
+  "parent_config_hashes": {
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_candidate_ablation.toml": "1b5c58d09234310049688ccab6dad2f0ca6e17982f3baaaa48d8268791873459",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4",
+    "evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "evaluation/configs/s9/s9_candidate_ablation.toml": "1b5c58d09234310049688ccab6dad2f0ca6e17982f3baaaa48d8268791873459",
+    "evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4"
+  },
+  "resume_of": null,
+  "row_counts": {
+    "failures.csv": 0,
+    "static/s9d_static_agg.csv": 372,
+    "static/s9d_static_raw.csv": 360
+  },
+  "run_id": "s9d-20261204T024300Z-c12abl",
+  "run_type": "candidate_ablation",
+  "seed_range": [
+    1300,
+    1329
+  ],
+  "seed_role": "development",
+  "seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309,
+    1310,
+    1311,
+    1312,
+    1313,
+    1314,
+    1315,
+    1316,
+    1317,
+    1318,
+    1319,
+    1320,
+    1321,
+    1322,
+    1323,
+    1324,
+    1325,
+    1326,
+    1327,
+    1328,
+    1329
+  ],
+  "started_utc": "2026-12-04T08:47:35.743370+00:00",
+  "status": "complete",
+  "worker_model": "fresh_process_per_replication"
+}

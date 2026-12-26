@@ -1,0 +1,2 @@
+experiment,config_id,method,seed,failure_type,description,viol_ineligible,viol_over_capacity,viol_overlap,viol_duplicate,run_id,stage,timestamp_utc,consecutive_excluded
+S9R,S9R_FINAL_p020,S9-Recovery-CPSAT,1668,timeout,exceeded per-run time limit of 300.0s,0,0,0,0,s9c-20261207T082806Z-recovery,recovery,2026-12-07T17:30:41.891290+00:00,1

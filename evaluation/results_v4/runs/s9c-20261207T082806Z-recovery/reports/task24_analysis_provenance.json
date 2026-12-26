@@ -1,0 +1,35 @@
+{
+  "addendum_path": ".kiro/specs/s9-static-formation-recovery-v4/amendment_recovery_v2.json",
+  "addendum_sha256": "76f3faf75b8e30a60640d864846e42cc5dd93818910f70e040998a2e9a1bb190",
+  "driver_sha256": "9fa9d2fb840e98b49a485c88063e29ad02d867a3336093d1741773ba1f7841c9",
+  "evidence_status": "confirmatory (p=0.30 only); p=0.20 exploratory",
+  "exploratory_config_id": "S9R_FINAL_p020",
+  "ordered_pairs": [
+    [
+      "S9-Recovery-Main",
+      "S9-Recovery-LQ-Greedy"
+    ],
+    [
+      "S9-Recovery-Main",
+      "S9-Recovery-CPSAT"
+    ],
+    [
+      "S9-Recovery-Main",
+      "S9-Recovery-Rolling"
+    ]
+  ],
+  "outputs": [
+    "reports/s9r_recovery_exploratory_stats.csv",
+    "reports/s9r_recovery_mechanism_holm_check.csv",
+    "reports/s9r_recovery_mechanism_stats.csv",
+    "reports/s9r_recovery_primary_holm_check.csv",
+    "reports/s9r_recovery_primary_stats.csv",
+    "reports/s9r_recovery_runtime_holm_check.csv",
+    "reports/s9r_recovery_runtime_stats.csv",
+    "reports/s9r_recovery_secondary_stats.csv"
+  ],
+  "primary_config_id": "S9R_FINAL_p030",
+  "raw_sha256": "a4b0568c0032e750a268dd40f1e6e555a8d61dddc438df6cc50daeedfd7ecea1",
+  "run_id": "s9c-20261207T082806Z-recovery",
+  "solver_events_sha256": "98d1dd1e122fb951c1643a3e085c229bb44c320fb2612d965d41690075f2a3aa"
+}

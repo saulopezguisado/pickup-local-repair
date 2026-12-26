@@ -1,0 +1,36 @@
+# s9_confirmatory_static.toml - S9 confirmatory static cells (R5/R9).
+#
+# New S9 config; the frozen v3 baseline.toml is the parent and is never edited.
+# Canonical ids S9C_STATIC_500x10 and S9C_STATIC_250x25, Confirmatory_Seeds
+# 1400-1499 (100 seeds) at both sizes, output under evaluation/results_v4.
+#
+# Selected path (approved v2, 2026-12-06): conditionally pre-approved
+# B3-repair fallback.  S9-Static-Main resolves to the unchanged v3 B3-repair
+# heuristic, so there is no separate B3-repair self-row; the fallback family
+# S9_FALLBACK_STATIC tests S9-Static-Main (= B3-repair) minus Proposed.
+# B1-B4 are descriptive baselines.  Loading this file runs nothing.
+id = "S9C_static"
+description = "Confirmatory static cells under the fallback path (S9-Static-Main resolves to B3-repair)."
+base = "baseline"
+selection_path = "fallback"
+config_ids = ["S9C_STATIC_500x10", "S9C_STATIC_250x25"]
+output_dir = "evaluation/results_v4"
+
+[run]
+seed0 = 1400
+n_seeds = 100
+methods = ["S9-Static-Main", "Proposed", "B1", "B2", "B3", "B4"]
+
+[[cells]]
+config_id = "S9C_STATIC_500x10"
+n_players = 500
+n_games = 10
+[cells.scenario]
+name = "S9C_STATIC_500x10"
+
+[[cells]]
+config_id = "S9C_STATIC_250x25"
+n_players = 250
+n_games = 25
+[cells.scenario]
+name = "S9C_STATIC_250x25"

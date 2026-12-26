@@ -1,0 +1,108 @@
+# scenarios.toml — scenarios A–H (Req 13.8, 13.14)
+#
+# INPUT PARAMETERS, not results. Each scenario's FULL parameter set is stored
+# here and copied into the Manifest of its result files (Req 13.8). Every
+# scenario starts from baseline.toml and overrides only what Req 13.8 names.
+#
+# Fixed scenario definitions (Req 13.8):
+#   A sparse            -> player count BELOW baseline
+#   B high density      -> player count ABOVE baseline
+#   C r = 2 mi          -> config.radius_mi = 2
+#   D r = 20 mi         -> config.radius_mi = 20
+#   E p in {0.05,0.10,0.20,0.30}  -> dynamic (Simulator), cancel_prob sweep
+#   F p in {0.01,0.05,0.10}       -> dynamic (Simulator), cancel_prob sweep
+#   G tight availability          -> scenario.availability = "tight"
+#   H high temporal overlap       -> scenario.availability = "broad"
+# Scenarios E and F run through the Simulator so every Method sees the same
+# pre-sampled stream per seed (Req 13.14): simulate = true.
+#
+# FROZEN VALUES (V3.A14, decision D25, 2026-11-11):
+#   [A].scenario.n_players = 40  -> "below baseline" (baseline 500); exact value
+#                                    frozen at 40 Players by D25 (V3.A14, 2026-11-11).
+#   [B].scenario.n_players = 1000 -> "above baseline"; frozen at 1000 Players by D25
+#                                    (V3.A14, 2026-11-11).
+#   [E].sim / [F].sim arrival_rate_per_min, horizon_min
+#                                -> dynamic arrival rate and horizon; set to E3 values
+#                                   (λ 0.0063, 180 min) by D25 (V3.A14, 2026-11-11).
+# The r values (C,D), the p grids (E,F), and the presets (G,H) are FIXED by
+# Req 13.8.
+
+[A]
+base = "baseline"
+description = "Scenario A — sparse (player count below baseline)."
+[A.run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+[A.scenario]
+name = "A_sparse"
+n_players = 40                                   # well below baseline (500); sparse contrast
+
+[B]
+base = "baseline"
+description = "Scenario B — high density (player count above baseline)."
+[B.run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+[B.scenario]
+name = "B_high_density"
+n_players = 1000                                 # above baseline (baseline now 500); high-density contrast
+
+[C]
+base = "baseline"
+description = "Scenario C — r = 2 mi."
+[C.run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+[C.config]
+radius_mi = 2.0                                  # FIXED by Req 13.8
+
+[D]
+base = "baseline"
+description = "Scenario D — r = 20 mi."
+[D.run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+[D.config]
+radius_mi = 20.0                                 # FIXED by Req 13.8
+
+[E]
+base = "baseline"
+description = "Scenario E — p in {0.05,0.10,0.20,0.30} (dynamic)."
+simulate = true
+[E.run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+[E.sim]
+arrival_rate_per_min = 0.0063                     # about 50 arrivals over the window (PROTOCOL_v3 D5, D5b revised 2026-11-10)
+horizon_min = 180.0                              # v3 (D5b)
+cancel_prob = 0.0                                # overridden by the sweep
+cancel_time_dist = "uniform"
+[E.sweep]
+field = "sim.cancel_prob"
+values = [0.05, 0.10, 0.20, 0.30]                # FIXED by Req 13.8
+
+[F]
+base = "baseline"
+description = "Scenario F — p in {0.01,0.05,0.10} (dynamic)."
+simulate = true
+[F.run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+[F.sim]
+arrival_rate_per_min = 0.0063                     # about 50 arrivals over the window (PROTOCOL_v3 D5, D5b revised 2026-11-10)
+horizon_min = 180.0                              # v3 (D5b)
+cancel_prob = 0.0                                # overridden by the sweep
+cancel_time_dist = "uniform"
+[F.sweep]
+field = "sim.cancel_prob"
+values = [0.01, 0.05, 0.10]                      # FIXED by Req 13.8
+
+[G]
+base = "baseline"
+description = "Scenario G — tight availability preset."
+[G.run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+[G.scenario]
+availability = "tight"                           # FIXED by Req 13.8
+
+[H]
+base = "baseline"
+description = "Scenario H — high temporal overlap (broad availability preset)."
+[H.run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+[H.scenario]
+availability = "broad"                           # FIXED by Req 13.8

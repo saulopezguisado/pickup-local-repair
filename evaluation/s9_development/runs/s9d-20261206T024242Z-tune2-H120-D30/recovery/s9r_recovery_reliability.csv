@@ -1,0 +1,2 @@
+config_id,cancel_prob,method,n_planned,n_raw,n_missing,n_defined,min_required,gate_rule,gate_passed,evidence_status,defined_seed_list_hash
+S9R_TUNE_p030,0.3,S9D-Recovery-Rolling-H120-D30,10,6,4,6,9,10:9,False,development-only,b1911f5d0485a565dcd7b65acb50b51d83ab030674dc8bd450504bb34ee41fc7

@@ -1,0 +1,7 @@
+config_id,method,n_raw_rows,n_planned,n_failure_rows_solver_failed,n_failure_rows_total,n_solver_event_rows,n_solves_failed_status,n_seeds_with_failed_solve,solver_status_counts,raw_solver_status_counts
+S9R_FINAL_p020,S9-Recovery-LQ-Greedy,200,200,0,0,0,0,0,{},"{"""": 200}"
+S9R_FINAL_p020,S9-Recovery-CPSAT,199,200,0,1,1562,0,0,"{""FEASIBLE"": 7, ""OPTIMAL"": 1554}","{""FEASIBLE"": 3, ""OPTIMAL"": 196}"
+S9R_FINAL_p020,S9-Recovery-Rolling,200,200,0,0,19648,0,0,"{""OPTIMAL"": 19648}","{""OPTIMAL"": 200}"
+S9R_FINAL_p030,S9-Recovery-LQ-Greedy,200,200,0,0,0,0,0,{},"{"""": 200}"
+S9R_FINAL_p030,S9-Recovery-CPSAT,200,200,0,0,2252,0,0,"{""FEASIBLE"": 28, ""OPTIMAL"": 2224}","{""FEASIBLE"": 7, ""OPTIMAL"": 193}"
+S9R_FINAL_p030,S9-Recovery-Rolling,200,200,0,0,23366,0,0,"{""OPTIMAL"": 23366}","{""OPTIMAL"": 200}"

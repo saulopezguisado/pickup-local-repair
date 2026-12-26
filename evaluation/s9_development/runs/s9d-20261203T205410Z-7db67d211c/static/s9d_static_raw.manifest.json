@@ -1,0 +1,266 @@
+{
+  "amendment_ancestor_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "amendment_path": "/Users/saullopez/LTU Assignments/Senior Project/.kiro/specs/s9-static-formation-recovery-v4/amendment.json",
+  "amendment_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "analysis_script_sha256": {
+    "evaluation/s9/__init__.py": "50638d1eb2765dfb39eb46fa04ea10a9514e4507df3fc8fa26758a70066b7c6a",
+    "evaluation/s9/amendment_guard.py": "09bfe85434c40058a4d2a605bedc2248f6e4fa9daaed42a7966ab1f51393aaae",
+    "evaluation/s9/analyze_exact.py": "a786fc0765976871ea39ee6c5ed7eafab0bdd09f656d96ce5b97f39ba299b6e5",
+    "evaluation/s9/analyze_recovery.py": "84d5a1ad5328f4944b2769f22e43b7841e281dca8f0415da4700fb7a1790aeec",
+    "evaluation/s9/analyze_static.py": "309de12c7f85e84ec13a24f686cf57956121775dfa2de18d3f381d25e593f331",
+    "evaluation/s9/config.py": "f2d82f6ed492d400e8823efba6e61d04c4809d830b496f1de0179dcff986c66e",
+    "evaluation/s9/diagnostics_report.py": "5c08cba430b8e8be70593707ea81588b6c63280b9bc44b4018088b1871e30ab6",
+    "evaluation/s9/freeze_guard.py": "285fea8f51edd2c2ed97b2c1b3afe12c770085e3198c97669736d8f813396dba",
+    "evaluation/s9/frozen_guard.py": "4739b3f958b13745dabd3e014af65b9cf92cd9c5ead70961800542b153d498d8",
+    "evaluation/s9/paths.py": "3cd0b4a7c6c7f98cc16c1942791b6854702ab9c3ce5b27ae22665e08cb46519d",
+    "evaluation/s9/runner.py": "deb689d311d339ee5efad30261257320327e2cb8fd4440959742e5bdc49210ae",
+    "evaluation/s9/schemas.py": "28f268e39daf1f3849c2cd0c450a832d320ca149aff45a65a6044e7b385e94d8",
+    "evaluation/s9/seed_guard.py": "716e72d85cb36138013f47a26e6d34eaaab5534e91419b8ff99ea11c5e22c017",
+    "evaluation/s9/test_gates.py": "f39ddded9144efb62a30d3bc8bb6c0d4c017c6be9dbc40a5200144f360e45d79"
+  },
+  "argv": [
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s9/runner.py",
+    "--config",
+    "evaluation/configs/s9/s9_development_diagnostics.toml",
+    "--run-type",
+    "diagnostic"
+  ],
+  "code_git_commit": "",
+  "command_line": "'/Users/saullopez/LTU Assignments/Senior Project/evaluation/s9/runner.py' --config evaluation/configs/s9/s9_development_diagnostics.toml --run-type diagnostic",
+  "config": {
+    "base": "baseline",
+    "cells": [
+      {
+        "config_id": "S9D_STATIC_500x10",
+        "n_games": 10,
+        "n_players": 500,
+        "scenario": {
+          "name": "S9D_STATIC_500x10"
+        }
+      },
+      {
+        "config_id": "S9D_STATIC_250x25",
+        "n_games": 25,
+        "n_players": 250,
+        "scenario": {
+          "name": "S9D_STATIC_250x25"
+        }
+      }
+    ],
+    "config_ids": [
+      "S9D_STATIC_500x10",
+      "S9D_STATIC_250x25"
+    ],
+    "description": "R4 two-direction source-attribution diagnostic at the two primary sizes.",
+    "id": "S9D_development_diagnostics",
+    "output_dir": "evaluation/s9_development",
+    "run": {
+      "methods": [
+        "Proposed",
+        "B3-repair",
+        "S9-Diag-Add-none",
+        "S9-Diag-Add-free",
+        "S9-Diag-Add-unformed",
+        "S9-Diag-Add-surplus",
+        "S9-Diag-Add-free_surplus",
+        "S9-Diag-Add-unformed_surplus",
+        "S9-Diag-Add-all",
+        "S9-Diag-Sub-all",
+        "S9-Diag-Sub-no_free",
+        "S9-Diag-Sub-no_unformed",
+        "S9-Diag-Sub-no_surplus",
+        "S9-Diag-Sub-none"
+      ],
+      "n_seeds": 30,
+      "seed0": 1300
+    }
+  },
+  "config_hashes": {
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_development_diagnostics.toml": "21c042ee521494ba80a92d8c9fc5319d08dc24ae2d051f1fc481f2399277f5f4",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4",
+    "evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "evaluation/configs/s9/s9_development_diagnostics.toml": "21c042ee521494ba80a92d8c9fc5319d08dc24ae2d051f1fc481f2399277f5f4",
+    "evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4"
+  },
+  "config_id": "S9D_STATIC_500x10",
+  "config_ids": [
+    "S9D_STATIC_500x10",
+    "S9D_STATIC_250x25"
+  ],
+  "config_sha256": "21c042ee521494ba80a92d8c9fc5319d08dc24ae2d051f1fc481f2399277f5f4",
+  "derivation": "unchanged Evaluator and metrics",
+  "derivation_lineage": {
+    "analysis_version": "s9-v1",
+    "derivation": "unchanged Evaluator and metrics",
+    "row_filter": "",
+    "source_csv": []
+  },
+  "diagnostic_run_id": "",
+  "evidence_status": "development-only",
+  "experiment": "S9D",
+  "family_definitions": {
+    "development": "S9_DEVELOPMENT",
+    "recovery_exploratory": "S9_RECOVERY_EXPLORATORY",
+    "recovery_primary": "S9_RECOVERY_PRIMARY",
+    "secondary_descriptive": "S9_SECONDARY_DESCRIPTIVE",
+    "static_fallback": "S9_FALLBACK_STATIC",
+    "static_primary": "S9_PRIMARY_STATIC"
+  },
+  "family_id": "S9_DEVELOPMENT",
+  "freeze_record_sha256": "",
+  "git_commit": "uncommitted",
+  "grids": null,
+  "hardware": {
+    "cpu_model": "Apple M5",
+    "logical_cores": 10,
+    "machine": "arm64",
+    "physical_cores": 10,
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "ram_gb": 24.0
+  },
+  "method_code_sha256": {
+    "B3-repair": "2b985319a6749c576efbe8148839afbd4488ab62f5455e4a648bd80dcffd9c2d",
+    "Proposed": "299254ed5be991f78b9f3956669a2d566d80369bc17804490b555838302ae757",
+    "S9-Diag-Add-all": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-free": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-free_surplus": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-none": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-surplus": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-unformed": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-unformed_surplus": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Sub-all": "4a318f0940e24e25f25919043b9fa93423187d79ce36a3ec9fb9e9ba754f2c99",
+    "S9-Diag-Sub-no_free": "4a318f0940e24e25f25919043b9fa93423187d79ce36a3ec9fb9e9ba754f2c99",
+    "S9-Diag-Sub-no_surplus": "4a318f0940e24e25f25919043b9fa93423187d79ce36a3ec9fb9e9ba754f2c99",
+    "S9-Diag-Sub-no_unformed": "4a318f0940e24e25f25919043b9fa93423187d79ce36a3ec9fb9e9ba754f2c99",
+    "S9-Diag-Sub-none": "4a318f0940e24e25f25919043b9fa93423187d79ce36a3ec9fb9e9ba754f2c99"
+  },
+  "method_ids": [
+    "Proposed",
+    "B3-repair",
+    "S9-Diag-Add-none",
+    "S9-Diag-Add-free",
+    "S9-Diag-Add-unformed",
+    "S9-Diag-Add-surplus",
+    "S9-Diag-Add-free_surplus",
+    "S9-Diag-Add-unformed_surplus",
+    "S9-Diag-Add-all",
+    "S9-Diag-Sub-all",
+    "S9-Diag-Sub-no_free",
+    "S9-Diag-Sub-no_unformed",
+    "S9-Diag-Sub-no_surplus",
+    "S9-Diag-Sub-none"
+  ],
+  "method_roles": {
+    "B3-repair": "reference",
+    "Proposed": "reference",
+    "S9-Diag-Add-all": "variant",
+    "S9-Diag-Add-free": "variant",
+    "S9-Diag-Add-free_surplus": "variant",
+    "S9-Diag-Add-none": "variant",
+    "S9-Diag-Add-surplus": "variant",
+    "S9-Diag-Add-unformed": "variant",
+    "S9-Diag-Add-unformed_surplus": "variant",
+    "S9-Diag-Sub-all": "variant",
+    "S9-Diag-Sub-no_free": "variant",
+    "S9-Diag-Sub-no_surplus": "variant",
+    "S9-Diag-Sub-no_unformed": "variant",
+    "S9-Diag-Sub-none": "variant"
+  },
+  "method_versions": {
+    "B3-repair": "v3",
+    "Proposed": "v3",
+    "S9-Diag-Add-all": "s9-v1",
+    "S9-Diag-Add-free": "s9-v1",
+    "S9-Diag-Add-free_surplus": "s9-v1",
+    "S9-Diag-Add-none": "s9-v1",
+    "S9-Diag-Add-surplus": "s9-v1",
+    "S9-Diag-Add-unformed": "s9-v1",
+    "S9-Diag-Add-unformed_surplus": "s9-v1",
+    "S9-Diag-Sub-all": "s9-v1",
+    "S9-Diag-Sub-no_free": "s9-v1",
+    "S9-Diag-Sub-no_surplus": "s9-v1",
+    "S9-Diag-Sub-no_unformed": "s9-v1",
+    "S9-Diag-Sub-none": "s9-v1"
+  },
+  "packages": {
+    "hypothesis": "6.155.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "ortools": "9.15.6755",
+    "pandas": "3.0.3",
+    "pytest": "9.0.3",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2",
+    "statsmodels": "0.15.0"
+  },
+  "parent_config_paths": [
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/baseline.toml"
+  ],
+  "parent_config_sha256": [
+    "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4"
+  ],
+  "protocol_version": "2026-11-19",
+  "python": "3.13.13",
+  "region": null,
+  "result_file": "s9d_static_raw.csv",
+  "resume_of": "",
+  "row_filter": "",
+  "run_id": "s9d-20261203T205410Z-7db67d211c",
+  "seed_range": [
+    1300,
+    1329
+  ],
+  "seed_role": "development",
+  "seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309,
+    1310,
+    1311,
+    1312,
+    1313,
+    1314,
+    1315,
+    1316,
+    1317,
+    1318,
+    1319,
+    1320,
+    1321,
+    1322,
+    1323,
+    1324,
+    1325,
+    1326,
+    1327,
+    1328,
+    1329
+  ],
+  "solver": null,
+  "source_csv": [],
+  "sources": [],
+  "stats": {
+    "id": "stats",
+    "stats": {
+      "ci_method": "BCa",
+      "decimals": 6,
+      "n_permutations": 9999,
+      "n_resamples": 9999,
+      "perm_seed": 20250603,
+      "rng_seed": 20250602,
+      "zero_method": "wilcox"
+    }
+  },
+  "utc_timestamp": "2026-12-03T21:45:41.062571+00:00",
+  "worker_model": "fresh_process_per_replication"
+}

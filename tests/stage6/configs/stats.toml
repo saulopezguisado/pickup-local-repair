@@ -1,0 +1,17 @@
+# tests/stage6/configs/stats.toml — TINY test-only stats config (task 23.2)
+#
+# Fast fixture for the Stage 6 integration test (task 25.5). n_resamples and
+# n_permutations are INTENTIONALLY far below the production floors (>= 9,999 in
+# Req 15.6 / 15.13) so the statistics step runs in milliseconds. Never use these
+# values for the real run. INPUTS, not results.
+
+id = "stats"
+
+[stats]
+decimals = 6
+zero_method = "wilcox"
+n_resamples = 99                                  # test-only; production requires >= 9,999
+ci_method = "percentile"                          # test-only; cheaper than BCa for a 3-seed fixture
+rng_seed = 0
+n_permutations = 99                               # test-only; production requires >= 9,999
+perm_seed = 1

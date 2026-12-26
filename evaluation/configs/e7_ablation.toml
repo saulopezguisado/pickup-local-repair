@@ -1,0 +1,37 @@
+# e7_ablation.toml — E7 ablation (Req 13.7, 13.14; Appendix A2)
+#
+# INPUT PARAMETERS, not results. Run the full Proposed Method and each of the
+# five Ablation_Variants: without distance, without temporal compatibility,
+# without minimum roster (static flags, Req 10.6), without cancellation recovery,
+# and without churn penalty (dynamic flags, Req 11.9/11.10), scoring every
+# variant with the Evaluator (Req 13.7). The two dynamic variants
+# (no_recovery, no_churn_penalty) run through the Simulator so each sees the same
+# event stream per seed (Req 13.14): simulate = true for those.
+#
+# FIXED by Req 13.7 / Appendix A2: the method/variant list below (the five
+# variants are produced only through the Requirement 10.6/11.9/11.10 flags).
+# The dynamic variants reuse the E3 [sim] arrival/horizon values: lambda 0.0063,
+# H 180 min (V3.A14, D25).
+
+id = "E7"
+base = "baseline"
+description = "E7 ablation: full Proposed and its five ablation variants."
+
+# Static variants (scored statically; no Simulator).
+[static]
+methods = ["Proposed", "Proposed-no_distance", "Proposed-no_temporal", "Proposed-no_min_roster"]
+
+# Dynamic variants (run through the Simulator, Req 13.14).
+[dynamic]
+simulate = true
+methods = ["Proposed", "Proposed-no_recovery", "Proposed-no_churn_penalty"]
+
+[dynamic.sim]
+# -> evaluation.simulator.SimParams. Matches E3 (V3.A14, D25).
+arrival_rate_per_min = 0.0063                     # lambda = 0.0063 per min over [origin, latest kickoff): about 50 arrivals (PROTOCOL_v3 D5, D5b revised 2026-11-10)
+horizon_min = 180.0                              # H = 180 min (v3, D5b)
+cancel_prob = 0.10                               # p = 0.10 for the ablation runs (V3.A14, D25)
+cancel_time_dist = "uniform"
+
+[dynamic.config]
+gamma = 1.0                                      # churn penalty for the full/no_recovery variants; frozen gamma = 1.0 (V3.A14, D25)

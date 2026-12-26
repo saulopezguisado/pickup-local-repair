@@ -1,0 +1,125 @@
+{
+  "ablation_run_id": "s9d-20261204T024300Z-c12abl",
+  "argv": [
+    "evaluation/s9_development/task12_report.py",
+    "--candidate-run-id",
+    "s9d-20261204T014600Z-c12dev",
+    "--ablation-run-id",
+    "s9d-20261204T024300Z-c12abl",
+    "--diagnostic-run-id",
+    "s9d-20261203T205410Z-7db67d211c"
+  ],
+  "config": {
+    "base": "baseline",
+    "cells": [
+      {
+        "config_id": "S9D_ABLATION_500x10",
+        "n_games": 10,
+        "n_players": 500,
+        "scenario": {
+          "name": "S9D_ABLATION_500x10"
+        }
+      },
+      {
+        "config_id": "S9D_ABLATION_250x25",
+        "n_games": 25,
+        "n_players": 250,
+        "scenario": {
+          "name": "S9D_ABLATION_250x25"
+        }
+      }
+    ],
+    "config_ids": [
+      "S9D_ABLATION_500x10",
+      "S9D_ABLATION_250x25"
+    ],
+    "description": "Pre-registered V4_Local_Search component ablations at primary sizes.",
+    "id": "S9D_candidate_ablation",
+    "output_dir": "evaluation/s9_development",
+    "run": {
+      "methods": [
+        "S9-V4-LS",
+        "S9-V4-LS-no_compound",
+        "S9-V4-LS-no_donor_macro",
+        "S9-V4-LS-no_unformed_rebuild",
+        "S9-V4-LS-no_quality",
+        "S9-V4-LS-no_surplus"
+      ],
+      "n_seeds": 30,
+      "seed0": 1300
+    },
+    "selection_path": "candidate"
+  },
+  "derivation": "pre-registered paired component effects",
+  "diagnostic_run_id": "s9d-20261203T205410Z-7db67d211c",
+  "evidence_status": "development-only",
+  "git_commit": "uncommitted",
+  "grids": null,
+  "hardware": {
+    "cpu_model": "Apple M5",
+    "logical_cores": 10,
+    "machine": "arm64",
+    "physical_cores": 10,
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "ram_gb": 24.0
+  },
+  "packages": {
+    "hypothesis": "6.155.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "ortools": "9.15.6755",
+    "pandas": "3.0.3",
+    "pytest": "9.0.3",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2",
+    "statsmodels": "0.15.0"
+  },
+  "protocol_version": "2026-11-19",
+  "python": "3.13.13",
+  "region": null,
+  "result_file": "s9d_component_ablation.csv",
+  "run_id": "s9d-20261204T014600Z-c12dev",
+  "seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309,
+    1310,
+    1311,
+    1312,
+    1313,
+    1314,
+    1315,
+    1316,
+    1317,
+    1318,
+    1319,
+    1320,
+    1321,
+    1322,
+    1323,
+    1324,
+    1325,
+    1326,
+    1327,
+    1328,
+    1329
+  ],
+  "solver": null,
+  "sources": [
+    {
+      "path": "../s9d-20261204T024300Z-c12abl/static/s9d_static_raw.csv"
+    },
+    {
+      "path": "static/s9d_static_raw.csv"
+    }
+  ],
+  "stats": null,
+  "utc_timestamp": "2026-12-04T08:59:23.495085+00:00"
+}

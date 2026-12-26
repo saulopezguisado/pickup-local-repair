@@ -1,0 +1,10 @@
+# Reproduction check on v4 seeds (R20.1): the S9R_FINAL_p030 cell of the v4 config,
+# with only the seeds and the methods replaced. Timeout 300 s as in v4.
+run_type = "repro"
+source_config = "evaluation/configs/s9/s9_recovery_final.toml"
+source_cell = "S9R_FINAL_p030"
+methods = ["B1", "B2", "B3", "B4", "S9-Recovery-Main", "Proposed", "S9-Recovery-LQ-Greedy"]
+default_timeout_s = 300.0
+[run]
+seed0 = 1500
+n_seeds = 10

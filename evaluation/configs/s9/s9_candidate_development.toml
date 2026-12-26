@@ -1,0 +1,87 @@
+# s9_candidate_development.toml — S9 candidate development and exact grid.
+#
+# New S9 config; the frozen v3 baseline.toml is the parent and is never edited.
+# The candidate is provisional: production SearchSpec values stay unset in
+# engine/methods/s9_v4_local_search.py until task 12 applies the R4 rule.
+# Loading/validating this config does not run the candidate or select a source
+# mask.  If the B3-repair fallback is selected instead, task 12 uses the same
+# canonical cells with the S9-B3-repair id (identity/runtime/measurement only).
+#
+# Canonical ids:
+#   S9D_CAND_500x10, S9D_CAND_250x25 (primary static)
+#   S9D_CAND_EXACT_<size> for the five development exact sizes.
+# Seeds are Development_Seeds 1300-1329 (30 seeds), never 1400+.
+
+id = "S9D_candidate_development"
+description = "Provisional V4_Local_Search development static and exact cells."
+base = "baseline"
+selection_path = "candidate"
+config_ids = [
+  "S9D_CAND_500x10",
+  "S9D_CAND_250x25",
+  "S9D_CAND_EXACT_50x5",
+  "S9D_CAND_EXACT_100x10",
+  "S9D_CAND_EXACT_200x20",
+  "S9D_CAND_EXACT_250x25",
+  "S9D_CAND_EXACT_300x30",
+]
+output_dir = "evaluation/s9_development"
+
+[run]
+seed0 = 1300
+n_seeds = 30
+methods = ["S9-V4-LS", "Proposed", "B3-repair"]
+
+[[cells]]
+config_id = "S9D_CAND_500x10"
+n_players = 500
+n_games = 10
+[cells.scenario]
+name = "S9D_CAND_500x10"
+
+[[cells]]
+config_id = "S9D_CAND_250x25"
+n_players = 250
+n_games = 25
+[cells.scenario]
+name = "S9D_CAND_250x25"
+
+[[cells]]
+config_id = "S9D_CAND_EXACT_50x5"
+n_players = 50
+n_games = 5
+methods = ["B5", "S9-V4-LS", "Proposed", "B3-repair"]
+[cells.scenario]
+name = "S9D_CAND_EXACT_50x5"
+
+[[cells]]
+config_id = "S9D_CAND_EXACT_100x10"
+n_players = 100
+n_games = 10
+methods = ["B5", "S9-V4-LS", "Proposed", "B3-repair"]
+[cells.scenario]
+name = "S9D_CAND_EXACT_100x10"
+
+[[cells]]
+config_id = "S9D_CAND_EXACT_200x20"
+n_players = 200
+n_games = 20
+methods = ["B5", "S9-V4-LS", "Proposed", "B3-repair"]
+[cells.scenario]
+name = "S9D_CAND_EXACT_200x20"
+
+[[cells]]
+config_id = "S9D_CAND_EXACT_250x25"
+n_players = 250
+n_games = 25
+methods = ["B5", "S9-V4-LS", "Proposed", "B3-repair"]
+[cells.scenario]
+name = "S9D_CAND_EXACT_250x25"
+
+[[cells]]
+config_id = "S9D_CAND_EXACT_300x30"
+n_players = 300
+n_games = 30
+methods = ["B5", "S9-V4-LS", "Proposed", "B3-repair"]
+[cells.scenario]
+name = "S9D_CAND_EXACT_300x30"

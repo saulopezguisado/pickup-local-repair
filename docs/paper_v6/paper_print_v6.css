@@ -1,0 +1,50 @@
+/* Layout rules for the v4 PDF, applied after paper_print.css (which v3 keeps using unchanged). */
+p { orphans: 3; widows: 3; }
+h1, h2, h3 { break-after: avoid; }
+
+/* Each caption and its table stay together. */
+div.tblock { break-inside: avoid; }
+div.tblock p.cap { break-after: avoid; margin-bottom: 3pt; }
+div.tblock table { margin-top: 3pt; }
+
+/* A table taller than about eleven rows may break between rows. Its header
+   repeats on the next page, and the caption stays with the first rows. */
+div.tsplit p.cap { break-after: avoid; margin-bottom: 3pt; }
+div.tsplit table { margin-top: 3pt; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+
+figure { break-inside: avoid; }
+pre { break-inside: avoid; }
+
+/* References and each appendix start on a new page. */
+h2[id^="appendix-a"] { margin-top: 14pt; }
+h2#references { margin-top: 14pt; }
+
+/* Reference list: compact, hanging indent, one page. */
+div.refs p { font-size: 8.5pt; line-height: 1.15; margin: 0 0 2pt 0; padding-left: 0.28in; text-indent: -0.28in; text-align: left; }
+
+/* Slightly tighter body spacing so section ends do not leave orphaned pages. */
+body { line-height: 1.25; }
+p { margin-bottom: 5pt; }
+/* The one-sentence lead-ins of A.4 and A.6 stay with the table that follows them. */
+p.lead { break-after: avoid; }
+/* Tables with ten or more columns use a smaller font so they fit their page. */
+div.wide table { font-size: 8.3pt; }
+/* Tighter table cells (final editorial pass). */
+table { line-height: 1.18; table-layout: auto; }
+th, td { padding: 1.5pt 3pt; }
+/* Pseudocode: compact so that each block fits the page space that follows its text. */
+pre { font-size: 7.1pt; line-height: 1.12; }
+figure { margin: 6pt 0 8pt 0; }
+figcaption { margin-bottom: 8pt; }
+div.tsplit table { break-inside: auto; }
+figure img { max-width: 72%; margin-left: auto; margin-right: auto; }
+p:has(+ p > math[display="block"]) { break-after: avoid; }
+p:has(+ p > .math.display) { break-after: avoid; }
+pre { margin: 2pt 0 3pt 0; padding: 0; }
+figure img { max-width: 64%; }
+
+/* Appendix C numeric tables: no wrapping inside cells; Table A4: size column on one line. */
+div.nw td { white-space: nowrap; }
+div.nw1 td:first-child { white-space: nowrap; }

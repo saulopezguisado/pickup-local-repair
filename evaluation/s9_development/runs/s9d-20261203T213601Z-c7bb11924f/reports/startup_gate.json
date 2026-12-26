@@ -1,0 +1,9 @@
+{
+  "gate": "full v3 suite plus S9_CORE_TESTS (diagnostic stage)",
+  "hypothesis_profile": "solver",
+  "log_sha256": "80bbf5b5648045e818565a7a85e58748652d2394e08d47fbffed6e6ee7a20bb1",
+  "pytest_args": "-p no:cacheprovider -W error",
+  "result": "934 passed, 0 failed, 0 errored, 0 skipped",
+  "run_id": "s9d-20261203T213601Z-c7bb11924f",
+  "source_log": "/tmp/s9d_exact_run.log"
+}

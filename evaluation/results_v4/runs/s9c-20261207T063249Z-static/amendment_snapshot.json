@@ -1,0 +1,873 @@
+{
+  "amendment_ancestor_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "amendment_version": 2,
+  "freeze_record": {
+    "active_recovery_addendum": {
+      "path": ".kiro/specs/s9-static-formation-recovery-v4/amendment_recovery_v2.json",
+      "sha256": "76f3faf75b8e30a60640d864846e42cc5dd93818910f70e040998a2e9a1bb190"
+    },
+    "amendment_ancestor_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+    "amendment_freeze_sha256": "1e845d5538606d678b2cb4501115ae564c741da654b1f9c46898ec3971f669e0",
+    "analysis_script_hashes": {
+      "evaluation/s9/analyze_exact.py": "a786fc0765976871ea39ee6c5ed7eafab0bdd09f656d96ce5b97f39ba299b6e5",
+      "evaluation/s9/analyze_recovery.py": "f546eadb5e1b044713ee07b5df59a874a57bc95f6ffa1a9c29cd2d9fb188f275",
+      "evaluation/s9/analyze_static.py": "309de12c7f85e84ec13a24f686cf57956121775dfa2de18d3f381d25e593f331",
+      "evaluation/s9/claims.py": "728292424ef1cad0f2daea1ee57f0ca4a097dab758701fb70498e221103c6b25",
+      "evaluation/s9/diagnostics_report.py": "34bcb71462c264da9d1b379e3623792c604b27dcb8be0c8a8649595b5e7e73a7",
+      "evaluation/s9/recovery_audit.py": "c6b84b2faf732bdbe13fbc60bd1023d467a27554bfc57548e0a1a770971bd5cc",
+      "evaluation/s9/rolling_selection.py": "2c8cbad9ad9163db32f83591b95bf8494d5ec8f7cccf33904ef476eec21137c7",
+      "evaluation/s9_development/task12_fallback_checks.py": "509d8aac7c17e742168ef1b9a0b73fdd78daf44f3b55063f168395d405e15c6c",
+      "evaluation/s9_development/task12_report.py": "9f18e0a06d178348d865a64140887ab94a3ab0fb4b1267a544eeb19a92222d0d",
+      "evaluation/s9_development/task19_competitor_analysis.py": "98dbfa5d8f20e9ed9ef377019e8016c34c07b66bd81c103c03d050a57c63f83b"
+    },
+    "code_git_commit": "e85f700c9d4ae1d72020543e0ec23f576b94b6cf",
+    "config_hashes": {
+      "evaluation/configs/s9/s9_candidate_ablation.toml": "1b5c58d09234310049688ccab6dad2f0ca6e17982f3baaaa48d8268791873459",
+      "evaluation/configs/s9/s9_candidate_development.toml": "ec952022b830ab5de3fc2ef21872258b092ec27e3832052b894d7a5483ff6b96",
+      "evaluation/configs/s9/s9_confirmatory_exact.toml": "827293297bebe5d49aa6950097c553e039f829743e47d18ef3990b81f5534af4",
+      "evaluation/configs/s9/s9_confirmatory_static.toml": "9195ae4a5250d61cc63c1043860a65e8e0d0cc5889e26f14b705558c7197e7a6",
+      "evaluation/configs/s9/s9_development_diagnostics.toml": "21c042ee521494ba80a92d8c9fc5319d08dc24ae2d051f1fc481f2399277f5f4",
+      "evaluation/configs/s9/s9_development_exact.toml": "ba9a918d3bd262c9f4ef4a459f6fb1c2a530f804052bcfb34f60a826de15ee09",
+      "evaluation/configs/s9/s9_development_recovery_competitors.toml": "a38b23f927af950049041b0146f9cba79baaf37e29b7586a2e47b3b2cdc05706",
+      "evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+      "evaluation/configs/s9/s9_recovery.toml": "c889722f8f7cb6ccf078d3e0c7c3276feb718dd6aa0ff1ffb9a841974a076338",
+      "evaluation/configs/s9/s9_recovery_final.toml": "2d198f01fd94732ed56e61af781a6c2710d048a9cce0c5b6e906cfedfb758716",
+      "evaluation/configs/s9/s9_recovery_rolling_tuning.toml": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4"
+    },
+    "created_utc": "2026-12-07T06:12:46.814144+00:00",
+    "development_selection_record": {
+      "method_id": "S9-V4-LS",
+      "path": "evaluation/s9_development/candidate_selection_freeze_20261204T014526Z.json",
+      "sha256": "fa44b823c6bbaa2b2aa460003dc4ea7e00dd08a8cc76a1d1f8c6d55f391b8738",
+      "static_target": "s9_v4_local_search:match"
+    },
+    "exact_grid": {
+      "config_ids": [
+        "S9C_EXACT_50x5",
+        "S9C_EXACT_100x10",
+        "S9C_EXACT_200x20",
+        "S9C_EXACT_250x25",
+        "S9C_EXACT_300x30"
+      ],
+      "config_path": "evaluation/configs/s9/s9_confirmatory_exact.toml",
+      "keep_rule": {
+        "confirmatory": {
+          "dropped_size_gap_claim": false,
+          "dropped_sizes_visible": true,
+          "min_optimal": "ceil(0.9 * n_seeds)",
+          "min_required": 90,
+          "n_seeds": 100
+        },
+        "development": {
+          "cell_gap_status": "development_no_keep_rule",
+          "dropped_sizes_file": "header_only_with_manifest",
+          "keep_rule": "none",
+          "n_seeds": 30
+        },
+        "rule": "D18"
+      },
+      "methods": [
+        "B5",
+        "Proposed",
+        "S9-Static-Main"
+      ],
+      "seeds": {
+        "count": 100,
+        "start": 1400,
+        "stop": 1499
+      },
+      "sizes": [
+        "50x5",
+        "100x10",
+        "200x20",
+        "250x25",
+        "300x30"
+      ],
+      "status_rule": {
+        "b5_zero_gap": "reference_identity_derived_from_formed_count",
+        "exact": "solver_status == 'OPTIMAL' and exact_label == 'exact'",
+        "failed": [
+          "INFEASIBLE",
+          "UNKNOWN",
+          "MODEL_INVALID"
+        ],
+        "formation_gap": "(Y_exact - Y_method) / Y_exact when Y_exact > 0; undefined when Y_exact = 0 or no Exact_Result exists",
+        "non_exact": [
+          "FEASIBLE"
+        ],
+        "non_exact_or_failed_gap": "undefined",
+        "one_solve_per_seed": true,
+        "quality_gap": "only when Y_method = Y_exact and Q_exact > 0",
+        "raw_gap_columns": "blank_with_undefined_flags_true"
+      }
+    },
+    "first_confirmatory_access_date": "2026-12-07",
+    "method_code_hashes": {
+      "engine/methods/b3_repair.py": "041e6092e75d90a826f71e1436ca817e89e47bcedf5f8629b580fa553700e81d",
+      "engine/methods/b5_exact.py": "184de0353064d574811ea35fbba023be26979b89d5232539bcb91523388d967e",
+      "engine/methods/dynamic_base.py": "56f85202e51e6d91ccc0945259248f7365f02108a944e0e0fe6662d9998f87da",
+      "engine/methods/proposed_dynamic.py": "0b2ad7962f7a75cd43352891364dd75fe4b937ba9bc4a78e0c56dcba83f3911f",
+      "engine/methods/proposed_static.py": "2757a382910decd935772cf5bf14e422e5ac182da68c0cfa2c43e8363ad73277",
+      "engine/methods/registry.py": "4db4837c1bfff1df352746a31ddb6234c36cf9a6ebebec40bd8488243ac8c35a",
+      "engine/methods/s9_b3_repair_fallback.py": "a4fc006c3cc57be4cdccbf711d6326d63fa0244b97ad38a0e766108a0187130c",
+      "engine/methods/s9_pending_freeze.py": "05ff43c650c125f09392f32b9e4b7b3aa4e672236e8afb82e598fdf5d27eb951",
+      "engine/methods/s9_recovery.py": "63341d86d98abef77e6e545d20faa07152daf5e076d1928d8d7f0339df97222b",
+      "engine/methods/s9_recovery_competitors.py": "3c07a4747b9583f6ca6183a0f10c8cacb8defb1201a4a3c63ab4949b6ebcfde5",
+      "engine/methods/s9_recovery_dispatch.py": "5b7b0ba5245f8fadc66d08a0ab3dbf5ba5b3bbcb921195e862db68678bbb58ae",
+      "engine/methods/s9_sources.py": "54305193aede3e6ceca1693584a2c1b2f93557e86fc33da6a5f6b193133ddde3",
+      "engine/methods/s9_v4_local_search.py": "191af059383f7f82ced3a651eed49894e50e48c9a608ad7c7575c90ce8885797"
+    },
+    "primary_family": {
+      "alpha": 0.05,
+      "alternative": "two-sided",
+      "comparison": "S9-Static-Main (resolved to B3-repair) minus Proposed",
+      "configs": [
+        "S9C_STATIC_500x10",
+        "S9C_STATIC_250x25"
+      ],
+      "fallback_family_id": "S9_FALLBACK_STATIC",
+      "family_id": "S9_FALLBACK_STATIC",
+      "holm_method": "holm",
+      "improvement_over_B3_repair_claimed": false,
+      "metric": "formation_rate",
+      "n_tests": 2,
+      "orientation": "method_minus_comparator",
+      "primary_comparisons": [
+        {
+          "comparator": "Proposed",
+          "config_id": "S9C_STATIC_500x10",
+          "method": "S9-Static-Main",
+          "metric": "formation_rate",
+          "resolved_method": "S9-B3-repair"
+        },
+        {
+          "comparator": "Proposed",
+          "config_id": "S9C_STATIC_250x25",
+          "method": "S9-Static-Main",
+          "metric": "formation_rate",
+          "resolved_method": "S9-B3-repair"
+        }
+      ],
+      "selected_method_id": "S9-B3-repair",
+      "selection_path": "fallback",
+      "test": "wilcoxon_signed_rank",
+      "zero_method": "wilcox"
+    },
+    "pseudocode_version": "s9-v1; fallback path: unchanged v3 B3-repair logic exposed by engine.methods.s9_b3_repair_fallback.match, no new S9 pseudocode",
+    "recovery_plan": {
+      "active_recovery_addendum_path": ".kiro/specs/s9-static-formation-recovery-v4/amendment_recovery_v2.json",
+      "active_recovery_addendum_sha256": "76f3faf75b8e30a60640d864846e42cc5dd93818910f70e040998a2e9a1bb190",
+      "families": {
+        "S9_RECOVERY_MECHANISM": {
+          "config_id": "S9R_FINAL_p030",
+          "family_success_rule": "every pair satisfies the pair rule",
+          "metric": "recovery_rate",
+          "ordered_pairs": [
+            [
+              "S9-Recovery-Main",
+              "S9-Recovery-LQ-Greedy"
+            ],
+            [
+              "S9-Recovery-Main",
+              "S9-Recovery-CPSAT"
+            ],
+            [
+              "S9-Recovery-Main",
+              "S9-Recovery-Rolling"
+            ]
+          ],
+          "pair_success_rule": "positive mean paired difference, Holm-adjusted p<0.05, and both methods pass 168/200 planned seeds",
+          "probability": 0.3
+        },
+        "S9_RECOVERY_RUNTIME": {
+          "config_id": "S9R_FINAL_p030",
+          "metric": "runtime_s",
+          "ordered_pairs": [
+            [
+              "S9-Recovery-Main",
+              "S9-Recovery-LQ-Greedy"
+            ],
+            [
+              "S9-Recovery-Main",
+              "S9-Recovery-CPSAT"
+            ],
+            [
+              "S9-Recovery-Main",
+              "S9-Recovery-Rolling"
+            ]
+          ],
+          "pair_success_rule": "negative mean paired runtime difference, Holm-adjusted p<0.05, raw rows for both methods on all 200 planned seeds, and non-missing runtime_s on every one of those rows; failures and timeouts disclosed, no imputation",
+          "probability": 0.3
+        }
+      },
+      "final_competitor_parameters": {
+        "S9-Recovery-CPSAT": {
+          "cost_scale": 10000,
+          "cpsat_interleave_search": false,
+          "cpsat_max_deterministic_time": 30.0,
+          "cpsat_max_time_s": 60.0,
+          "cpsat_num_workers": 1,
+          "encoding": "two-stage",
+          "independently_tuned_solver_limit": false,
+          "parent_config_path": "evaluation/configs/baseline.toml",
+          "parent_config_sha256": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+          "solver_seed_behavior": "params.random_seed = int(config.seed) as in b5_exact.py"
+        },
+        "S9-Recovery-LQ-Greedy": {},
+        "S9-Recovery-Rolling": {
+          "Delta_minutes": 30,
+          "H_minutes": 120,
+          "cpsat_solver_limits": "inherited from the CPSAT competitor's frozen Config values",
+          "module": "engine/methods/s9_recovery_competitors.py",
+          "module_constants": {
+            "SELECTED_DELTA_MINUTES": 30,
+            "SELECTED_H_MINUTES": 120
+          },
+          "selected_development_method_id": "S9D-Recovery-Rolling-H120-D30"
+        }
+      },
+      "recovery_config_path": "evaluation/configs/s9/s9_recovery_final.toml",
+      "recovery_seeds": {
+        "count": 200,
+        "start": 1500,
+        "stop": 1699
+      },
+      "recovery_start_rule": "Under fallback, S9-Static-Main resolves to S9-B3-repair (unchanged B3-repair logic). The final recovery time-zero assignment for every S9-Recovery-* id is the B3-repair static assignment.",
+      "recovery_time_zero_resolved_method_id": "S9-B3-repair",
+      "recovery_time_zero_static_id": "S9-Static-Main",
+      "v1_recovery_plan": {
+        "arrival_process": "unchanged",
+        "cancel_probabilities": [
+          0.2,
+          0.3
+        ],
+        "cancellation_process": "unchanged",
+        "config_ids": [
+          "S9R_p020",
+          "S9R_p030"
+        ],
+        "dynamic_handler": "unchanged Proposed dynamic handler",
+        "event_ordering": "unchanged",
+        "event_stream": "sample_event_stream(seed) is called independently of method and its hash must match across methods",
+        "horizon": "unchanged",
+        "lambda": "unchanged",
+        "methods": [
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "S9-Recovery-Main",
+          "S9-Recovery-no_recovery",
+          "S9-Recovery-no_arrival_repair",
+          "Proposed",
+          "S9-Recovery-NER",
+          "S9-Recovery-GR",
+          "S9-Recovery-BLR"
+        ],
+        "seeds": "recovery_seeds",
+        "time_zero_static": "S9-Static-Main"
+      }
+    },
+    "recovery_time_zero_resolved_method_id": "S9-B3-repair",
+    "recovery_time_zero_static_id": "S9-Static-Main",
+    "rolling_selection_artifact": {
+      "path": "evaluation/s9_development/rolling_selection.json",
+      "selected_constants_sha256": "3d668937acbbb8014266506add7f59a2c813d101d66f0354cd3b661c3ee30c9b",
+      "sha256": "cba6c549f743fc9398c9d20c0ef8d17c8381471c5b9a41c761010a7a5649eb38"
+    },
+    "selected_method_id": "S9-B3-repair",
+    "selection_path": "fallback",
+    "snapshots_sha256": {
+      "amendment_freeze_snapshot.json": "1e845d5538606d678b2cb4501115ae564c741da654b1f9c46898ec3971f669e0",
+      "amendment_recovery_snapshot.json": "76f3faf75b8e30a60640d864846e42cc5dd93818910f70e040998a2e9a1bb190"
+    },
+    "success_rule": {
+      "fallback_note": "Fallback tests S9-Static-Main (resolved to B3-repair) minus Proposed; it never claims improvement over B3-repair itself.",
+      "selection_path": "fallback",
+      "v1_success_rule": {
+        "contributing_seed_set": "1400-1499 inclusive",
+        "contributing_seeds_per_size": 100,
+        "failure_outcome": "null_or_mixed",
+        "holm_adjusted_p": "< 0.05 at both primary sizes",
+        "mean_paired_difference": "strictly_positive_at_both_primary_sizes",
+        "primary_failures_or_timeouts": 0,
+        "undefined_primary_values": "none_unreconciled"
+      }
+    }
+  },
+  "freeze_record_sha256": "241ef94757e2abddd8f1413c987de1e1794c899007f250ff6f0d7f4a16dcb6e7",
+  "v1": {
+    "additive_reference_method": "S9-Diag-Add-all",
+    "all_zero_stop_rule_met": "all_zero_source_effect AND NOT alternative_mechanism_approved",
+    "amendment_version": 1,
+    "analysis_version": "s9-v1",
+    "approval_date": "2026-12-03",
+    "approved_by": "Saul",
+    "candidate_selection_rule": {
+      "all_zero_stop": "if every diagnostic arm has zero successful source moves and zero mean paired formation-rate difference at both primary sizes, and no alternative mechanism is approved, stop the improvement claim",
+      "candidate_status": "V4_Local_Search is provisional; no candidate or source mask is selected by v1",
+      "development_gate": {
+        "constraint_violations": 0,
+        "exact_gap_report": "available or explicitly undefined with reason",
+        "failures_or_timeouts": 0,
+        "mean_paired_diff_vs_b3repair": "strictly positive at both primary sizes",
+        "min_strict_improved_seeds_per_size": 3,
+        "n_seeds_per_size": 30,
+        "runtime_and_candidate_edges": "required",
+        "test_gate": "full v3 suite plus S9_CORE_TESTS plus test_candidate.py"
+      },
+      "failure_action": "reframe around B3-repair; no confirmatory improvement claim for the candidate",
+      "fallback": {
+        "conditions": [
+          "candidate fails the decided mean/3-seed gate, is rejected after novelty review, or is rejected after the single permitted repair path",
+          "all_zero_stop_rule_met=false",
+          "fallback identity, test, determinism, and measurement checks pass"
+        ],
+        "method": "S9-B3-repair",
+        "pre_approved_conditionally": true,
+        "presentation": "existing heuristic, not a new S9 algorithm"
+      },
+      "novelty": {
+        "additive_reference_method": "S9-Diag-Add-all",
+        "default": "reframe",
+        "proceed_requires": "Saul's explicit written pre-freeze exception",
+        "review_required_when": "the candidate does not strictly beat S9-Diag-Add-all at either primary size, or its only mechanism is already present in B3-repair or verified prior repair literature"
+      },
+      "repair": "one re-evaluation on Development_Seeds with a new run_id and logged repair when a failure, timeout, error, or test-gate defect prevents R5.3 evaluation; a violation still aborts the affected run",
+      "rule": "R5"
+    },
+    "confirmatory_output_dir": "evaluation/results_v4",
+    "confirmatory_seeds": {
+      "count": 100,
+      "start": 1400,
+      "stop": 1499
+    },
+    "d17_gate": {
+      "100": 84,
+      "200": 168,
+      "30": 25,
+      "no_cell_dropped": true
+    },
+    "d17_gate_preserved": true,
+    "d2_status": "saul_approved_not_advisor_endorsed",
+    "d31_comparator": "B3-repair",
+    "d37_determinism_rule": {
+      "cross_process_hash_seeds": [
+        1,
+        2,
+        3
+      ],
+      "float_sums": "sorted id order",
+      "outputs": "identical Raw_Assignments and all non-runtime outputs"
+    },
+    "d38_counter_scope": "timeout_or_worker_error",
+    "d38_exit_code": 10,
+    "d38_stop_threshold": 20,
+    "development_output_dir": "evaluation/s9_development",
+    "development_seeds": {
+      "count": 30,
+      "start": 1300,
+      "stop": 1329
+    },
+    "diagnostic_arms": [
+      "S9-Diag-Add-none",
+      "S9-Diag-Add-free",
+      "S9-Diag-Add-unformed",
+      "S9-Diag-Add-surplus",
+      "S9-Diag-Add-free_surplus",
+      "S9-Diag-Add-unformed_surplus",
+      "S9-Diag-Add-all",
+      "S9-Diag-Sub-all",
+      "S9-Diag-Sub-no_free",
+      "S9-Diag-Sub-no_unformed",
+      "S9-Diag-Sub-no_surplus",
+      "S9-Diag-Sub-none"
+    ],
+    "exact_keep_rule": {
+      "confirmatory": {
+        "dropped_size_gap_claim": false,
+        "dropped_sizes_visible": true,
+        "min_optimal": "ceil(0.9 * n_seeds)",
+        "min_required": 90,
+        "n_seeds": 100
+      },
+      "development": {
+        "cell_gap_status": "development_no_keep_rule",
+        "dropped_sizes_file": "header_only_with_manifest",
+        "keep_rule": "none",
+        "n_seeds": 30
+      },
+      "rule": "D18"
+    },
+    "exact_sizes": [
+      "50x5",
+      "100x10",
+      "200x20",
+      "250x25",
+      "300x30"
+    ],
+    "exact_status_rule": {
+      "b5_zero_gap": "reference_identity_derived_from_formed_count",
+      "exact": "solver_status == 'OPTIMAL' and exact_label == 'exact'",
+      "failed": [
+        "INFEASIBLE",
+        "UNKNOWN",
+        "MODEL_INVALID"
+      ],
+      "formation_gap": "(Y_exact - Y_method) / Y_exact when Y_exact > 0; undefined when Y_exact = 0 or no Exact_Result exists",
+      "non_exact": [
+        "FEASIBLE"
+      ],
+      "non_exact_or_failed_gap": "undefined",
+      "one_solve_per_seed": true,
+      "quality_gap": "only when Y_method = Y_exact and Q_exact > 0",
+      "raw_gap_columns": "blank_with_undefined_flags_true"
+    },
+    "freeze_procedure": {
+      "clean_tree_guard": "reject any unstaged or staged tracked modification anywhere; reject untracked files under engine/, evaluation/, tests/, and .kiro/specs/s9-static-formation-recovery-v4/; ignore evaluation/s9_development/ and evaluation/results_v4/; allow unrelated untracked paths outside those S9-relevant roots",
+      "code_commit_contains": [
+        "requirements.md",
+        "design.md",
+        "amendment.json",
+        "amendment_freeze.json",
+        "S9 code",
+        "configs",
+        "analysis scripts",
+        "test-gate manifests",
+        "golden fixtures",
+        "selected registry targets"
+      ],
+      "freeze_record": "written after C under evaluation/results_v4 with code_git_commit=C and the v2 hash; it is not part of C and is never hashed into itself or into v2",
+      "requires": [
+        "selected_path",
+        "complete_diagnostics",
+        "passing_tests",
+        "clean_real_git_commit",
+        "approved_v2",
+        "config_method_analysis_hashes",
+        "exact_grid",
+        "primary_family",
+        "recovery_plan",
+        "access_record"
+      ]
+    },
+    "p_roles": {
+      "0.20": {
+        "comparisons": "same four comparison definitions",
+        "confirmatory_claim": false,
+        "family_id": "S9_RECOVERY_EXPLORATORY",
+        "role": "exploratory"
+      },
+      "0.30": {
+        "comparisons": [
+          "S9-Recovery-Main - B1",
+          "S9-Recovery-Main - B2",
+          "S9-Recovery-Main - B3",
+          "S9-Recovery-Main - B4"
+        ],
+        "family_id": "S9_RECOVERY_PRIMARY",
+        "n_tests": 4,
+        "role": "confirmatory",
+        "success": "all four mean paired differences positive, all four Holm p < 0.05, and main plus all four baselines pass the 168/200 gate"
+      }
+    },
+    "primary_comparisons": [
+      {
+        "comparator": "B3-repair",
+        "config_id": "S9C_STATIC_500x10",
+        "method": "S9-Static-Main",
+        "metric": "formation_rate",
+        "orientation": "method_minus_comparator",
+        "size": "500x10"
+      },
+      {
+        "comparator": "B3-repair",
+        "config_id": "S9C_STATIC_250x25",
+        "method": "S9-Static-Main",
+        "metric": "formation_rate",
+        "orientation": "method_minus_comparator",
+        "size": "250x25"
+      }
+    ],
+    "primary_family": {
+      "alpha": 0.05,
+      "alternative": "two-sided",
+      "configs": [
+        "S9C_STATIC_500x10",
+        "S9C_STATIC_250x25"
+      ],
+      "fallback_family_id": "S9_FALLBACK_STATIC",
+      "family_id": "S9_PRIMARY_STATIC",
+      "holm_method": "holm",
+      "metric": "formation_rate",
+      "n_tests": 2,
+      "test": "wilcoxon_signed_rank",
+      "zero_method": "wilcox"
+    },
+    "primary_sizes": [
+      "500x10",
+      "250x25"
+    ],
+    "recovery_plan": {
+      "arrival_process": "unchanged",
+      "cancel_probabilities": [
+        0.2,
+        0.3
+      ],
+      "cancellation_process": "unchanged",
+      "config_ids": [
+        "S9R_p020",
+        "S9R_p030"
+      ],
+      "dynamic_handler": "unchanged Proposed dynamic handler",
+      "event_ordering": "unchanged",
+      "event_stream": "sample_event_stream(seed) is called independently of method and its hash must match across methods",
+      "horizon": "unchanged",
+      "lambda": "unchanged",
+      "methods": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "S9-Recovery-Main",
+        "S9-Recovery-no_recovery",
+        "S9-Recovery-no_arrival_repair",
+        "Proposed",
+        "S9-Recovery-NER",
+        "S9-Recovery-GR",
+        "S9-Recovery-BLR"
+      ],
+      "seeds": "recovery_seeds",
+      "time_zero_static": "S9-Static-Main"
+    },
+    "recovery_reliability_gate": {
+      "denominator": "planned_n",
+      "gate_rule": "200:168",
+      "mappings": {
+        "100": 84,
+        "200": 168,
+        "30": 25
+      },
+      "min_defined": 168,
+      "missed_gate_label": "exploratory",
+      "no_cell_dropped": true,
+      "planned_seeds": 200
+    },
+    "recovery_seeds": {
+      "count": 200,
+      "start": 1500,
+      "stop": 1699
+    },
+    "reported_seed_ranges": [
+      {
+        "name": "v3 E1 and E6",
+        "start": 1000,
+        "stop": 1099
+      },
+      {
+        "name": "v3 E2 to E5 and E7",
+        "start": 1000,
+        "stop": 1029
+      },
+      {
+        "name": "v3 E3G",
+        "start": 1100,
+        "stop": 1299
+      }
+    ],
+    "source_selection_rule": {
+      "pair_arm_min_synergy_donor_macro": {
+        "enable": "b is in the final source mask AND surplus is in the final source mask AND synergy_min > 0 at either primary size",
+        "if_both_qualify": "the donor macro may use either b",
+        "if_neither_qualifies": "the donor macro is disabled",
+        "pair_minus_a": "mean(pair - Add-b) where pair is Add-b+surplus",
+        "pair_minus_b": "mean(pair - Add-surplus)",
+        "pairs": {
+          "free": "S9-Diag-Add-free_surplus",
+          "unformed": "S9-Diag-Add-unformed_surplus"
+        },
+        "synergy_min": "min(pair_minus_a, pair_minus_b)"
+      },
+      "single_source_marginal_effect_mask": {
+        "additive_marginal": "mean(Add-s - Add-none) at each primary size, recorded as add_single_minus_none",
+        "enabled_at_this_size": "add_single_minus_none > 0 AND sub_all_minus_no_source > 0 at that primary size",
+        "no_source_selected": "a source-based V4_Local_Search cannot proceed",
+        "selected_in_final_mask": "enabled_at_this_size at either primary size",
+        "sources": [
+          "free",
+          "unformed",
+          "surplus"
+        ],
+        "subtractive_marginal": "mean(Sub-all - Sub-no_s) at each primary size, recorded as sub_all_minus_no_source"
+      }
+    },
+    "stats_config": "evaluation/configs/s9/stats.toml",
+    "stats_config_hash": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4",
+    "status": "approved",
+    "success_rule": {
+      "contributing_seed_set": "1400-1499 inclusive",
+      "contributing_seeds_per_size": 100,
+      "failure_outcome": "null_or_mixed",
+      "holm_adjusted_p": "< 0.05 at both primary sizes",
+      "mean_paired_difference": "strictly_positive_at_both_primary_sizes",
+      "primary_failures_or_timeouts": 0,
+      "undefined_primary_values": "none_unreconciled"
+    },
+    "timeout_s": 300
+  },
+  "v1_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "v2": {
+    "active_recovery_addendum_path": ".kiro/specs/s9-static-formation-recovery-v4/amendment_recovery_v2.json",
+    "active_recovery_addendum_sha256": "76f3faf75b8e30a60640d864846e42cc5dd93818910f70e040998a2e9a1bb190",
+    "all_zero_source_effect": false,
+    "all_zero_source_effect_status": "measured",
+    "all_zero_stop_rule_met": false,
+    "alternative_mechanism_approved": false,
+    "amendment_type": "freeze_amendment",
+    "amendment_version": 2,
+    "analysis_script_hashes": {
+      "evaluation/s9/analyze_exact.py": "a786fc0765976871ea39ee6c5ed7eafab0bdd09f656d96ce5b97f39ba299b6e5",
+      "evaluation/s9/analyze_recovery.py": "f546eadb5e1b044713ee07b5df59a874a57bc95f6ffa1a9c29cd2d9fb188f275",
+      "evaluation/s9/analyze_static.py": "309de12c7f85e84ec13a24f686cf57956121775dfa2de18d3f381d25e593f331",
+      "evaluation/s9/claims.py": "728292424ef1cad0f2daea1ee57f0ca4a097dab758701fb70498e221103c6b25",
+      "evaluation/s9/diagnostics_report.py": "34bcb71462c264da9d1b379e3623792c604b27dcb8be0c8a8649595b5e7e73a7",
+      "evaluation/s9/recovery_audit.py": "c6b84b2faf732bdbe13fbc60bd1023d467a27554bfc57548e0a1a770971bd5cc",
+      "evaluation/s9/rolling_selection.py": "2c8cbad9ad9163db32f83591b95bf8494d5ec8f7cccf33904ef476eec21137c7",
+      "evaluation/s9_development/task12_fallback_checks.py": "509d8aac7c17e742168ef1b9a0b73fdd78daf44f3b55063f168395d405e15c6c",
+      "evaluation/s9_development/task12_report.py": "9f18e0a06d178348d865a64140887ab94a3ab0fb4b1267a544eeb19a92222d0d",
+      "evaluation/s9_development/task19_competitor_analysis.py": "98dbfa5d8f20e9ed9ef377019e8016c34c07b66bd81c103c03d050a57c63f83b"
+    },
+    "analysis_version": "s9-v1",
+    "approval_date": "2026-12-06",
+    "approval_note": "Records Saul's written decision of 2026-12-06. No freeze record, confirmatory result or protected-seed access exists; registry targets are unchanged. The freeze-record hash is not part of this file.",
+    "approved_by": "Saul",
+    "better_start_guarantee_claimed": false,
+    "candidate_considered": {
+      "confirmatory_allowed": false,
+      "evidence_status": "development-only",
+      "failure_reason": {
+        "250x25": "size_gate_failed",
+        "500x10": "size_gate_failed;novelty_review_unresolved"
+      },
+      "gate_passed": false,
+      "mean_paired_diff_vs_b3repair": {
+        "250x25": 0,
+        "500x10": 0
+      },
+      "method_id": "S9-V4-LS",
+      "n_seeds_per_size": 30,
+      "n_strict_improved": {
+        "250x25": 0,
+        "500x10": 0
+      },
+      "report_path": "evaluation/s9_development/runs/s9d-20261204T014600Z-c12dev/reports/candidate_gate_report.md"
+    },
+    "competitor_method_code_hashes": {
+      "S9-Recovery-CPSAT": {
+        "engine.methods.b3_repair": "041e6092e75d90a826f71e1436ca817e89e47bcedf5f8629b580fa553700e81d",
+        "engine.methods.b5_exact": "184de0353064d574811ea35fbba023be26979b89d5232539bcb91523388d967e",
+        "engine.methods.dynamic_base": "56f85202e51e6d91ccc0945259248f7365f02108a944e0e0fe6662d9998f87da",
+        "engine.methods.proposed_dynamic": "0b2ad7962f7a75cd43352891364dd75fe4b937ba9bc4a78e0c56dcba83f3911f",
+        "engine.methods.proposed_static": "2757a382910decd935772cf5bf14e422e5ac182da68c0cfa2c43e8363ad73277",
+        "engine.methods.s9_pending_freeze": "05ff43c650c125f09392f32b9e4b7b3aa4e672236e8afb82e598fdf5d27eb951",
+        "engine.methods.s9_recovery": "63341d86d98abef77e6e545d20faa07152daf5e076d1928d8d7f0339df97222b",
+        "engine.methods.s9_recovery_competitors": "3c07a4747b9583f6ca6183a0f10c8cacb8defb1201a4a3c63ab4949b6ebcfde5",
+        "engine.methods.s9_recovery_dispatch": "5b7b0ba5245f8fadc66d08a0ab3dbf5ba5b3bbcb921195e862db68678bbb58ae",
+        "engine.methods.s9_sources": "54305193aede3e6ceca1693584a2c1b2f93557e86fc33da6a5f6b193133ddde3"
+      },
+      "S9-Recovery-LQ-Greedy": {
+        "engine.methods.b3_repair": "041e6092e75d90a826f71e1436ca817e89e47bcedf5f8629b580fa553700e81d",
+        "engine.methods.b5_exact": "184de0353064d574811ea35fbba023be26979b89d5232539bcb91523388d967e",
+        "engine.methods.dynamic_base": "56f85202e51e6d91ccc0945259248f7365f02108a944e0e0fe6662d9998f87da",
+        "engine.methods.proposed_dynamic": "0b2ad7962f7a75cd43352891364dd75fe4b937ba9bc4a78e0c56dcba83f3911f",
+        "engine.methods.proposed_static": "2757a382910decd935772cf5bf14e422e5ac182da68c0cfa2c43e8363ad73277",
+        "engine.methods.s9_pending_freeze": "05ff43c650c125f09392f32b9e4b7b3aa4e672236e8afb82e598fdf5d27eb951",
+        "engine.methods.s9_recovery": "63341d86d98abef77e6e545d20faa07152daf5e076d1928d8d7f0339df97222b",
+        "engine.methods.s9_recovery_competitors": "3c07a4747b9583f6ca6183a0f10c8cacb8defb1201a4a3c63ab4949b6ebcfde5",
+        "engine.methods.s9_recovery_dispatch": "5b7b0ba5245f8fadc66d08a0ab3dbf5ba5b3bbcb921195e862db68678bbb58ae",
+        "engine.methods.s9_sources": "54305193aede3e6ceca1693584a2c1b2f93557e86fc33da6a5f6b193133ddde3"
+      },
+      "S9-Recovery-Rolling": {
+        "engine.methods.b3_repair": "041e6092e75d90a826f71e1436ca817e89e47bcedf5f8629b580fa553700e81d",
+        "engine.methods.b5_exact": "184de0353064d574811ea35fbba023be26979b89d5232539bcb91523388d967e",
+        "engine.methods.dynamic_base": "56f85202e51e6d91ccc0945259248f7365f02108a944e0e0fe6662d9998f87da",
+        "engine.methods.proposed_dynamic": "0b2ad7962f7a75cd43352891364dd75fe4b937ba9bc4a78e0c56dcba83f3911f",
+        "engine.methods.proposed_static": "2757a382910decd935772cf5bf14e422e5ac182da68c0cfa2c43e8363ad73277",
+        "engine.methods.s9_pending_freeze": "05ff43c650c125f09392f32b9e4b7b3aa4e672236e8afb82e598fdf5d27eb951",
+        "engine.methods.s9_recovery": "63341d86d98abef77e6e545d20faa07152daf5e076d1928d8d7f0339df97222b",
+        "engine.methods.s9_recovery_competitors": "3c07a4747b9583f6ca6183a0f10c8cacb8defb1201a4a3c63ab4949b6ebcfde5",
+        "engine.methods.s9_recovery_dispatch": "5b7b0ba5245f8fadc66d08a0ab3dbf5ba5b3bbcb921195e862db68678bbb58ae",
+        "engine.methods.s9_sources": "54305193aede3e6ceca1693584a2c1b2f93557e86fc33da6a5f6b193133ddde3"
+      }
+    },
+    "competitor_method_code_hashes_note": "Module-level SHA-256 values computed with evaluation.s9.runner.competitor_method_code_hashes for the three final competitor ids. engine.methods.s9_pending_freeze is the registry target of the final ids until the freeze commit moves it to the selected static target, so that entry and the composite per-run method_code_sha256 of the final ids are expected to change at freeze and are not frozen here.",
+    "config_hashes": {
+      "evaluation/configs/s9/s9_candidate_ablation.toml": "1b5c58d09234310049688ccab6dad2f0ca6e17982f3baaaa48d8268791873459",
+      "evaluation/configs/s9/s9_candidate_development.toml": "ec952022b830ab5de3fc2ef21872258b092ec27e3832052b894d7a5483ff6b96",
+      "evaluation/configs/s9/s9_development_diagnostics.toml": "21c042ee521494ba80a92d8c9fc5319d08dc24ae2d051f1fc481f2399277f5f4",
+      "evaluation/configs/s9/s9_development_exact.toml": "ba9a918d3bd262c9f4ef4a459f6fb1c2a530f804052bcfb34f60a826de15ee09",
+      "evaluation/configs/s9/s9_development_recovery_competitors.toml": "a38b23f927af950049041b0146f9cba79baaf37e29b7586a2e47b3b2cdc05706",
+      "evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+      "evaluation/configs/s9/s9_recovery.toml": "c889722f8f7cb6ccf078d3e0c7c3276feb718dd6aa0ff1ffb9a841974a076338",
+      "evaluation/configs/s9/s9_recovery_final.toml": "2d198f01fd94732ed56e61af781a6c2710d048a9cce0c5b6e906cfedfb758716",
+      "evaluation/configs/s9/s9_recovery_rolling_tuning.toml": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+      "evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4"
+    },
+    "development_run_ids_used_for_selection": {
+      "candidate_ablation": "s9d-20261204T024300Z-c12abl",
+      "candidate_development": "s9d-20261204T014600Z-c12dev",
+      "competitor_development": "s9d-20261207T033534Z-comp",
+      "diagnostic": "s9d-20261203T205410Z-7db67d211c",
+      "rolling_tuning": "s9d-20261207T011906Z-tune3"
+    },
+    "development_selection_record": {
+      "method_id": "S9-V4-LS",
+      "path": "evaluation/s9_development/candidate_selection_freeze_20261204T014526Z.json",
+      "sha256": "fa44b823c6bbaa2b2aa460003dc4ea7e00dd08a8cc76a1d1f8c6d55f391b8738",
+      "static_target": "s9_v4_local_search:match"
+    },
+    "development_to_final_id_map": {
+      "S9D-Recovery-BLR": "S9-Recovery-BLR",
+      "S9D-Recovery-CPSAT": "S9-Recovery-CPSAT",
+      "S9D-Recovery-GR": "S9-Recovery-GR",
+      "S9D-Recovery-LQ-Greedy": "S9-Recovery-LQ-Greedy",
+      "S9D-Recovery-Main": "S9-Recovery-Main",
+      "S9D-Recovery-NER": "S9-Recovery-NER",
+      "S9D-Recovery-Rolling": "S9-Recovery-Rolling",
+      "S9D-Recovery-no_arrival_repair": "S9-Recovery-no_arrival_repair",
+      "S9D-Recovery-no_recovery": "S9-Recovery-no_recovery"
+    },
+    "diagnostic_complete": true,
+    "diagnostic_run_id": "s9d-20261203T205410Z-7db67d211c",
+    "disclosures": [
+      {
+        "id": "a",
+        "text": "The development competitor runs and the rolling H/Delta tuning used the task-12 development time-zero target s9_v4_local_search:match (S9-V4-LS). The final confirmatory recovery start under fallback is B3-repair. Formation rates are identical per seed, but assignments may differ; quality differed at 500x10. Development evidence is not confirmatory, and the final runs use fresh seeds."
+      },
+      {
+        "id": "b",
+        "text": "The approved recovery addendum v2's code_hash_note was inaccurate. Per-run method_code_sha256 before task 20 covered only s9_v4_local_search.py and not s9_recovery_competitors.py. Task 20 widened coverage for future runs, and the competitor module hash recorded in rolling_selection.json is 3c07a4747b9583f6ca6183a0f10c8cacb8defb1201a4a3c63ab4949b6ebcfde5."
+      }
+    ],
+    "fallback_decision": "Saul's written decision of 2026-12-06: take the conditionally pre-approved B3-repair fallback. The S9-V4-LS candidate failed R5.3 at both primary sizes (mean paired difference vs B3-repair 0 at 500x10 and 250x25; 0 of 30 seeds improved at each size). all_zero_stop_rule_met is false, and the fallback identity, determinism and zero-violation checks passed. B3-repair is an existing heuristic, not a new S9 algorithm.",
+    "fallback_family_id": "S9_FALLBACK_STATIC",
+    "families": {
+      "S9_RECOVERY_MECHANISM": {
+        "config_id": "S9R_FINAL_p030",
+        "family_success_rule": "every pair satisfies the pair rule",
+        "metric": "recovery_rate",
+        "ordered_pairs": [
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-LQ-Greedy"
+          ],
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-CPSAT"
+          ],
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-Rolling"
+          ]
+        ],
+        "pair_success_rule": "positive mean paired difference, Holm-adjusted p<0.05, and both methods pass 168/200 planned seeds",
+        "probability": 0.3
+      },
+      "S9_RECOVERY_RUNTIME": {
+        "config_id": "S9R_FINAL_p030",
+        "metric": "runtime_s",
+        "ordered_pairs": [
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-LQ-Greedy"
+          ],
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-CPSAT"
+          ],
+          [
+            "S9-Recovery-Main",
+            "S9-Recovery-Rolling"
+          ]
+        ],
+        "pair_success_rule": "negative mean paired runtime difference, Holm-adjusted p<0.05, raw rows for both methods on all 200 planned seeds, and non-missing runtime_s on every one of those rows; failures and timeouts disclosed, no imputation",
+        "probability": 0.3
+      }
+    },
+    "final_competitor_parameters": {
+      "S9-Recovery-CPSAT": {
+        "cost_scale": 10000,
+        "cpsat_interleave_search": false,
+        "cpsat_max_deterministic_time": 30.0,
+        "cpsat_max_time_s": 60.0,
+        "cpsat_num_workers": 1,
+        "encoding": "two-stage",
+        "independently_tuned_solver_limit": false,
+        "parent_config_path": "evaluation/configs/baseline.toml",
+        "parent_config_sha256": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+        "solver_seed_behavior": "params.random_seed = int(config.seed) as in b5_exact.py"
+      },
+      "S9-Recovery-LQ-Greedy": {},
+      "S9-Recovery-Rolling": {
+        "Delta_minutes": 30,
+        "H_minutes": 120,
+        "cpsat_solver_limits": "inherited from the CPSAT competitor's frozen Config values",
+        "module": "engine/methods/s9_recovery_competitors.py",
+        "module_constants": {
+          "SELECTED_DELTA_MINUTES": 30,
+          "SELECTED_H_MINUTES": 120
+        },
+        "selected_development_method_id": "S9D-Recovery-Rolling-H120-D30"
+      }
+    },
+    "final_source_mask": [],
+    "final_source_mask_note": "Fallback path: no source mask is selected. The rejected candidate's development mask was [\"free\"].",
+    "freeze_record_path": "evaluation/results_v4/freeze_record.json",
+    "method_code_hashes": {
+      "engine/methods/b3_repair.py": "041e6092e75d90a826f71e1436ca817e89e47bcedf5f8629b580fa553700e81d",
+      "engine/methods/b5_exact.py": "184de0353064d574811ea35fbba023be26979b89d5232539bcb91523388d967e",
+      "engine/methods/dynamic_base.py": "56f85202e51e6d91ccc0945259248f7365f02108a944e0e0fe6662d9998f87da",
+      "engine/methods/proposed_dynamic.py": "0b2ad7962f7a75cd43352891364dd75fe4b937ba9bc4a78e0c56dcba83f3911f",
+      "engine/methods/proposed_static.py": "2757a382910decd935772cf5bf14e422e5ac182da68c0cfa2c43e8363ad73277",
+      "engine/methods/s9_b3_repair_fallback.py": "a4fc006c3cc57be4cdccbf711d6326d63fa0244b97ad38a0e766108a0187130c",
+      "engine/methods/s9_recovery.py": "63341d86d98abef77e6e545d20faa07152daf5e076d1928d8d7f0339df97222b",
+      "engine/methods/s9_recovery_competitors.py": "3c07a4747b9583f6ca6183a0f10c8cacb8defb1201a4a3c63ab4949b6ebcfde5",
+      "engine/methods/s9_recovery_dispatch.py": "5b7b0ba5245f8fadc66d08a0ab3dbf5ba5b3bbcb921195e862db68678bbb58ae",
+      "engine/methods/s9_sources.py": "54305193aede3e6ceca1693584a2c1b2f93557e86fc33da6a5f6b193133ddde3",
+      "engine/methods/s9_v4_local_search.py": "191af059383f7f82ced3a651eed49894e50e48c9a608ad7c7575c90ce8885797"
+    },
+    "novelty_decision": "reframe",
+    "novelty_statement": "Saul decided to reframe and not to proceed. B3-repair is described as an existing heuristic, and no better-start guarantee is claimed. The contribution is limited per R15.2 to the minimum-viability formation and arrival-plus-cancellation recovery evaluation against verified competitors. No alternative mechanism is approved.",
+    "parent_amendment_path": ".kiro/specs/s9-static-formation-recovery-v4/amendment.json",
+    "parent_amendment_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+    "recovery_start_rule": "Under fallback, S9-Static-Main resolves to S9-B3-repair (unchanged B3-repair logic). The final recovery time-zero assignment for every S9-Recovery-* id is the B3-repair static assignment.",
+    "recovery_time_zero_resolved_method_id": "S9-B3-repair",
+    "recovery_time_zero_static_id": "S9-Static-Main",
+    "rolling_grid_method_ids": [
+      "S9D-Recovery-Rolling-H30-D15",
+      "S9D-Recovery-Rolling-H30-D30",
+      "S9D-Recovery-Rolling-H30-D60",
+      "S9D-Recovery-Rolling-H60-D15",
+      "S9D-Recovery-Rolling-H60-D30",
+      "S9D-Recovery-Rolling-H60-D60",
+      "S9D-Recovery-Rolling-H120-D15",
+      "S9D-Recovery-Rolling-H120-D30",
+      "S9D-Recovery-Rolling-H120-D60"
+    ],
+    "rolling_selection_artifact": {
+      "path": "evaluation/s9_development/rolling_selection.json",
+      "selected_constants_sha256": "3d668937acbbb8014266506add7f59a2c813d101d66f0354cd3b661c3ee30c9b",
+      "sha256": "cba6c549f743fc9398c9d20c0ef8d17c8381471c5b9a41c761010a7a5649eb38"
+    },
+    "rolling_tuning_config_id": "S9R_TUNE_p030",
+    "rolling_tuning_config_path": "evaluation/configs/s9/s9_recovery_rolling_tuning.toml",
+    "rolling_tuning_config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+    "selected_method_id": "S9-B3-repair",
+    "selection_path": "fallback",
+    "stats_config": "evaluation/configs/s9/stats.toml",
+    "stats_config_hash": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4",
+    "status": "approved"
+  },
+  "v2_sha256": "1e845d5538606d678b2cb4501115ae564c741da654b1f9c46898ec3971f669e0"
+}

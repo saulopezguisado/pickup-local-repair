@@ -1,0 +1,118 @@
+{
+  "amendment_v1_sha256": "8807c564874f96bbaff06eda83b191faa2c9aa0a5221b4924869dac0952cf30d",
+  "amendment_v2_sha256": "",
+  "analysis_script_sha256": {},
+  "argv": [
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10/runner.py",
+    "diagnostic",
+    "--run-id",
+    "s10d-20261212T000200Z-diag-1"
+  ],
+  "arrival_mode": {
+    "S10_BASE": "constant"
+  },
+  "code_git_commit": "uncommitted",
+  "command_line": "'/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10/runner.py' diagnostic --run-id s10d-20261212T000200Z-diag-1",
+  "competitor_method_code_hashes": {
+    "S9-Recovery-CPSAT": "7c1a447b39f92a25589e1de03a52dfbc10cfff60894555374b6c4d190ae96763"
+  },
+  "config": null,
+  "config_ids": [
+    "S10_BASE"
+  ],
+  "config_sha256": {
+    "S10_BASE": "9c6787a4fb5cdee117cc64a8be10a3c8298bccf098abc96255453835a8230d24"
+  },
+  "derivation": "one row per Cell and seed from the reference worker",
+  "evidence_label": "development",
+  "experiment": "S10D",
+  "freeze_record_sha256": "",
+  "git_commit": "uncommitted",
+  "grids": null,
+  "hardware": {
+    "cpu_model": "Apple M5",
+    "logical_cores": 10,
+    "machine": "arm64",
+    "physical_cores": 10,
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "ram_gb": 24.0
+  },
+  "method_code_sha256": {
+    "S9-Recovery-CPSAT": "7c1a447b39f92a25589e1de03a52dfbc10cfff60894555374b6c4d190ae96763",
+    "S9-Recovery-Main": "946b2ba9ac2c809d5ccebca25a626352154571b659009707d94160ded5712858"
+  },
+  "packages": {
+    "hypothesis": "6.155.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "ortools": "9.15.6755",
+    "pandas": "3.0.3",
+    "pytest": "9.0.3",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2",
+    "statsmodels": "0.15.0"
+  },
+  "parent_config_paths": [
+    "evaluation/configs/baseline.toml"
+  ],
+  "parent_config_sha256": [
+    "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4"
+  ],
+  "placement_mode": {
+    "S10_BASE": "clustered"
+  },
+  "protocol_version": "2026-11-19",
+  "python": "3.13.13",
+  "region": "sf_city_land",
+  "result_file": "reference_streams.csv",
+  "row_filter": "",
+  "run_id": "s10d-20261212T000200Z-diag-1",
+  "run_type": "diagnostic",
+  "seed_list_sha256": {
+    "S10_BASE": "23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99"
+  },
+  "seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309
+  ],
+  "solver": null,
+  "source_csv": [],
+  "sources": [
+    {
+      "date_kind": "retrieved",
+      "date_utc": "2026-11-11T01:15:11+00:00",
+      "licence": "U.S. Census Bureau TIGER/Line, public domain (U.S. government work); U.S. Census Bureau ACS, public domain (U.S. government work); Census API terms apply",
+      "path": "evaluation/data/derived/sf_block_groups.csv"
+    },
+    {
+      "date_kind": "generated",
+      "date_utc": "2026-11-11T01:03:32+00:00",
+      "licence": "U.S. Census Bureau TIGER/Line, public domain (U.S. government work)",
+      "path": "evaluation/data/derived/sf_city_boundary.wkt"
+    },
+    {
+      "date_kind": "generated",
+      "date_utc": "2026-11-11T00:59:38+00:00",
+      "licence": "Contains information from OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0",
+      "path": "evaluation/data/derived/sf_coastline.csv"
+    },
+    {
+      "date_kind": "generated",
+      "date_utc": "2026-11-10T23:17:20+00:00",
+      "licence": "Contains information from OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0",
+      "path": "evaluation/data/derived/sf_soccer_pitches.csv"
+    }
+  ],
+  "start_method": "spawn",
+  "stats": null,
+  "utc_timestamp": "2026-12-12T00:38:53.861054+00:00",
+  "worker_model": "fresh_process_per_replication"
+}

@@ -1,0 +1,41 @@
+{
+  "addendum_path": ".kiro/specs/s9-static-formation-recovery-v4/amendment_recovery_v2.json",
+  "addendum_sha256": "76f3faf75b8e30a60640d864846e42cc5dd93818910f70e040998a2e9a1bb190",
+  "evidence_status": "development-only",
+  "exploratory_config_id": "S9R_COMP_p020",
+  "ordered_pairs": [
+    [
+      "S9D-Recovery-Main",
+      "S9D-Recovery-LQ-Greedy"
+    ],
+    [
+      "S9D-Recovery-Main",
+      "S9D-Recovery-CPSAT"
+    ],
+    [
+      "S9D-Recovery-Main",
+      "S9D-Recovery-Rolling"
+    ]
+  ],
+  "outputs": [
+    "reports/competitor_solver_failed_counts.csv",
+    "reports/s9r_recovery_exploratory_stats.csv",
+    "reports/s9r_recovery_mechanism_holm_check.csv",
+    "reports/s9r_recovery_mechanism_stats.csv",
+    "reports/s9r_recovery_primary_holm_check.csv",
+    "reports/s9r_recovery_primary_stats.csv",
+    "reports/s9r_recovery_runtime_holm_check.csv",
+    "reports/s9r_recovery_runtime_stats.csv",
+    "reports/s9r_recovery_secondary_stats.csv",
+    "reports/s9r_recovery_solver_trace_check.csv"
+  ],
+  "planned_seeds": [
+    1300,
+    1329
+  ],
+  "primary_config_id": "S9R_COMP_p030",
+  "raw_sha256": "bb10166e48f88027e0d63c1cd6abab1842551bb1e6711e46aff94e7e4f1a6c57",
+  "run_id": "s9d-20261207T033534Z-comp",
+  "script_sha256": "98dbfa5d8f20e9ed9ef377019e8016c34c07b66bd81c103c03d050a57c63f83b",
+  "solver_events_sha256": "d7a78145aa66ff89d4df8a1b864dc99af63de8139652726cd5f3252eed1996e8"
+}

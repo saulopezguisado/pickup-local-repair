@@ -1,0 +1,51 @@
+# s9_development_diagnostics.toml — S9 R4 development diagnostic (static).
+#
+# New S9 config; the frozen v3 baseline.toml is the parent and is never edited.
+# Every value not explicitly overridden below is inherited from the parent:
+# scenario shape, formats, bbox/region, availability, horizon, and engine Config
+# (radius, tau, alpha, CP-SAT limits, cost scale). Only the two primary sizes,
+# the development seed list, and the diagnostic method set are S9-specific.
+#
+# Canonical config ids are distinct from the exact 250x25 cell in
+# s9_development_exact.toml. Seeds are Development_Seeds 1300-1329 (30 seeds).
+# Development outputs are written only below evaluation/s9_development/.
+
+id = "S9D_development_diagnostics"
+description = "R4 two-direction source-attribution diagnostic at the two primary sizes."
+base = "baseline"
+config_ids = ["S9D_STATIC_500x10", "S9D_STATIC_250x25"]
+output_dir = "evaluation/s9_development"
+
+[run]
+seed0 = 1300
+n_seeds = 30
+methods = [
+  "Proposed",
+  "B3-repair",
+  "S9-Diag-Add-none",
+  "S9-Diag-Add-free",
+  "S9-Diag-Add-unformed",
+  "S9-Diag-Add-surplus",
+  "S9-Diag-Add-free_surplus",
+  "S9-Diag-Add-unformed_surplus",
+  "S9-Diag-Add-all",
+  "S9-Diag-Sub-all",
+  "S9-Diag-Sub-no_free",
+  "S9-Diag-Sub-no_unformed",
+  "S9-Diag-Sub-no_surplus",
+  "S9-Diag-Sub-none",
+]
+
+[[cells]]
+config_id = "S9D_STATIC_500x10"
+n_players = 500
+n_games = 10
+[cells.scenario]
+name = "S9D_STATIC_500x10"
+
+[[cells]]
+config_id = "S9D_STATIC_250x25"
+n_players = 250
+n_games = 25
+[cells.scenario]
+name = "S9D_STATIC_250x25"

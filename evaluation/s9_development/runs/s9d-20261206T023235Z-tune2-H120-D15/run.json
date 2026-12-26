@@ -1,0 +1,88 @@
+{
+  "amendment_ancestor_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "amendment_path": "/Users/saullopez/LTU Assignments/Senior Project/.kiro/specs/s9-static-formation-recovery-v4/amendment.json",
+  "amendment_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "code_git_commit": "",
+  "command_line": "evaluation/s9/runner.py --config evaluation/configs/s9/s9_recovery_rolling_tuning.toml --run-type development --run-id s9d-20261206T023235Z-tune2-H120-D15 --recovery-addendum-path .kiro/specs/s9-static-formation-recovery-v4/amendment_recovery.json --recovery-addendum-sha256 14de1a3677ab93737c90291ea0b8c243319b7e228d0eff34138e46eecbb66ac2 --method-filter S9D-Recovery-Rolling-H120-D15",
+  "config_ids": [
+    "S9R_TUNE_p030"
+  ],
+  "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+  "diagnostic_run_id": null,
+  "ended_utc": "2026-12-06T02:42:42.561123+00:00",
+  "evidence_status": "development-only",
+  "exit_code": 8,
+  "experiment": "S9D",
+  "family_definitions": {
+    "development": "S9_DEVELOPMENT",
+    "recovery_exploratory": "S9_RECOVERY_EXPLORATORY",
+    "recovery_primary": "S9_RECOVERY_PRIMARY",
+    "secondary_descriptive": "S9_SECONDARY_DESCRIPTIVE",
+    "static_fallback": "S9_FALLBACK_STATIC",
+    "static_primary": "S9_PRIMARY_STATIC"
+  },
+  "family_id": "S9_DEVELOPMENT",
+  "freeze_record_sha256": "",
+  "method_code_sha256": {
+    "S9D-Recovery-Rolling-H120-D15": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25"
+  },
+  "method_ids": [
+    "S9D-Recovery-Rolling-H120-D15"
+  ],
+  "method_roles": {
+    "S9D-Recovery-Rolling-H120-D15": "mechanism_competitor"
+  },
+  "method_versions": {
+    "S9D-Recovery-Rolling-H120-D15": "s9-v1"
+  },
+  "parent_config_hashes": {
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_recovery_rolling_tuning.toml": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4",
+    "evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "evaluation/configs/s9/s9_recovery_rolling_tuning.toml": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+    "evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4"
+  },
+  "resume_of": null,
+  "row_counts": {
+    "failures.csv": 4,
+    "recovery/s9r_recovery_agg.csv": 31,
+    "recovery/s9r_recovery_donor_audit.csv": 142,
+    "recovery/s9r_recovery_donor_events.csv": 1252,
+    "recovery/s9r_recovery_donor_reconciliation.csv": 1252,
+    "recovery/s9r_recovery_donor_summary.csv": 1,
+    "recovery/s9r_recovery_event_streams.csv": 6,
+    "recovery/s9r_recovery_identity_checks.csv": 6,
+    "recovery/s9r_recovery_lost_games.csv": 6,
+    "recovery/s9r_recovery_matched_pairs.csv": 0,
+    "recovery/s9r_recovery_pair_summary.csv": 0,
+    "recovery/s9r_recovery_raw.csv": 6,
+    "recovery/s9r_recovery_reliability.csv": 1,
+    "recovery/s9r_recovery_solver_events.csv": 1498,
+    "recovery/s9r_recovery_summary.csv": 1
+  },
+  "run_id": "s9d-20261206T023235Z-tune2-H120-D15",
+  "run_type": "development",
+  "seed_range": [
+    1300,
+    1309
+  ],
+  "seed_role": "development",
+  "seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309
+  ],
+  "started_utc": "2026-12-06T02:42:26.340252+00:00",
+  "status": "complete",
+  "worker_model": "fresh_process_per_replication"
+}

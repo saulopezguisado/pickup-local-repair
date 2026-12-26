@@ -1,0 +1,319 @@
+{
+  "amendment_version": 1,
+  "status": "approved",
+  "approved_by": "Saul",
+  "approval_date": "2026-12-03",
+  "d2_status": "saul_approved_not_advisor_endorsed",
+  "analysis_version": "s9-v1",
+  "diagnostic_arms": [
+    "S9-Diag-Add-none",
+    "S9-Diag-Add-free",
+    "S9-Diag-Add-unformed",
+    "S9-Diag-Add-surplus",
+    "S9-Diag-Add-free_surplus",
+    "S9-Diag-Add-unformed_surplus",
+    "S9-Diag-Add-all",
+    "S9-Diag-Sub-all",
+    "S9-Diag-Sub-no_free",
+    "S9-Diag-Sub-no_unformed",
+    "S9-Diag-Sub-no_surplus",
+    "S9-Diag-Sub-none"
+  ],
+  "additive_reference_method": "S9-Diag-Add-all",
+  "candidate_selection_rule": {
+    "rule": "R5",
+    "candidate_status": "V4_Local_Search is provisional; no candidate or source mask is selected by v1",
+    "development_gate": {
+      "mean_paired_diff_vs_b3repair": "strictly positive at both primary sizes",
+      "min_strict_improved_seeds_per_size": 3,
+      "n_seeds_per_size": 30,
+      "failures_or_timeouts": 0,
+      "constraint_violations": 0,
+      "test_gate": "full v3 suite plus S9_CORE_TESTS plus test_candidate.py",
+      "runtime_and_candidate_edges": "required",
+      "exact_gap_report": "available or explicitly undefined with reason"
+    },
+    "failure_action": "reframe around B3-repair; no confirmatory improvement claim for the candidate",
+    "repair": "one re-evaluation on Development_Seeds with a new run_id and logged repair when a failure, timeout, error, or test-gate defect prevents R5.3 evaluation; a violation still aborts the affected run",
+    "fallback": {
+      "method": "S9-B3-repair",
+      "pre_approved_conditionally": true,
+      "conditions": [
+        "candidate fails the decided mean/3-seed gate, is rejected after novelty review, or is rejected after the single permitted repair path",
+        "all_zero_stop_rule_met=false",
+        "fallback identity, test, determinism, and measurement checks pass"
+      ],
+      "presentation": "existing heuristic, not a new S9 algorithm"
+    },
+    "novelty": {
+      "additive_reference_method": "S9-Diag-Add-all",
+      "review_required_when": "the candidate does not strictly beat S9-Diag-Add-all at either primary size, or its only mechanism is already present in B3-repair or verified prior repair literature",
+      "default": "reframe",
+      "proceed_requires": "Saul's explicit written pre-freeze exception"
+    },
+    "all_zero_stop": "if every diagnostic arm has zero successful source moves and zero mean paired formation-rate difference at both primary sizes, and no alternative mechanism is approved, stop the improvement claim"
+  },
+  "source_selection_rule": {
+    "single_source_marginal_effect_mask": {
+      "sources": [
+        "free",
+        "unformed",
+        "surplus"
+      ],
+      "additive_marginal": "mean(Add-s - Add-none) at each primary size, recorded as add_single_minus_none",
+      "subtractive_marginal": "mean(Sub-all - Sub-no_s) at each primary size, recorded as sub_all_minus_no_source",
+      "enabled_at_this_size": "add_single_minus_none > 0 AND sub_all_minus_no_source > 0 at that primary size",
+      "selected_in_final_mask": "enabled_at_this_size at either primary size",
+      "no_source_selected": "a source-based V4_Local_Search cannot proceed"
+    },
+    "pair_arm_min_synergy_donor_macro": {
+      "pairs": {
+        "free": "S9-Diag-Add-free_surplus",
+        "unformed": "S9-Diag-Add-unformed_surplus"
+      },
+      "pair_minus_a": "mean(pair - Add-b) where pair is Add-b+surplus",
+      "pair_minus_b": "mean(pair - Add-surplus)",
+      "synergy_min": "min(pair_minus_a, pair_minus_b)",
+      "enable": "b is in the final source mask AND surplus is in the final source mask AND synergy_min > 0 at either primary size",
+      "if_both_qualify": "the donor macro may use either b",
+      "if_neither_qualifies": "the donor macro is disabled"
+    }
+  },
+  "development_seeds": {
+    "start": 1300,
+    "stop": 1329,
+    "count": 30
+  },
+  "confirmatory_seeds": {
+    "start": 1400,
+    "stop": 1499,
+    "count": 100
+  },
+  "recovery_seeds": {
+    "start": 1500,
+    "stop": 1699,
+    "count": 200
+  },
+  "reported_seed_ranges": [
+    {
+      "name": "v3 E1 and E6",
+      "start": 1000,
+      "stop": 1099
+    },
+    {
+      "name": "v3 E2 to E5 and E7",
+      "start": 1000,
+      "stop": 1029
+    },
+    {
+      "name": "v3 E3G",
+      "start": 1100,
+      "stop": 1299
+    }
+  ],
+  "primary_sizes": [
+    "500x10",
+    "250x25"
+  ],
+  "primary_comparisons": [
+    {
+      "config_id": "S9C_STATIC_500x10",
+      "size": "500x10",
+      "method": "S9-Static-Main",
+      "comparator": "B3-repair",
+      "metric": "formation_rate",
+      "orientation": "method_minus_comparator"
+    },
+    {
+      "config_id": "S9C_STATIC_250x25",
+      "size": "250x25",
+      "method": "S9-Static-Main",
+      "comparator": "B3-repair",
+      "metric": "formation_rate",
+      "orientation": "method_minus_comparator"
+    }
+  ],
+  "primary_family": {
+    "family_id": "S9_PRIMARY_STATIC",
+    "n_tests": 2,
+    "configs": [
+      "S9C_STATIC_500x10",
+      "S9C_STATIC_250x25"
+    ],
+    "metric": "formation_rate",
+    "test": "wilcoxon_signed_rank",
+    "alternative": "two-sided",
+    "zero_method": "wilcox",
+    "holm_method": "holm",
+    "alpha": 0.05,
+    "fallback_family_id": "S9_FALLBACK_STATIC"
+  },
+  "success_rule": {
+    "mean_paired_difference": "strictly_positive_at_both_primary_sizes",
+    "holm_adjusted_p": "< 0.05 at both primary sizes",
+    "contributing_seeds_per_size": 100,
+    "contributing_seed_set": "1400-1499 inclusive",
+    "primary_failures_or_timeouts": 0,
+    "undefined_primary_values": "none_unreconciled",
+    "failure_outcome": "null_or_mixed"
+  },
+  "exact_sizes": [
+    "50x5",
+    "100x10",
+    "200x20",
+    "250x25",
+    "300x30"
+  ],
+  "exact_keep_rule": {
+    "rule": "D18",
+    "confirmatory": {
+      "n_seeds": 100,
+      "min_optimal": "ceil(0.9 * n_seeds)",
+      "min_required": 90,
+      "dropped_sizes_visible": true,
+      "dropped_size_gap_claim": false
+    },
+    "development": {
+      "keep_rule": "none",
+      "n_seeds": 30,
+      "cell_gap_status": "development_no_keep_rule",
+      "dropped_sizes_file": "header_only_with_manifest"
+    }
+  },
+  "exact_status_rule": {
+    "exact": "solver_status == 'OPTIMAL' and exact_label == 'exact'",
+    "non_exact": [
+      "FEASIBLE"
+    ],
+    "failed": [
+      "INFEASIBLE",
+      "UNKNOWN",
+      "MODEL_INVALID"
+    ],
+    "non_exact_or_failed_gap": "undefined",
+    "formation_gap": "(Y_exact - Y_method) / Y_exact when Y_exact > 0; undefined when Y_exact = 0 or no Exact_Result exists",
+    "quality_gap": "only when Y_method = Y_exact and Q_exact > 0",
+    "raw_gap_columns": "blank_with_undefined_flags_true",
+    "b5_zero_gap": "reference_identity_derived_from_formed_count",
+    "one_solve_per_seed": true
+  },
+  "recovery_plan": {
+    "config_ids": [
+      "S9R_p020",
+      "S9R_p030"
+    ],
+    "seeds": "recovery_seeds",
+    "cancel_probabilities": [
+      0.2,
+      0.3
+    ],
+    "methods": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "S9-Recovery-no_recovery",
+      "S9-Recovery-no_arrival_repair",
+      "Proposed",
+      "S9-Recovery-NER",
+      "S9-Recovery-GR",
+      "S9-Recovery-BLR"
+    ],
+    "time_zero_static": "S9-Static-Main",
+    "dynamic_handler": "unchanged Proposed dynamic handler",
+    "event_stream": "sample_event_stream(seed) is called independently of method and its hash must match across methods",
+    "arrival_process": "unchanged",
+    "cancellation_process": "unchanged",
+    "event_ordering": "unchanged",
+    "horizon": "unchanged",
+    "lambda": "unchanged"
+  },
+  "recovery_reliability_gate": {
+    "planned_seeds": 200,
+    "min_defined": 168,
+    "gate_rule": "200:168",
+    "mappings": {
+      "30": 25,
+      "100": 84,
+      "200": 168
+    },
+    "denominator": "planned_n",
+    "no_cell_dropped": true,
+    "missed_gate_label": "exploratory"
+  },
+  "p_roles": {
+    "0.30": {
+      "family_id": "S9_RECOVERY_PRIMARY",
+      "role": "confirmatory",
+      "n_tests": 4,
+      "comparisons": [
+        "S9-Recovery-Main - B1",
+        "S9-Recovery-Main - B2",
+        "S9-Recovery-Main - B3",
+        "S9-Recovery-Main - B4"
+      ],
+      "success": "all four mean paired differences positive, all four Holm p < 0.05, and main plus all four baselines pass the 168/200 gate"
+    },
+    "0.20": {
+      "family_id": "S9_RECOVERY_EXPLORATORY",
+      "role": "exploratory",
+      "comparisons": "same four comparison definitions",
+      "confirmatory_claim": false
+    }
+  },
+  "development_output_dir": "evaluation/s9_development",
+  "confirmatory_output_dir": "evaluation/results_v4",
+  "freeze_procedure": {
+    "requires": [
+      "selected_path",
+      "complete_diagnostics",
+      "passing_tests",
+      "clean_real_git_commit",
+      "approved_v2",
+      "config_method_analysis_hashes",
+      "exact_grid",
+      "primary_family",
+      "recovery_plan",
+      "access_record"
+    ],
+    "clean_tree_guard": "reject any unstaged or staged tracked modification anywhere; reject untracked files under engine/, evaluation/, tests/, and .kiro/specs/s9-static-formation-recovery-v4/; ignore evaluation/s9_development/ and evaluation/results_v4/; allow unrelated untracked paths outside those S9-relevant roots",
+    "code_commit_contains": [
+      "requirements.md",
+      "design.md",
+      "amendment.json",
+      "amendment_freeze.json",
+      "S9 code",
+      "configs",
+      "analysis scripts",
+      "test-gate manifests",
+      "golden fixtures",
+      "selected registry targets"
+    ],
+    "freeze_record": "written after C under evaluation/results_v4 with code_git_commit=C and the v2 hash; it is not part of C and is never hashed into itself or into v2"
+  },
+  "d17_gate_preserved": true,
+  "d17_gate": {
+    "30": 25,
+    "100": 84,
+    "200": 168,
+    "no_cell_dropped": true
+  },
+  "d31_comparator": "B3-repair",
+  "d37_determinism_rule": {
+    "float_sums": "sorted id order",
+    "cross_process_hash_seeds": [
+      1,
+      2,
+      3
+    ],
+    "outputs": "identical Raw_Assignments and all non-runtime outputs"
+  },
+  "d38_counter_scope": "timeout_or_worker_error",
+  "d38_stop_threshold": 20,
+  "d38_exit_code": 10,
+  "stats_config": "evaluation/configs/s9/stats.toml",
+  "stats_config_hash": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4",
+  "timeout_s": 300,
+  "all_zero_stop_rule_met": "all_zero_source_effect AND NOT alternative_mechanism_approved"
+}

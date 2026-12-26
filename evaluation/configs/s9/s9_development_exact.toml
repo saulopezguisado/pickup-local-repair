@@ -1,0 +1,77 @@
+# s9_development_exact.toml — S9 R4 development exact grid.
+#
+# New S9 config with frozen v3 baseline.toml as parent. It is a separate file
+# from the static primary config: S9D_EXACT_250x25 and S9D_STATIC_250x25 are
+# different canonical ids and are never merged into one family.
+#
+# The same Development_Seeds 1300-1329 are used at every exact size. B5 is the
+# exact benchmark only; the runner performs exactly one timed B5 solve per
+# configured seed and derives every gap from Evaluator objective levels.
+
+id = "S9D_development_exact"
+description = "R4 development exact grid at the five pre-registered sizes."
+base = "baseline"
+config_ids = [
+  "S9D_EXACT_50x5",
+  "S9D_EXACT_100x10",
+  "S9D_EXACT_200x20",
+  "S9D_EXACT_250x25",
+  "S9D_EXACT_300x30",
+]
+output_dir = "evaluation/s9_development"
+
+[run]
+seed0 = 1300
+n_seeds = 30
+methods = [
+  "B5",
+  "Proposed",
+  "B3-repair",
+  "S9-Diag-Add-none",
+  "S9-Diag-Add-free",
+  "S9-Diag-Add-unformed",
+  "S9-Diag-Add-surplus",
+  "S9-Diag-Add-free_surplus",
+  "S9-Diag-Add-unformed_surplus",
+  "S9-Diag-Add-all",
+  "S9-Diag-Sub-all",
+  "S9-Diag-Sub-no_free",
+  "S9-Diag-Sub-no_unformed",
+  "S9-Diag-Sub-no_surplus",
+  "S9-Diag-Sub-none",
+]
+
+[[cells]]
+config_id = "S9D_EXACT_50x5"
+n_players = 50
+n_games = 5
+[cells.scenario]
+name = "S9D_EXACT_50x5"
+
+[[cells]]
+config_id = "S9D_EXACT_100x10"
+n_players = 100
+n_games = 10
+[cells.scenario]
+name = "S9D_EXACT_100x10"
+
+[[cells]]
+config_id = "S9D_EXACT_200x20"
+n_players = 200
+n_games = 20
+[cells.scenario]
+name = "S9D_EXACT_200x20"
+
+[[cells]]
+config_id = "S9D_EXACT_250x25"
+n_players = 250
+n_games = 25
+[cells.scenario]
+name = "S9D_EXACT_250x25"
+
+[[cells]]
+config_id = "S9D_EXACT_300x30"
+n_players = 300
+n_games = 30
+[cells.scenario]
+name = "S9D_EXACT_300x30"

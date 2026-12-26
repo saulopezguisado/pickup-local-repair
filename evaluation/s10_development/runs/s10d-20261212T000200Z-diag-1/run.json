@@ -1,0 +1,31 @@
+{
+  "amendment_v1_first_sha256": "8807c564874f96bbaff06eda83b191faa2c9aa0a5221b4924869dac0952cf30d",
+  "amendment_v1_sha256": "8807c564874f96bbaff06eda83b191faa2c9aa0a5221b4924869dac0952cf30d",
+  "amendment_v2_sha256": "",
+  "code_git_commit": "uncommitted",
+  "command_line": "'/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10/runner.py' diagnostic --run-id s10d-20261212T000200Z-diag-1",
+  "config_ids": [
+    "S10_BASE"
+  ],
+  "ended_utc": "2026-12-12T00:38:53Z",
+  "evidence_label": "development",
+  "exit_code": 0,
+  "experiment": "S10D",
+  "freeze_record_sha256": "",
+  "instrumentation": "on",
+  "row_counts": {
+    "failures.csv": 0,
+    "raw/S10_BASE_raw.csv": 20,
+    "reference_streams.csv": 10,
+    "solver_events.csv": 122
+  },
+  "run_id": "s10d-20261212T000200Z-diag-1",
+  "run_type": "diagnostic",
+  "seed_list_sha256": {
+    "S10_BASE": "23db088dde32cc4ee0957cd9b289f026897a54c7bbad96b323ad73a0f9719d99"
+  },
+  "start_method": "spawn",
+  "started_utc": "2026-12-12T00:38:19Z",
+  "status": "complete",
+  "worker_model": "fresh_process_per_replication"
+}

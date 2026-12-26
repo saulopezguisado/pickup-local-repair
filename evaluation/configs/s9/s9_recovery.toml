@@ -1,0 +1,62 @@
+# s9_recovery.toml — S9 fresh-seed recovery re-evaluation (R11).
+#
+# New S9 config; frozen v3 baseline.toml is the parent and is never edited.
+# Canonical config ids are S9R_p020 (exploratory) and S9R_p030 (the only
+# probability that may support a confirmatory recovery claim).  Recovery_Seeds
+# are 1500-1699, exactly 200 per cell, and are never reused for static/exact
+# confirmation.
+#
+# Every S9 combined recovery id resolves its time-zero static phase through
+# the registry to S9-Static-Main (pending until the R5 freeze) and its dynamic
+# phase through the unchanged Proposed handler selected by the R11.13 adapter.
+# Baseline/reference static assignments stay distinct: B1-B4 and the v3
+# Proposed reference use their own static methods; every S9 control/variant
+# uses the same selected S9 static target.  Loading this config does not run
+# anything and does not transition a pending target.
+
+id = "S9R_recovery"
+description = "Fresh-seed S9 recovery re-evaluation at p=0.20 and p=0.30."
+base = "baseline"
+config_ids = ["S9R_p020", "S9R_p030"]
+output_dir = "evaluation/results_v4"
+recovery_time_zero_static_id = "S9-Static-Main"
+simulate = true
+
+[run]
+seed0 = 1500
+n_seeds = 200
+methods = [
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "S9-Recovery-Main",
+  "S9-Recovery-no_recovery",
+  "S9-Recovery-no_arrival_repair",
+  "Proposed",
+  "S9-Recovery-NER",
+  "S9-Recovery-GR",
+  "S9-Recovery-BLR",
+]
+
+[sim]
+# Frozen v3 dynamic context (D5/D19): lambda, horizon, uniform cancellation
+# timing, and no correlated shock.  Only cancellation probability changes
+# between the two canonical cells below.
+arrival_rate_per_min = 0.0063
+horizon_min = 180.0
+cancel_prob = 0.20
+cancel_time_dist = "uniform"
+correlation_rho = 0.0
+
+[[cells]]
+config_id = "S9R_p020"
+cancel_prob = 0.20
+[cells.scenario]
+name = "S9R_p020"
+
+[[cells]]
+config_id = "S9R_p030"
+cancel_prob = 0.30
+[cells.scenario]
+name = "S9R_p030"

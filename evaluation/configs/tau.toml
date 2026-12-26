@@ -1,0 +1,32 @@
+# tau.toml — tau sweep (V3.A18, decision D22)
+#
+# INPUT PARAMETERS, not results. Run B1,B2,B3,B4,Proposed at p = 0.10 with the
+# temporal threshold tau in {0.25, 0.5, 0.75}, 30 seeds (seeds 1000-1029,
+# inherited from baseline). Every other Config parameter stays at the baseline
+# value. simulate = true, as in e3c_correlated.toml, so every Method sees the
+# same pre-sampled event stream per seed (Req 13.14, 12.7).
+#
+# overlap_norm is not set here, so it keeps the engine default "game" (the Req
+# 3.4 formula). This config does not sweep overlap_norm; the "player" norm is
+# available in the engine for a separate run.
+
+id = "tau"
+base = "baseline"
+description = "Tau sweep (D22): tau in {0.25,0.5,0.75} at p = 0.10, overlap_norm = game."
+simulate = true
+
+[run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+n_seeds = 30                                    # seeds 1000-1029, inherited from baseline
+
+[sim]
+# -> evaluation.simulator.SimParams (field names match exactly).
+arrival_rate_per_min = 0.0063                   # same lambda as e3_cancellation.toml
+horizon_min = 180.0                             # same horizon H as e3_cancellation.toml
+cancel_prob = 0.10                              # p = 0.10 for every sweep point
+cancel_time_dist = "uniform"
+
+[sweep]
+# Overrides config.tau; one configuration per value.
+field = "config.tau"
+values = [0.25, 0.5, 0.75]

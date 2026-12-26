@@ -1,0 +1,64 @@
+# s9_development_recovery_competitors.toml - S9 recovery-competitor development.
+#
+# Development-only (S9D- ids, Development_Seeds 1300-1329, output under
+# evaluation/s9_development).  New config; frozen v3 baseline.toml is the
+# parent and the historical s9_recovery.toml is never edited.  Canonical config
+# ids S9R_COMP_p020 (exploratory) and S9R_COMP_p030.
+#
+# Refuses to run until (a) an approved recovery addendum is named on the command
+# line (--recovery-addendum-path/--recovery-addendum-sha256) and (b)
+# rolling_selection.json exists, is complete, and matches the module constants
+# SELECTED_H_MINUTES/SELECTED_DELTA_MINUTES.  Only S9R_TUNE_p030
+# (s9_recovery_rolling_tuning.toml) may run before the rolling selection.
+# The config deliberately names no addendum hash: the addendum records this
+# file's hash, so the reverse reference would be circular.
+#
+# Every S9D- recovery id starts from the task-12 selected static target
+# (S9-V4-LS, s9_v4_local_search:match), never from the pending-freeze alias.
+# S9D-Recovery-Rolling uses the selected H/Delta constants and raises
+# RollingNotSelectedError before selection; no rolling grid id appears here.
+id = "S9D_recovery_competitors"
+description = "Development recovery-competitor run at p=0.20 and p=0.30."
+base = "baseline"
+config_ids = ["S9R_COMP_p020", "S9R_COMP_p030"]
+output_dir = "evaluation/s9_development"
+recovery_time_zero_method_id = "S9-V4-LS"
+simulate = true
+[run]
+seed0 = 1300
+n_seeds = 30
+methods = [
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "S9D-Recovery-Main",
+  "S9D-Recovery-no_recovery",
+  "S9D-Recovery-no_arrival_repair",
+  "Proposed",
+  "S9D-Recovery-NER",
+  "S9D-Recovery-GR",
+  "S9D-Recovery-BLR",
+  "S9D-Recovery-LQ-Greedy",
+  "S9D-Recovery-CPSAT",
+  "S9D-Recovery-Rolling",
+]
+[sim]
+# Frozen v3 dynamic context (D5/D19): lambda, horizon, uniform cancellation
+# timing, and no correlated shock.  Only cancellation probability changes
+# between the canonical cells below.
+arrival_rate_per_min = 0.0063
+horizon_min = 180.0
+cancel_prob = 0.20
+cancel_time_dist = "uniform"
+correlation_rho = 0.0
+[[cells]]
+config_id = "S9R_COMP_p020"
+cancel_prob = 0.20
+[cells.scenario]
+name = "S9R_COMP_p020"
+[[cells]]
+config_id = "S9R_COMP_p030"
+cancel_prob = 0.30
+[cells.scenario]
+name = "S9R_COMP_p030"

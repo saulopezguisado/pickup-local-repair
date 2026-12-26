@@ -1,0 +1,15 @@
+{
+  "script": "evaluation/results_v4/paper_v4_tradeoff.py",
+  "script_sha256": "9c1fd00a01cf65d4c4716aae9a32dff08cdffa5c94230ca4d5c34b7f2d7cdff2",
+  "label": "post hoc, not pre-registered; descriptive table and churn tests",
+  "inputs": {
+    "evaluation/results_v4/runs/s9c-20261207T082806Z-recovery/recovery/s9r_recovery_raw.csv": "a4b0568c0032e750a268dd40f1e6e555a8d61dddc438df6cc50daeedfd7ecea1",
+    "evaluation/configs/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4"
+  },
+  "outputs": {
+    "evaluation/results_v4/paper_v4_tradeoff.csv": "302ae0f6e17a393f86f04c22d5761af3978e03f1e2a8ac217e279341fed75602",
+    "evaluation/results_v4/paper_v4_tradeoff_churn_tests.csv": "4f5ad081e413b947696a0a45e3fdaebe0a40b17aebc62e27955d1c70cbfb4855",
+    "docs/paper_v4/figures/fig3_recovery_vs_churn.png": "fb943a6b0c99a06586e2ef958d333d4fd4d8777664090af1b1e02f45462b5623"
+  },
+  "utc": "2026-12-08T20:13:21.122427+00:00"
+}

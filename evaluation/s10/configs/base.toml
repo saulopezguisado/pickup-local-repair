@@ -1,0 +1,30 @@
+# S10 base table (design "Config and Cells"). Inherits evaluation/configs/baseline.toml
+# by path and hash (R3.2, R3.3); every value not set here or in cells.toml is the
+# baseline value. These are INPUT PARAMETERS, not results.
+id = "S10_base"
+description = "S10 robustness experiment: Baseline_Cell tables on top of baseline.toml."
+base = "baseline"
+# S10 keys read by the loader (design "Config and Cells").
+placement_mode = "clustered"   # clustered | uniform_land | field_concentrated
+arrival_mode = "constant"      # constant | peak_hour | bursty
+
+[run]
+# No seeds here: seeds come from the run-type file. Eight methods (S10_METHOD_SET).
+methods = [
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "S9-Recovery-Main",
+  "Proposed",
+  "S9-Recovery-LQ-Greedy",
+  "S9-Recovery-Rolling",
+]
+
+[sim]
+# Frozen v3 dynamic context as in s9_recovery_final.toml, with p = 0.30 (R3.2).
+arrival_rate_per_min = 0.0063
+horizon_min = 180.0
+cancel_prob = 0.30
+cancel_time_dist = "uniform"
+correlation_rho = 0.0

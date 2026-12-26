@@ -1,0 +1,12 @@
+{
+  "chain": [
+    {
+      "file": "amendment_s10_v1.json",
+      "index": 0,
+      "previous_sha256": null,
+      "recorded_utc": "2026-12-10T17:12:02.880424+00:00",
+      "sha256": "8807c564874f96bbaff06eda83b191faa2c9aa0a5221b4924869dac0952cf30d"
+    }
+  ],
+  "schema": "s10_v1_lock_v1"
+}

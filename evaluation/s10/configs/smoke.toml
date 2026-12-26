@@ -1,0 +1,8 @@
+# S10 run type "smoke" (operating rule 7). All 21 Cells; methods from base.toml and cells.toml.
+run_type = "smoke"
+cells = "all"
+default_timeout_s = 300.0
+
+[run]
+seed0 = 1300
+n_seeds = 3

@@ -1,0 +1,35 @@
+# realgeo_check.toml — real-geography check, E3 settings (decision D28, V3.A20)
+#
+# INPUT PARAMETERS, not results. This is a check config, not a study item, so it
+# is registered in run_all as REALGEO and is run by the full run. It runs the E3 cancellation design (B1,B2,B3,B4,Proposed
+# at p in {0, 0.01, 0.05, 0.10, 0.20, 0.30}, simulate = true) on the uniform
+# bounding box instead of the San Francisco city-land region.
+#
+# region = "bbox": players, fields and cluster centres are placed inside the box
+# only (the uniform box, no city or land clipping). This is the synthetic-box
+# comparison arm for the real-geography check. Every other setting is inherited
+# from baseline.toml or copied from e3_cancellation.toml.
+#
+# Seeds 1000 to 1029 (n_seeds = 30, seed0 = 1000), the same pilot seeds as the
+# baseline. The 30-seed count is a check size, not the primary study count.
+id = "realgeo_check"
+base = "baseline"
+description = "Real-geography check, E3 settings on the uniform bbox region (D28)."
+simulate = true
+[run]
+# D35 (2026-11-16): the eight E3 methods, in the same order as e3_cancellation.toml, so this bbox arm sits beside the sf_city_land E3 arm.
+methods = ["B1", "B2", "B3", "B4", "Proposed", "Proposed-NER", "Proposed-GR", "Proposed-BLR"]
+seed0 = 1000
+n_seeds = 30
+[scenario]
+region = "bbox"                                  # D28: uniform box placement (overrides baseline's sf_city_land)
+[sim]
+# -> evaluation.simulator.SimParams (copied from e3_cancellation.toml).
+arrival_rate_per_min = 0.0063                     # lambda = 0.0063 per min over [origin, latest kickoff): about 50 arrivals (PROTOCOL_v3 D5, D5b revised 2026-11-10)
+horizon_min = 180.0                              # H = 180 min before the earliest kickoff (run start); arrivals run from the run start to the latest kickoff (D5b, revised 2026-11-10)
+cancel_prob = 0.0                                # overridden by the sweep below
+cancel_time_dist = "uniform"
+[sweep]
+# Overrides sim.cancel_prob; one configuration per value (copied from e3_cancellation.toml).
+field = "sim.cancel_prob"
+values = [0.0, 0.01, 0.05, 0.10, 0.20, 0.30]

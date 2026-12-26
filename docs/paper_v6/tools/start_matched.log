@@ -1,0 +1,21 @@
+seeds 200; seeds where LR and B3 have the same time-zero assignment: 102
+defined on matched seeds: LR 97, B3 94, both (paired) 94
+mean per-seed recovery rate on the 94 paired seeds: LR 0.544232, B3 0.240071
+  (LR over all 97 LR-defined matched seeds 0.537710; B3 over all 94 B3-defined 0.240071)
+LR higher / equal / lower on paired seeds: 52 / 38 / 4
+mean paired difference 0.304161
+LR: pooled over all 102 matched seeds 189 of 326; over the 94 paired seeds 188 of 322
+B3: pooled over all 102 matched seeds 53 of 229; over the 94 paired seeds 53 of 229
+LR mean per-seed recovery rate: matched seeds 0.538 (n=97); other seeds 0.415 (n=96)
+B3 mean per-seed recovery rate: matched seeds 0.240 (n=94); other seeds 0.168 (n=85)
+LR final formed_count: matched 4.01, other 3.66
+B3 final formed_count: matched 3.41, other 2.82
+LR lost games per seed: matched 3.20, other 3.61
+B3 lost games per seed: matched 2.25, other 1.59
+seeds where the starts differ: 98
+
+--- consistency of restored_games with the event-level definition (identity: rate = restored / lost)
+S9-Recovery-Main: rows with defined rate 193, identity failures 0, sum restored 350, sum lost 680
+B3: rows with defined rate 179, identity failures 0, sum restored 83, sum lost 385
+S9-Recovery-CPSAT: rows with defined rate 149, identity failures 0, sum restored 35, sum lost 298
+S9-Recovery-LQ-Greedy: rows with defined rate 190, identity failures 0, sum restored 528, sum lost 841

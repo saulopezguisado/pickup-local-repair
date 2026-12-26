@@ -1,0 +1,506 @@
+claim_id,run_id,source_csv,ledger_label,run_label,audit_result
+static.primary.S9C_STATIC_500x10.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.median_diff,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.ci_low,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.ci_high,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.median_ci_low,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.median_ci_high,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.p_holm,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.effect_size,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.r_ci_low,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.r_ci_high,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.n,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.wins,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.ties,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_500x10.losses,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.median_diff,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.ci_low,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.ci_high,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.median_ci_low,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.median_ci_high,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.p_holm,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.effect_size,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.r_ci_low,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.r_ci_high,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.n,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.wins,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.ties,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.primary.S9C_STATIC_250x25.losses,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.fallback_success_rule,s9c-20261207T063249Z-static,static/s9c_static_primary_stats.csv,confirmatory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs Proposed.formation_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs Proposed.formation_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs Proposed.quality.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs Proposed.quality.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs Proposed.fill_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs Proposed.fill_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs Proposed.runtime_s.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs Proposed.runtime_s.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B1.formation_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B1.formation_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B1.quality.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B1.quality.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B1.fill_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B1.fill_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B1.runtime_s.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B1.runtime_s.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B2.formation_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B2.formation_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B2.quality.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B2.quality.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B2.fill_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B2.fill_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B2.runtime_s.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B2.runtime_s.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B3.formation_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B3.formation_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B3.quality.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B3.quality.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B3.fill_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B3.fill_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B3.runtime_s.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B3.runtime_s.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B4.formation_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B4.formation_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B4.quality.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B4.quality.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B4.fill_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B4.fill_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B4.runtime_s.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_500x10.S9-Static-Main vs B4.runtime_s.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs Proposed.formation_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs Proposed.formation_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs Proposed.quality.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs Proposed.quality.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs Proposed.fill_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs Proposed.fill_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs Proposed.runtime_s.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs Proposed.runtime_s.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B1.formation_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B1.formation_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B1.quality.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B1.quality.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B1.fill_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B1.fill_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B1.runtime_s.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B1.runtime_s.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B2.formation_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B2.formation_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B2.quality.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B2.quality.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B2.fill_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B2.fill_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B2.runtime_s.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B2.runtime_s.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B3.formation_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B3.formation_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B3.quality.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B3.quality.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B3.fill_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B3.fill_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B3.runtime_s.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B3.runtime_s.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B4.formation_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B4.formation_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B4.quality.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B4.quality.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B4.fill_rate.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B4.fill_rate.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B4.runtime_s.mean_diff,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.secondary.S9C_STATIC_250x25.S9-Static-Main vs B4.runtime_s.p_uncorrected,s9c-20261207T063249Z-static,static/s9c_static_secondary_stats.csv,exploratory,confirmatory,ok
+static.agg.S9C_STATIC_500x10.S9-Static-Main.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_500x10.Proposed.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_500x10.B1.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_500x10.B2.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_500x10.B3.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_500x10.B4.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_250x25.S9-Static-Main.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_250x25.Proposed.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_250x25.B1.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_250x25.B2.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_250x25.B3.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+static.agg.S9C_STATIC_250x25.B4.formation_rate_mean,s9c-20261207T063249Z-static,static/s9c_static_agg.csv,confirmatory,confirmatory,ok
+exact.cell.S9C_EXACT_50x5.n_optimal,s9c-20261207T072809Z-exact,exact/s9c_exact_cell_status.csv,confirmatory,confirmatory,ok
+exact.cell.S9C_EXACT_100x10.n_optimal,s9c-20261207T072809Z-exact,exact/s9c_exact_cell_status.csv,confirmatory,confirmatory,ok
+exact.cell.S9C_EXACT_200x20.n_optimal,s9c-20261207T072809Z-exact,exact/s9c_exact_cell_status.csv,confirmatory,confirmatory,ok
+exact.cell.S9C_EXACT_250x25.n_optimal,s9c-20261207T072809Z-exact,exact/s9c_exact_cell_status.csv,confirmatory,confirmatory,ok
+exact.cell.S9C_EXACT_300x30.n_optimal,s9c-20261207T072809Z-exact,exact/s9c_exact_cell_status.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_50x5.B5.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_50x5.B5.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_50x5.Proposed.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_50x5.Proposed.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_50x5.S9-Static-Main.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_50x5.S9-Static-Main.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_100x10.B5.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_100x10.B5.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_100x10.Proposed.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_100x10.Proposed.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_100x10.S9-Static-Main.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_100x10.S9-Static-Main.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.formation.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.formation.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.formation.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.formation.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.formation.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.formation.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.quality.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.quality.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.quality.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.quality.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.quality.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.B5.quality.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.formation.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.formation.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.formation.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.formation.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.formation.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.formation.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.quality.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.quality.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.quality.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.quality.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.quality.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.Proposed.quality.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.formation.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.formation.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.formation.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.formation.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.formation.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.formation.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.quality.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.quality.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.quality.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.quality.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.quality.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_200x20.S9-Static-Main.quality.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.formation.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.formation.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.formation.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.formation.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.formation.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.formation.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.quality.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.quality.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.quality.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.quality.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.quality.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.B5.quality.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.formation.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.formation.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.formation.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.formation.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.formation.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.formation.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.quality.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.quality.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.quality.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.quality.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.quality.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.Proposed.quality.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.formation.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.formation.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.formation.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.formation.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.formation.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.formation.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.quality.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.quality.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.quality.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.quality.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.quality.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_250x25.S9-Static-Main.quality.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.formation.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.formation.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.formation.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.formation.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.formation.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.formation.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.quality.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.quality.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.quality.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.quality.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.quality.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.B5.quality.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.formation.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.formation.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.formation.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.formation.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.formation.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.formation.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.quality.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.quality.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.quality.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.quality.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.quality.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.Proposed.quality.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.formation.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.formation.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.formation.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.formation.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.formation.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.formation.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.formation.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.quality.n_gap_defined,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.quality.mean,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.quality.median,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.quality.q1,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.quality.q3,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.quality.max,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.gap.S9C_EXACT_300x30.S9-Static-Main.quality.zero_gap_share,s9c-20261207T072809Z-exact,exact/s9c_exact_gap_summary.csv,confirmatory,confirmatory,ok
+exact.b5_identity.S9C_EXACT_50x5.raw_formation_gap_nonblank,s9c-20261207T072809Z-exact,exact/s9c_b5_reference_identity.csv,confirmatory,confirmatory,ok
+exact.b5_identity.S9C_EXACT_100x10.raw_formation_gap_nonblank,s9c-20261207T072809Z-exact,exact/s9c_b5_reference_identity.csv,confirmatory,confirmatory,ok
+exact.b5_identity.S9C_EXACT_200x20.raw_formation_gap_nonblank,s9c-20261207T072809Z-exact,exact/s9c_b5_reference_identity.csv,confirmatory,confirmatory,ok
+exact.b5_identity.S9C_EXACT_250x25.raw_formation_gap_nonblank,s9c-20261207T072809Z-exact,exact/s9c_b5_reference_identity.csv,confirmatory,confirmatory,ok
+exact.b5_identity.S9C_EXACT_300x30.raw_formation_gap_nonblank,s9c-20261207T072809Z-exact,exact/s9c_b5_reference_identity.csv,confirmatory,confirmatory,ok
+recovery.reliability.S9R_FINAL_p020.B1.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.B2.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.B3.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.B4.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.S9-Recovery-Main.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.S9-Recovery-no_recovery.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.S9-Recovery-no_arrival_repair.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.Proposed.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.S9-Recovery-NER.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.S9-Recovery-GR.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.S9-Recovery-BLR.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.S9-Recovery-LQ-Greedy.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.S9-Recovery-CPSAT.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p020.S9-Recovery-Rolling.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.B1.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.B2.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.B3.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.B4.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.S9-Recovery-Main.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.S9-Recovery-no_recovery.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.S9-Recovery-no_arrival_repair.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.Proposed.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.S9-Recovery-NER.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.S9-Recovery-GR.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.S9-Recovery-BLR.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.S9-Recovery-LQ-Greedy.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.S9-Recovery-CPSAT.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.reliability.S9R_FINAL_p030.S9-Recovery-Rolling.n_defined,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_reliability.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.B1,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.B1,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.B2,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.B2,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.B3,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.B3,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.B4,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.B4,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.S9-Recovery-Main,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.S9-Recovery-Main,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.S9-Recovery-no_recovery,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.S9-Recovery-no_recovery,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.S9-Recovery-no_arrival_repair,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.S9-Recovery-no_arrival_repair,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.Proposed,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.Proposed,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.S9-Recovery-NER,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.S9-Recovery-NER,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.S9-Recovery-GR,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.S9-Recovery-GR,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.S9-Recovery-BLR,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.S9-Recovery-BLR,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.S9-Recovery-LQ-Greedy,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.S9-Recovery-LQ-Greedy,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.S9-Recovery-CPSAT,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_partial.S9R_FINAL_p020.S9-Recovery-CPSAT,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p020.S9-Recovery-Rolling,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p020.S9-Recovery-Rolling,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.B1,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.B1,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.B2,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.B2,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.B3,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.B3,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.B4,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.B4,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.S9-Recovery-Main,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.S9-Recovery-Main,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.S9-Recovery-no_recovery,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.S9-Recovery-no_recovery,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.S9-Recovery-no_arrival_repair,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.S9-Recovery-no_arrival_repair,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.Proposed,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.Proposed,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.S9-Recovery-NER,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.S9-Recovery-NER,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.S9-Recovery-GR,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.S9-Recovery-GR,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.S9-Recovery-BLR,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.S9-Recovery-BLR,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.S9-Recovery-LQ-Greedy,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.S9-Recovery-LQ-Greedy,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.S9-Recovery-CPSAT,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.S9-Recovery-CPSAT,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.mean_per_seed.S9R_FINAL_p030.S9-Recovery-Rolling,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.pooled_full_cell.S9R_FINAL_p030.S9-Recovery-Rolling,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_summary.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.median_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.ci_low,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.ci_high,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.p_uncorrected,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.effect_size,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.wins,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.ties,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B1.losses,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.median_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.ci_low,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.ci_high,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.p_uncorrected,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.effect_size,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.wins,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.ties,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B2.losses,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.median_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.ci_low,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.ci_high,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.p_uncorrected,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.effect_size,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.wins,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.ties,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B3.losses,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.median_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.ci_low,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.ci_high,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.p_uncorrected,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.effect_size,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.wins,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.ties,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.S9R_FINAL_p030.S9-Recovery-Main vs B4.losses,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.primary.claim_supported,s9c-20261207T082806Z-recovery,reports/s9r_recovery_primary_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B1.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B1.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B1.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B2.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B2.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B2.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B3.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B3.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B3.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B4.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B4.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+recovery.exploratory.S9R_FINAL_p020.S9-Recovery-Main vs B4.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_exploratory_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-LQ-Greedy,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-LQ-Greedy.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-LQ-Greedy.wins,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-LQ-Greedy.ties,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-LQ-Greedy.losses,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-CPSAT,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-CPSAT.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-CPSAT.wins,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-CPSAT.ties,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-CPSAT.losses,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-Rolling,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-Rolling.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-Rolling.wins,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-Rolling.ties,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-Rolling.losses,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+mechanism.family_wide_claim_allowed,s9c-20261207T082806Z-recovery,reports/s9r_recovery_mechanism_stats.csv,exploratory,exploratory,ok
+runtime.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-LQ-Greedy,s9c-20261207T082806Z-recovery,reports/s9r_recovery_runtime_stats.csv,exploratory,exploratory,ok
+runtime.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-LQ-Greedy.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_runtime_stats.csv,exploratory,exploratory,ok
+runtime.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-LQ-Greedy.median_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_runtime_stats.csv,exploratory,exploratory,ok
+runtime.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-CPSAT,s9c-20261207T082806Z-recovery,reports/s9r_recovery_runtime_stats.csv,exploratory,exploratory,ok
+runtime.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-CPSAT.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_runtime_stats.csv,exploratory,exploratory,ok
+runtime.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-CPSAT.median_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_runtime_stats.csv,exploratory,exploratory,ok
+runtime.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-Rolling,s9c-20261207T082806Z-recovery,reports/s9r_recovery_runtime_stats.csv,exploratory,exploratory,ok
+runtime.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-Rolling.p_holm,s9c-20261207T082806Z-recovery,reports/s9r_recovery_runtime_stats.csv,exploratory,exploratory,ok
+runtime.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-Rolling.median_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_runtime_stats.csv,exploratory,exploratory,ok
+recovery.secondary.S9R_FINAL_p030.S9-Recovery-Main vs Proposed.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_secondary_stats.csv,exploratory,exploratory,ok
+recovery.secondary.S9R_FINAL_p030.S9-Recovery-Main vs Proposed.p_uncorrected,s9c-20261207T082806Z-recovery,reports/s9r_recovery_secondary_stats.csv,exploratory,exploratory,ok
+recovery.secondary.S9R_FINAL_p030.S9-Recovery-Main vs Proposed.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_secondary_stats.csv,exploratory,exploratory,ok
+recovery.secondary.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-no_recovery.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_secondary_stats.csv,exploratory,exploratory,ok
+recovery.secondary.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-no_recovery.p_uncorrected,s9c-20261207T082806Z-recovery,reports/s9r_recovery_secondary_stats.csv,exploratory,exploratory,ok
+recovery.secondary.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-no_recovery.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_secondary_stats.csv,exploratory,exploratory,ok
+recovery.secondary.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-no_arrival_repair.mean_diff,s9c-20261207T082806Z-recovery,reports/s9r_recovery_secondary_stats.csv,exploratory,exploratory,ok
+recovery.secondary.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-no_arrival_repair.p_uncorrected,s9c-20261207T082806Z-recovery,reports/s9r_recovery_secondary_stats.csv,exploratory,exploratory,ok
+recovery.secondary.S9R_FINAL_p030.S9-Recovery-Main vs S9-Recovery-no_arrival_repair.n,s9c-20261207T082806Z-recovery,reports/s9r_recovery_secondary_stats.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.B1.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.B2.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.B3.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.B4.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.Proposed.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.Proposed.donor_games_used,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.Proposed.displaced_players,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-BLR.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-CPSAT.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-CPSAT.donor_games_used,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-CPSAT.displaced_players,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-GR.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-LQ-Greedy.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-LQ-Greedy.donor_games_used,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-LQ-Greedy.displaced_players,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-Main.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-Main.donor_games_used,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-Main.displaced_players,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-NER.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-Rolling.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-Rolling.donor_games_used,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-Rolling.displaced_players,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-no_arrival_repair.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p020.S9-Recovery-no_recovery.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.B1.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.B2.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.B3.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.B4.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.Proposed.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.Proposed.donor_games_used,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.Proposed.displaced_players,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-BLR.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-CPSAT.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-CPSAT.donor_games_used,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-CPSAT.displaced_players,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-GR.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-LQ-Greedy.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-LQ-Greedy.donor_games_used,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-LQ-Greedy.displaced_players,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-Main.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-Main.donor_games_used,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-Main.displaced_players,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-NER.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-Rolling.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-Rolling.donor_games_used,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-Rolling.displaced_players,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-no_arrival_repair.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+donor.S9R_FINAL_p030.S9-Recovery-no_recovery.donor_viability_failures,s9c-20261207T082806Z-recovery,recovery/s9r_recovery_donor_events.csv,exploratory,exploratory,ok
+recovery.failure.S9R_FINAL_p020.S9-Recovery-CPSAT.1668,s9c-20261207T082806Z-recovery,failures.csv,exploratory,exploratory,ok
+competitor.solver_failed.S9R_FINAL_p020.S9-Recovery-LQ-Greedy,s9c-20261207T082806Z-recovery,reports/competitor_solver_failed_counts.csv,exploratory,exploratory,ok
+competitor.solver_failed.S9R_FINAL_p020.S9-Recovery-CPSAT,s9c-20261207T082806Z-recovery,reports/competitor_solver_failed_counts.csv,exploratory,exploratory,ok
+competitor.solver_failed.S9R_FINAL_p020.S9-Recovery-Rolling,s9c-20261207T082806Z-recovery,reports/competitor_solver_failed_counts.csv,exploratory,exploratory,ok
+competitor.solver_failed.S9R_FINAL_p030.S9-Recovery-LQ-Greedy,s9c-20261207T082806Z-recovery,reports/competitor_solver_failed_counts.csv,exploratory,exploratory,ok
+competitor.solver_failed.S9R_FINAL_p030.S9-Recovery-CPSAT,s9c-20261207T082806Z-recovery,reports/competitor_solver_failed_counts.csv,exploratory,exploratory,ok
+competitor.solver_failed.S9R_FINAL_p030.S9-Recovery-Rolling,s9c-20261207T082806Z-recovery,reports/competitor_solver_failed_counts.csv,exploratory,exploratory,ok
+v3.e3g.E3G_cancel_prob=0.3.mean_per_seed_recovery,,evaluation/results/e3g/e3g_raw.csv,v3,v3,ok
+v3.e3g.E3G_cancel_prob=0.3.pooled_recovery,,evaluation/results/e3g/e3g_raw.csv,v3,v3,ok
+v3.e3g.E3G_cancel_prob=0.2.mean_per_seed_recovery,,evaluation/results/e3g/e3g_raw.csv,v3,v3,ok
+v3.e3g.E3G_cancel_prob=0.2.pooled_recovery,,evaluation/results/e3g/e3g_raw.csv,v3,v3,ok

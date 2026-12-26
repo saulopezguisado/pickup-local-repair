@@ -1,0 +1,44 @@
+# e6_exact_comparison.toml — E6 exact-solver comparison (Req 13.6)
+#
+# INPUT PARAMETERS, not results. Run B5 and Proposed on instance sizes
+# 50x5, 100x10, 200x20, 250x25, and 300x30 (players x games). Keep a size only if the
+# Exact_Solver marks >= 90% of that size's seeds (>= 90 of 100) as exact within
+# the CP-SAT time limit recorded in the Manifest; record each dropped size with
+# its exact-seed count (Req 13.6). The runner enforces the 90-of-100 rule.
+#
+# FIXED by Req 13.6: the five sizes (300x30 added under D33, 2026-11-14), 100
+# seeds per size, and the 90% (90 of 100) keep rule (decision D18).
+# Frozen by V3.A14: the CP-SAT time limit that decides "exact within the time
+# limit" is 60 s wall and 30 s deterministic, with 1 worker. These are inherited
+# from [config] in baseline.toml, which holds the same values. V3.A14 gives no
+# separate decision number for this value.
+
+id = "E6"
+base = "baseline"
+description = "E6 exact comparison: B5 vs Proposed on 50x5, 100x10, 200x20, 250x25, 300x30."
+min_exact_fraction = 0.9                         # FIXED by Req 13.6 (>= 90 of 100)
+
+[run]
+methods = ["B5", "Proposed"]
+n_seeds = 100                                    # D18 (Req 13.6): 100 seeds per size
+
+# One configuration per (players, games) size (Req 13.6, FIXED sizes).
+[[sizes]]
+n_players = 50
+n_games = 5
+
+[[sizes]]
+n_players = 100
+n_games = 10
+
+[[sizes]]
+n_players = 200
+n_games = 20
+
+[[sizes]]
+n_players = 250
+n_games = 25
+
+[[sizes]]
+n_players = 300
+n_games = 30

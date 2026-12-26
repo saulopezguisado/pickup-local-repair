@@ -1,0 +1,132 @@
+# baseline.toml — shared base scenario + engine Config for S2 experiments (task 23.2)
+#
+# These are INPUT PARAMETERS, not results. Nothing here is an experiment outcome.
+# Every experiment config (E1–E7, scenarios A–H, the sweeps, scalability) starts
+# from this base and overrides only the fields its requirement names, holding
+# "every other parameter at the baseline configuration values" (Req 13.2–13.5).
+#
+# Keys map directly onto the real dataclass fields so the runner can build them
+# without translation:
+#   [scenario] -> evaluation.generator.ScenarioParams
+#   [config]   -> engine.model.Config
+#   [sim]      -> evaluation.simulator.SimParams (used only by dynamic configs)
+#   [run]      -> Experiment_Runner bookkeeping (seed list, methods)
+# Read with Python's stdlib tomllib (Req 18.1; design "Config files use TOML").
+#
+# ===========================================================================
+# VALUES NOT SET BY THE REQUIREMENTS — CHOSEN, kept as is, not validated (V3.A14, 2026-11-14)
+# ===========================================================================
+# The requirements fix the sweep points (densities, radii, p, presets, grids,
+# sizes) but NOT the baseline scenario shape. The project team chose the values
+# listed below. They were not validated against external data, and they are kept
+# as the baseline. The research paper states this.
+#
+#   [run].seed0 = 1000, [run].n_seeds = 30
+#       -> seed list = range(1000, 1030). Req only fixes n_seeds >= 30; the
+#          starting seed and exact count (30) are a choice. CHOSEN, kept as is, not validated (V3.A14, 2026-11-14).
+#   [scenario].n_players = 500, [scenario].n_games = 10
+#       -> baseline instance size (E2 "player density" and the scalability grid
+#          pin their own sizes; this is the size every OTHER experiment holds).
+#          Baseline size 500x10. The 500 players is the calibrated value at line 87,
+#          not an unvalidated choice (100 players gave about zero formation there).
+#          The 10 games is frozen per PROTOCOL_v3 section 2.
+#   [scenario].bbox = [37.70, -122.52, 37.83, -122.36]
+#       -> a ~14 x 14 km rectangle around San Francisco, chosen so the E4 radii
+#          {2,5,10,20} mi span "all players reachable" to "few". It is a
+#          rectangle, not the city outline.
+#   [scenario].region = "sf_city_land"  (D14)
+#       -> placement is further limited to the San Francisco city boundary and to
+#          land (the bay and the Pacific are excluded). Experiments inherit it.
+#          CHOSEN, kept as is, not validated (V3.A14, 2026-11-14): bbox and region.
+#   [scenario].formats + [scenario].format_mix
+#       -> L/U per format and the mix are NOT fixed by the requirements.
+#          Chosen: "5v5"=(8,10), "7v7"=(11,14), "11v11"=(18,22) with mix
+#          0.4/0.4/0.2. CHOSEN, kept as is, not validated (V3.A14, 2026-11-14): every L/U and the mix weights.
+#   [scenario].kickoff_slots
+#       -> weights across the generator's evening/weekend slots. Chosen to
+#          favour weekday + weekend evenings. CHOSEN, kept as is, not validated (V3.A14, 2026-11-14).
+#   [scenario].durations_min = [60, 90, 120]
+#       -> game-length menu in minutes. CHOSEN, kept as is, not validated (V3.A14, 2026-11-14).
+#   [scenario].availability = "medium"
+#       -> baseline preset (E5/G/H override to tight/broad). "medium" is the
+#          middle preset; CHOSEN, kept as is, not validated (V3.A14, 2026-11-14): it is the right baseline.
+#   [scenario].location = "clustered", n_clusters = 4, cluster_sd_mi = 2.0,
+#   mixed_uniform_frac = 0.3
+#       -> population geography. CHOSEN, kept as is, not validated (V3.A14, 2026-11-14).
+#   [scenario].horizon_days = 7, epoch_utc = "2025-06-02T07:00:00Z"
+#       -> one week starting Monday 00:00 America/Los_Angeles (07:00 UTC, PDT). CHOSEN, kept as is, not validated (V3.A14, 2026-11-14).
+#   [config].radius_mi = 10.0, tau = 0.5, alpha = 0.5
+#       -> baseline eligibility radius / temporal threshold / distance-vs-time
+#          weight. E4 overrides radius; the alpha sweep overrides alpha. The
+#          BASELINE values of all three are a choice. CHOSEN, kept as is, not validated (V3.A14, 2026-11-14).
+#   [config].cpsat_max_time_s = 60.0, cpsat_max_deterministic_time = 30.0
+#       -> B5 CP-SAT time limits (the "time limit recorded in the Manifest" of
+#          Req 13.6 / 14.4). CHOSEN, kept as is, not validated (V3.A14, 2026-11-14): both limits.
+#   [config].cost_scale = 10000
+#       -> integer cost scale S. Matches the engine default; CHOSEN, kept as is, not validated (V3.A14, 2026-11-14).
+# FIXED BY THE REQUIREMENTS (do not change without changing the spec):
+#   [config].cpsat_num_workers = 1  (Req 16.5 reproducibility; task 23.2)
+#   n_seeds >= 30                   (Req 13.1, 13.12)
+# ===========================================================================
+
+id = "baseline"
+description = "Shared base scenario and engine Config; overridden per experiment."
+
+[run]
+# Experiment_Runner bookkeeping. seed list = range(seed0, seed0 + n_seeds),
+# identical for every Method in the configuration (Req 13.11, 13.12).
+seed0 = 1000       # FROZEN per V3.A14 (baseline seed0 1000)
+n_seeds = 30       # FROZEN per V3.A14 (30 seeds; Req fixes >= 30)
+# Methods run on the baseline-size configurations (B5 is small-instance only and
+# is added by the E1/E6/beta configs that need it, Req 13.1).
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+
+[scenario]
+# -> evaluation.generator.ScenarioParams (field names match exactly).
+name = "baseline"
+n_players = 500                                  # calibrated: partial-formation regime (was 100, which gave ~0 formation). Re-checked under D14 to D16 on 2026-11-10: mean formation rate 0.45 to 0.49 for all five methods over 30 seeds (evaluation/pilot/calibration_pilot_n500.csv)
+n_games = 10                                     # FROZEN per PROTOCOL_v3 section 2 (500 players, 10 games)
+bbox = [37.70, -122.52, 37.83, -122.36]          # FROZEN per PROTOCOL_v3 section 2 (bounding box unchanged). (min_lat,min_lon,max_lat,max_lon) rectangle around SF
+region = "sf_city_land"                          # D14: players, fields, centres inside the SF city boundary and on land (not the bay)
+location = "clustered"                           # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+n_clusters = 4                                   # FROZEN per D15 (four cluster centres)
+cluster_sd_mi = 2.0                              # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+mixed_uniform_frac = 0.3                         # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+n_fields = 8                                     # FROZEN per V3.A14 (8 fields). Under sf_city_land (D16) these are 8 real pitches drawn from the 97 OSM pitches per seed
+# kickoff_slots: (slot_label, weight); labels must be generator slot labels.
+kickoff_slots = [
+    ["weekday_evening", 3.0],                    # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+    ["weekend_morning", 1.0],
+    ["weekend_afternoon", 1.0],
+    ["weekend_evening", 2.0],
+]
+durations_min = [60, 90, 120]                    # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+availability = "medium"                          # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+horizon_days = 7                                 # FROZEN per V3.A14 (7 days from epoch_utc)
+epoch_utc = "2025-06-02T07:00:00Z"               # Monday 00:00 America/Los_Angeles (07:00 UTC, PDT); decision by Saul 2026-11-12 (V3.A22)
+
+# format_mix: format -> weight (keys must appear in [scenario.formats]).
+[scenario.format_mix]
+"5v5" = 0.4                                      # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+"7v7" = 0.4
+"11v11" = 0.2
+
+# formats: format -> [L, U] roster bounds, integers with 1 <= L <= U.
+[scenario.formats]
+"5v5" = [8, 10]                                  # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+"7v7" = [11, 14]                                 # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+"11v11" = [18, 22]                               # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+
+[config]
+# -> engine.model.Config (field names match exactly).
+radius_mi = 10.0                                 # FROZEN per V3.A14 (10 miles)
+tau = 0.5                                        # FROZEN per V3.A14 (0.5)
+alpha = 0.5                                      # FROZEN per V3.A14 (0.5)
+beta = 0.0                                       # weighted-variant only; baseline 0
+gamma = 0.0                                      # dynamic only; baseline 0
+cpsat_max_time_s = 60.0                          # FROZEN per V3.A14 (60 s wall)
+cpsat_max_deterministic_time = 30.0              # FROZEN per V3.A14 (30 s deterministic)
+cpsat_num_workers = 1                            # FIXED by Req 16.5 / task 23.2
+cpsat_interleave_search = false
+cost_scale = 10000                               # chosen, kept unchanged, not validated (V3.A14, 2026-11-14)
+encoding = "two-stage"

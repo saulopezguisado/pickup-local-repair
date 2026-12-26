@@ -1,0 +1,50 @@
+# s9_candidate_ablation.toml — pre-registered S9 component ablations (R12.2).
+#
+# New S9 config; frozen baseline.toml is the parent.  Development-only seeds
+# 1300-1329.  The full candidate and all five component variants share the
+# same immutable SearchSpec selected in task 12; a variant is interpreted only
+# when its component is present, otherwise its row is not_applicable.
+#
+#   S9-V4-LS-no_compound         disables donor_supported_fill AND
+#                                unformed_rebuild together
+#   S9-V4-LS-no_donor_macro      disables donor_supported_fill only
+#   S9-V4-LS-no_unformed_rebuild disables unformed_rebuild only
+#   S9-V4-LS-no_quality          disables quality_exchange only
+#   S9-V4-LS-no_surplus          removes surplus, therefore also disabling
+#                                donor_supported_fill
+#
+# No search-pass cap exists in any variant.  A timeout is an ordinary failed
+# replication.  This config does not select the candidate or a source mask.
+
+id = "S9D_candidate_ablation"
+description = "Pre-registered V4_Local_Search component ablations at primary sizes."
+base = "baseline"
+selection_path = "candidate"
+config_ids = ["S9D_ABLATION_500x10", "S9D_ABLATION_250x25"]
+output_dir = "evaluation/s9_development"
+
+[run]
+seed0 = 1300
+n_seeds = 30
+methods = [
+  "S9-V4-LS",
+  "S9-V4-LS-no_compound",
+  "S9-V4-LS-no_donor_macro",
+  "S9-V4-LS-no_unformed_rebuild",
+  "S9-V4-LS-no_quality",
+  "S9-V4-LS-no_surplus",
+]
+
+[[cells]]
+config_id = "S9D_ABLATION_500x10"
+n_players = 500
+n_games = 10
+[cells.scenario]
+name = "S9D_ABLATION_500x10"
+
+[[cells]]
+config_id = "S9D_ABLATION_250x25"
+n_players = 250
+n_games = 25
+[cells.scenario]
+name = "S9D_ABLATION_250x25"

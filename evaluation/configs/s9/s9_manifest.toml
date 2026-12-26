@@ -1,0 +1,46 @@
+# s9_manifest.toml — shared, hash-covered S9 Manifest settings.
+#
+# Every S9 config loaded from this directory records this file's path and
+# SHA-256 together with the child config and its parent baseline.toml. These
+# settings are inputs to Manifest construction, not experiment results.
+
+id = "s9_manifest"
+schema_version = 1
+hash_algorithm = "sha256"
+analysis_version = "s9-v1"
+stats_path = "stats.toml"
+parent_config_path = "../baseline.toml"
+
+[shared]
+hash_algorithm = "sha256"
+analysis_version = "s9-v1"
+stats_config = "stats.toml"
+stats_path = "stats.toml"
+parent_config = "../baseline.toml"
+parent_config_path = "../baseline.toml"
+worker_model = "fresh_process_per_replication"
+determinism_hash_seeds = [1, 2, 3]
+
+# Canonical S9 family identifiers from the design. They are shared settings;
+# a run selects the applicable family rather than inventing a new label.
+[shared.family_definitions]
+development = "S9_DEVELOPMENT"
+static_primary = "S9_PRIMARY_STATIC"
+static_fallback = "S9_FALLBACK_STATIC"
+recovery_primary = "S9_RECOVERY_PRIMARY"
+recovery_exploratory = "S9_RECOVERY_EXPLORATORY"
+secondary_descriptive = "S9_SECONDARY_DESCRIPTIVE"
+
+# Evidence labels have fixed meanings across every S9 output.
+[shared.evidence_status]
+development = "development-only"
+confirmatory = "confirmatory"
+exploratory = "exploratory"
+v3 = "v3"
+
+# Seed roles are declared here for Manifest readers; the authoritative ranges
+# and disjointness checks live in evaluation/s9/config.py and seed_guard.py.
+[shared.seed_roles]
+development = [1300, 1329]
+confirmatory = [1400, 1499]
+recovery = [1500, 1699]

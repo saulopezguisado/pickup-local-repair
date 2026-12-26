@@ -1,0 +1,34 @@
+# realgeo_check_e1.toml — real-geography check, E1 settings (decision D28, V3.A20)
+#
+# INPUT PARAMETERS, not results. This is a check config, not a study item, so it
+# is registered in run_all as REALGEO_E1 and is run by the full run. It runs the E1 baseline comparison (B1,B2,B3,B3-repair,
+# B4,Proposed on every seed; B5 on the small instance only, Req 13.1) on the
+# uniform bounding box instead of the San Francisco city-land region.
+#
+# region = "bbox": players, fields and cluster centres are placed inside the box
+# only (the uniform box, no city or land clipping). This is the synthetic-box
+# comparison arm for the real-geography check. Every other setting is inherited
+# from baseline.toml or copied from e1_baseline_comparison.toml.
+#
+# Seeds 1000 to 1029 (n_seeds = 30, seed0 = 1000), the same pilot seeds as the
+# baseline. The 30-seed count is a check size, not the primary study count.
+#
+# The [small_instance] sizes are copied from e1_baseline_comparison.toml, where
+# they are frozen by D20 (V3.A14) at 250 players x 25 games under the name E1_exact.
+id = "realgeo_check_e1"
+base = "baseline"
+description = "Real-geography check, E1 settings on the uniform bbox region (D28)."
+simulate = false
+[run]
+methods = ["B1", "B2", "B3", "B3-repair", "B4", "Proposed"]
+seed0 = 1000
+n_seeds = 30
+[scenario]
+region = "bbox"                                  # D28: uniform box placement (overrides baseline's sf_city_land)
+# B5 runs only on this named small configuration (Req 13.1, Appendix A1).
+[small_instance]
+methods = ["B1", "B2", "B3", "B4", "Proposed", "B5"]
+[small_instance.scenario]
+name = "E1_exact"
+n_players = 250                                  # frozen by D20 (V3.A14), copied from e1_baseline_comparison.toml
+n_games = 25                                     # frozen by D20 (V3.A14), copied from e1_baseline_comparison.toml

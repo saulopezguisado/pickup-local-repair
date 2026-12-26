@@ -1,0 +1,22 @@
+config_id,order,baseline_order,differs_from_baseline,n_methods,tie_break,evidence_label
+S10_BASE,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,False,8,method id,descriptive
+S10_TAU075,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B1 > B2 > B3 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_TAU100,S9-Recovery-LQ-Greedy > S9-Recovery-Rolling > Proposed > S9-Recovery-Main > B4 > B2 > B3 > B1,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_GAM050,Proposed > S9-Recovery-Main,Proposed > S9-Recovery-Main,False,2,method id,descriptive
+S10_GAM100,Proposed > S9-Recovery-Main,Proposed > S9-Recovery-Main,False,2,method id,descriptive
+S10_GAM200,Proposed > S9-Recovery-Main,Proposed > S9-Recovery-Main,False,2,method id,descriptive
+S10_P010,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Main > S9-Recovery-Rolling > B1 > B3 > B2 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_P020,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,False,8,method id,descriptive
+S10_P040,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B3 > B4 > B1 > B2,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_P050,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,False,8,method id,descriptive
+S10_N250G5,S9-Recovery-LQ-Greedy > S9-Recovery-Rolling > Proposed > S9-Recovery-Main > B3 > B2 > B1 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_N250G10,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B3 > B1 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_N1000G10,S9-Recovery-LQ-Greedy > S9-Recovery-Rolling > Proposed > S9-Recovery-Main > B3 > B4 > B2 > B1,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_N1000G20,S9-Recovery-LQ-Greedy > S9-Recovery-Rolling > Proposed > S9-Recovery-Main > B2 > B1 > B3 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_N2000G40,S9-Recovery-Rolling > S9-Recovery-LQ-Greedy > S9-Recovery-Main > Proposed > B2 > B3 > B1 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_PL_UNIFORM,S9-Recovery-LQ-Greedy > S9-Recovery-Rolling > Proposed > S9-Recovery-Main > B2 > B3 > B1 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_PL_FIELD,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,False,8,method id,descriptive
+S10_AR_PEAK,S9-Recovery-LQ-Greedy > Proposed > B2 > S9-Recovery-Rolling > B1 > B3 > S9-Recovery-Main > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_AR_BURST,S9-Recovery-LQ-Greedy > S9-Recovery-Rolling > Proposed > S9-Recovery-Main > B1 > B2 > B3 > B4,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_CX_NEARKO,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Main > S9-Recovery-Rolling > B2 > B1 > B4 > B3,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive
+S10_CX_RHO050,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Main > S9-Recovery-Rolling > B2 > B1 > B4 > B3,S9-Recovery-LQ-Greedy > Proposed > S9-Recovery-Rolling > S9-Recovery-Main > B2 > B1 > B3 > B4,True,8,method id,descriptive

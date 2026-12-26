@@ -1,0 +1,43 @@
+# stats.toml — statistics protocol parameters (Req 15.3, 15.6, 15.13)
+#
+# INPUT PARAMETERS, not results. These configure the Stats_Module and are
+# recorded in each statistics Manifest (design "Other files": stats{decimals,
+# zero_method, n_resamples, ci_method, rng_seed, n_permutations, perm_seed}).
+# Keys map onto evaluation.stats (design): wilcoxon_pair(..., decimals,
+# zero_method); bootstrap_ci(..., n_resamples, method, rng_seed);
+# friedman_permutation_p(..., n_permutations, perm_seed).
+#
+# FIXED BY THE REQUIREMENTS (do not lower):
+#   n_resamples    >= 9,999   (Req 15.6)
+#   n_permutations >= 9,999   (Req 15.13)
+# VALUES FROZEN BY THE PROTOCOL (V3.A14, decided 2026-11-11):
+#   decimals = 6
+#       -> decimal precision the per-seed differences are rounded to before the
+#          Wilcoxon test and the all-zero check (Req 15.3). The requirement
+#          fixes THAT a precision is set, not its value. Frozen at 6 (V3.A14).
+#   zero_method = "wilcox"
+#       -> scipy.stats.wilcoxon zero_method; one of "wilcox"/"pratt"/"zsplit"
+#          (verified valid at scipy 1.18.1; "wilcox" is the scipy default).
+#          The requirement fixes THAT a zero_method is set (Req 15.3). Frozen at "wilcox" (V3.A14).
+#   ci_method = "BCa"
+#       -> scipy.stats.bootstrap method; one of "percentile"/"basic"/"BCa"
+#          (verified valid at scipy 1.18.1; "BCa" is the scipy default). The
+#          requirement fixes THAT a CI method is set (Req 15.6). Frozen at "BCa" (V3.A14).
+#   rng_seed = 20250602
+#       -> fixed bootstrap RNG seed (Req 15.6 fixes THAT a seed is set). Frozen at 20250602 (V3.A14).
+#   perm_seed = 20250603
+#       -> fixed permutation-Friedman RNG seed (Req 15.13 fixes THAT a seed is
+#          set). Frozen at 20250603 (V3.A14).
+# The exact n_resamples / n_permutations values below (9,999) are the minimum
+# allowed; raising them is fine but increases runtime. Frozen at 9999 each (V3.A14).
+
+id = "stats"
+
+[stats]
+decimals = 6                                     # frozen at 6 (V3.A14)
+zero_method = "wilcox"                            # frozen at "wilcox" (V3.A14)
+n_resamples = 9999                                # FIXED >= 9,999 (Req 15.6)
+ci_method = "BCa"                                 # frozen at "BCa" (V3.A14)
+rng_seed = 20250602                               # frozen at 20250602 (V3.A14)
+n_permutations = 9999                             # FIXED >= 9,999 (Req 15.13)
+perm_seed = 20250603                              # frozen at 20250603 (V3.A14)

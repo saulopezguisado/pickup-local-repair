@@ -1,0 +1,63 @@
+# s9_confirmatory_exact.toml - S9 confirmatory exact grid (R8/R9).
+#
+# New S9 config with frozen v3 baseline.toml as parent.  The same
+# Confirmatory_Seeds 1400-1499 (100 seeds) are used at every exact size.  The
+# runner performs exactly one timed B5 solve per configured seed and derives
+# every gap from Evaluator objective levels.  The D18 keep rule (90 of 100
+# OPTIMAL) is applied in analyze_exact.py; every size stays visible.
+#
+# Selected path (approved v2): fallback.  S9-Static-Main resolves to the
+# unchanged v3 B3-repair heuristic, so there is no separate B3-repair row.
+# Loading this file runs nothing.
+id = "S9C_exact"
+description = "Confirmatory exact grid at the five pre-registered sizes (fallback path)."
+base = "baseline"
+selection_path = "fallback"
+config_ids = [
+  "S9C_EXACT_50x5",
+  "S9C_EXACT_100x10",
+  "S9C_EXACT_200x20",
+  "S9C_EXACT_250x25",
+  "S9C_EXACT_300x30",
+]
+output_dir = "evaluation/results_v4"
+
+[run]
+seed0 = 1400
+n_seeds = 100
+methods = ["B5", "Proposed", "S9-Static-Main"]
+
+[[cells]]
+config_id = "S9C_EXACT_50x5"
+n_players = 50
+n_games = 5
+[cells.scenario]
+name = "S9C_EXACT_50x5"
+
+[[cells]]
+config_id = "S9C_EXACT_100x10"
+n_players = 100
+n_games = 10
+[cells.scenario]
+name = "S9C_EXACT_100x10"
+
+[[cells]]
+config_id = "S9C_EXACT_200x20"
+n_players = 200
+n_games = 20
+[cells.scenario]
+name = "S9C_EXACT_200x20"
+
+[[cells]]
+config_id = "S9C_EXACT_250x25"
+n_players = 250
+n_games = 25
+[cells.scenario]
+name = "S9C_EXACT_250x25"
+
+[[cells]]
+config_id = "S9C_EXACT_300x30"
+n_players = 300
+n_games = 30
+[cells.scenario]
+name = "S9C_EXACT_300x30"

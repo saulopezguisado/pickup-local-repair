@@ -1,0 +1,226 @@
+{
+  "amendment_v1_sha256": "",
+  "amendment_v2_sha256": "",
+  "analysis_script_sha256": {},
+  "argv": [
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10/analysis/analyze.py",
+    "dev-shares",
+    "--run-dir",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2"
+  ],
+  "arrival_mode": {},
+  "code_git_commit": "",
+  "command_line": "'/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10/analysis/analyze.py' dev-shares --run-dir '/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2'",
+  "competitor_method_code_hashes": {},
+  "config": null,
+  "config_ids": [
+    "S10_BASE",
+    "S10_TAU075",
+    "S10_TAU100",
+    "S10_GAM050",
+    "S10_GAM100",
+    "S10_GAM200",
+    "S10_P010",
+    "S10_P020",
+    "S10_P040",
+    "S10_P050",
+    "S10_N250G5",
+    "S10_N250G10",
+    "S10_N1000G10",
+    "S10_N1000G20",
+    "S10_N2000G40",
+    "S10_PL_UNIFORM",
+    "S10_PL_FIELD",
+    "S10_AR_PEAK",
+    "S10_AR_BURST",
+    "S10_CX_NEARKO",
+    "S10_CX_RHO050"
+  ],
+  "config_sha256": {},
+  "derivation": "q = lowest share over the Cell_Family methods; N = smallest multiple of 50 in 200 to 600 with N q - 1.28 sqrt(N q (1 - q)) >= 168, else 200 and no Extension_Seeds (R12.12, R12.13); estimate-based",
+  "evidence_label": "development",
+  "experiment": "S10D",
+  "freeze_record_sha256": "",
+  "git_commit": "uncommitted",
+  "grids": null,
+  "hardware": {
+    "cpu_model": "Apple M5",
+    "logical_cores": 10,
+    "machine": "arm64",
+    "physical_cores": 10,
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "ram_gb": 24.0
+  },
+  "method_code_sha256": {},
+  "packages": {
+    "hypothesis": "6.155.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "ortools": "9.15.6755",
+    "pandas": "3.0.3",
+    "pytest": "9.0.3",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2",
+    "statsmodels": "0.15.0"
+  },
+  "parent_config_paths": [],
+  "parent_config_sha256": [],
+  "placement_mode": {},
+  "protocol_version": "2026-11-19",
+  "python": "3.13.13",
+  "region": "sf_city_land",
+  "result_file": "s10_extension_sizes.csv",
+  "row_filter": "pilot seeds 1300 to 1329",
+  "run_id": "s10d-20261210T225200Z-pilotA-2",
+  "run_type": "pilot",
+  "seed_list_sha256": {},
+  "seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309,
+    1310,
+    1311,
+    1312,
+    1313,
+    1314,
+    1315,
+    1316,
+    1317,
+    1318,
+    1319,
+    1320,
+    1321,
+    1322,
+    1323,
+    1324,
+    1325,
+    1326,
+    1327,
+    1328,
+    1329
+  ],
+  "solver": null,
+  "source_csv": [
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_AR_BURST_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_AR_PEAK_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_BASE_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_CX_NEARKO_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_CX_RHO050_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_GAM050_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_GAM100_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_GAM200_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_N1000G10_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_N1000G20_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_N2000G40_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_N250G10_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_N250G5_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_P010_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_P020_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_P040_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_P050_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_PL_FIELD_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_PL_UNIFORM_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_TAU075_raw.csv",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_TAU100_raw.csv"
+  ],
+  "sources": [
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_AR_BURST_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_AR_PEAK_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_BASE_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_CX_NEARKO_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_CX_RHO050_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_GAM050_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_GAM100_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_GAM200_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_N1000G10_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_N1000G20_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_N2000G40_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_N250G10_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_N250G5_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_P010_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_P020_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_P040_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_P050_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_PL_FIELD_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_PL_UNIFORM_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_TAU075_raw.csv"
+    },
+    {
+      "path": "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10_development/runs/s10d-20261210T225200Z-pilotA-2/raw/S10_TAU100_raw.csv"
+    },
+    {
+      "date_kind": "retrieved",
+      "date_utc": "2026-11-11T01:15:11+00:00",
+      "licence": "U.S. Census Bureau TIGER/Line, public domain (U.S. government work); U.S. Census Bureau ACS, public domain (U.S. government work); Census API terms apply",
+      "path": "evaluation/data/derived/sf_block_groups.csv"
+    },
+    {
+      "date_kind": "generated",
+      "date_utc": "2026-11-11T01:03:32+00:00",
+      "licence": "U.S. Census Bureau TIGER/Line, public domain (U.S. government work)",
+      "path": "evaluation/data/derived/sf_city_boundary.wkt"
+    },
+    {
+      "date_kind": "generated",
+      "date_utc": "2026-11-11T00:59:38+00:00",
+      "licence": "Contains information from OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0",
+      "path": "evaluation/data/derived/sf_coastline.csv"
+    },
+    {
+      "date_kind": "generated",
+      "date_utc": "2026-11-10T23:17:20+00:00",
+      "licence": "Contains information from OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0",
+      "path": "evaluation/data/derived/sf_soccer_pitches.csv"
+    }
+  ],
+  "start_method": "",
+  "stats": null,
+  "utc_timestamp": "2026-12-11T21:12:10.643047+00:00",
+  "worker_model": "fresh_process_per_replication"
+}

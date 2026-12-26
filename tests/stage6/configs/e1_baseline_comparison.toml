@@ -1,0 +1,19 @@
+# tests/stage6/configs/e1_baseline_comparison.toml — TINY test-only E1 (task 23.2)
+#
+# Fast fixture for the Stage 6 integration test (task 25.5): B1–B4 + Proposed on
+# the tiny baseline, plus B5 on a 4x1 small instance so the exact solver is
+# exercised quickly. 3 seeds only. INPUTS, not results.
+
+id = "E1"
+base = "baseline"
+description = "Tiny E1: all static methods on the tiny baseline; B5 on a 4x1 small instance."
+
+[run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+
+[small_instance]
+methods = ["B1", "B2", "B3", "B4", "Proposed", "B5"]
+[small_instance.scenario]
+name = "test_E1_small"
+n_players = 4
+n_games = 1

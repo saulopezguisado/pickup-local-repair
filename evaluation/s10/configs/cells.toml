@@ -1,0 +1,135 @@
+# The 21 Cells of Table 1 (R3.1). Only the factor of each Cell is overridden;
+# every other value is the Baseline_Cell value (R3.4). Field count is 8 except in
+# the five size Cells (R3.6, decision D3). lambda stays 0.0063 in every Cell (R3.10).
+[[cells]]
+config_id = "S10_BASE"
+factor = "none"
+
+[[cells]]
+config_id = "S10_TAU075"
+factor = "tau"
+[cells.config]
+tau = 0.75
+
+[[cells]]
+config_id = "S10_TAU100"
+factor = "tau"
+[cells.config]
+tau = 1.0
+
+[[cells]]
+config_id = "S10_GAM050"
+factor = "gamma"
+methods = ["S9-Recovery-Main", "Proposed"]
+[cells.config]
+gamma = 0.5
+
+[[cells]]
+config_id = "S10_GAM100"
+factor = "gamma"
+methods = ["S9-Recovery-Main", "Proposed"]
+[cells.config]
+gamma = 1.0
+
+[[cells]]
+config_id = "S10_GAM200"
+factor = "gamma"
+methods = ["S9-Recovery-Main", "Proposed"]
+[cells.config]
+gamma = 2.0
+
+[[cells]]
+config_id = "S10_P010"
+factor = "p"
+[cells.sim]
+cancel_prob = 0.10
+
+[[cells]]
+config_id = "S10_P020"
+factor = "p"
+[cells.sim]
+cancel_prob = 0.20
+
+[[cells]]
+config_id = "S10_P040"
+factor = "p"
+[cells.sim]
+cancel_prob = 0.40
+
+[[cells]]
+config_id = "S10_P050"
+factor = "p"
+[cells.sim]
+cancel_prob = 0.50
+
+[[cells]]
+config_id = "S10_N250G5"
+factor = "size"
+[cells.scenario]
+n_players = 250
+n_games = 5
+n_fields = 4
+
+[[cells]]
+config_id = "S10_N250G10"
+factor = "size"
+[cells.scenario]
+n_players = 250
+n_games = 10
+n_fields = 8
+
+[[cells]]
+config_id = "S10_N1000G10"
+factor = "size"
+[cells.scenario]
+n_players = 1000
+n_games = 10
+n_fields = 8
+
+[[cells]]
+config_id = "S10_N1000G20"
+factor = "size"
+[cells.scenario]
+n_players = 1000
+n_games = 20
+n_fields = 16
+
+[[cells]]
+config_id = "S10_N2000G40"
+factor = "size"
+[cells.scenario]
+n_players = 2000
+n_games = 40
+n_fields = 32
+
+[[cells]]
+config_id = "S10_PL_UNIFORM"
+factor = "placement"
+placement_mode = "uniform_land"
+
+[[cells]]
+config_id = "S10_PL_FIELD"
+factor = "placement"
+placement_mode = "field_concentrated"
+
+[[cells]]
+config_id = "S10_AR_PEAK"
+factor = "arrivals"
+arrival_mode = "peak_hour"
+
+[[cells]]
+config_id = "S10_AR_BURST"
+factor = "arrivals"
+arrival_mode = "bursty"
+
+[[cells]]
+config_id = "S10_CX_NEARKO"
+factor = "cancellation pattern"
+[cells.sim]
+cancel_time_dist = "near_kickoff"
+
+[[cells]]
+config_id = "S10_CX_RHO050"
+factor = "cancellation pattern"
+[cells.sim]
+correlation_rho = 0.5

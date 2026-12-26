@@ -1,0 +1,770 @@
+{
+  "approval_date": "2026-12-10",
+  "approved_by": "Saul, delegated to the CTO agent by written delegation of 2026-12-10",
+  "arrivals": {
+    "builder_names": {
+      "bursty": "s10_bursty",
+      "constant": "frozen",
+      "peak_hour": "s10_peak_hour"
+    },
+    "burst_mean": 5,
+    "burst_spread_min": 10,
+    "modes": [
+      "constant",
+      "peak_hour",
+      "bursty"
+    ],
+    "peak_window_min": 120,
+    "stream_tag": 1395736914,
+    "stream_tag_hex": "0x53314152"
+  },
+  "baseline_config_path": "evaluation/configs/baseline.toml",
+  "baseline_config_sha256": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+  "cell_families": {
+    "gamma_cell": "LR minus SG on recovery_rate, paired by seed on Paired_Defined_Seeds (1 pair)",
+    "gamma_cells": [
+      "S10_GAM050",
+      "S10_GAM100",
+      "S10_GAM200"
+    ],
+    "holm": "within each Cell_Family only; no correction across Cells",
+    "lr": "S9-Recovery-Main",
+    "non_gamma_cell": "LR minus each other method of S10_Method_Set on recovery_rate, paired by seed on Paired_Defined_Seeds (7 pairs)"
+  },
+  "cells": [
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_BASE",
+      "factor": "none",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {},
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "c52fd709eb8b063735f1706ad47cbc72380d6f3b4bf02fe714ae780b679b1493"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_TAU075",
+      "factor": "tau",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {
+        "config": {
+          "tau": 0.75
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "62b55a77c707987c43d6134a666736a6f84eff092d4a51c991356421fec81cbc"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_TAU100",
+      "factor": "tau",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {
+        "config": {
+          "tau": 1.0
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "1f148871c7283d4ce5dac6d61f23afdb54a5f49cfb8ab522dedc9b67292201bf"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_GAM050",
+      "factor": "gamma",
+      "field_count": 8,
+      "is_gamma_cell": true,
+      "overrides": {
+        "config": {
+          "gamma": 0.5
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "97a27238389eaec29f65dcecec1f2d82f66765cd1e65ded4c4bacd3e2b571d46"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_GAM100",
+      "factor": "gamma",
+      "field_count": 8,
+      "is_gamma_cell": true,
+      "overrides": {
+        "config": {
+          "gamma": 1.0
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "848620a80f17c81a331f4df2d1a1b79d21b7ca5e97cb0dbc2d88ebb2495c2d1c"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_GAM200",
+      "factor": "gamma",
+      "field_count": 8,
+      "is_gamma_cell": true,
+      "overrides": {
+        "config": {
+          "gamma": 2.0
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "c8454f645badd91e8ecbd50b3c10bd75e1e20087cdb61a51900e8da31422b935"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_P010",
+      "factor": "p",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {
+        "sim": {
+          "cancel_prob": 0.1
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "2d317c7d35f327efe0bde0405036ba910ea79c1b890d685d9a643b17d9879dca"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_P020",
+      "factor": "p",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {
+        "sim": {
+          "cancel_prob": 0.2
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "e86e223c62f274b640af24954c77844996f9b7bde26664bb8358cbd2a8501671"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_P040",
+      "factor": "p",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {
+        "sim": {
+          "cancel_prob": 0.4
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "69c246eb9f74bc5a927211559c73763c87865c31bc4cdad6128e2e0807a39337"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_P050",
+      "factor": "p",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {
+        "sim": {
+          "cancel_prob": 0.5
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "2a70a592681a109f6321e8a59a2bc48a6060234fd775c60a71af0113de53bdda"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_N250G5",
+      "factor": "size",
+      "field_count": 4,
+      "is_gamma_cell": false,
+      "overrides": {
+        "scenario": {
+          "n_fields": 4,
+          "n_games": 5,
+          "n_players": 250
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "0e8d23a7a7a0bfcbbba31538de576d700d1b579a41c991409465686f696b41fb"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_N250G10",
+      "factor": "size",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {
+        "scenario": {
+          "n_fields": 8,
+          "n_games": 10,
+          "n_players": 250
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "db1676017101adb134b1d6e5c750e05d0613d9c05655f35ffedff8b039768eab"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_N1000G10",
+      "factor": "size",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {
+        "scenario": {
+          "n_fields": 8,
+          "n_games": 10,
+          "n_players": 1000
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "b885ebf28956d620fa1c0964f388577204785981415317e6edf0da8ed2ace2ae"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_N1000G20",
+      "factor": "size",
+      "field_count": 16,
+      "is_gamma_cell": false,
+      "overrides": {
+        "scenario": {
+          "n_fields": 16,
+          "n_games": 20,
+          "n_players": 1000
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "28737be1f661a936afdbd2df6f537d6205a6c6671266170922dce3e165ad3333"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_N2000G40",
+      "factor": "size",
+      "field_count": 32,
+      "is_gamma_cell": false,
+      "overrides": {
+        "scenario": {
+          "n_fields": 32,
+          "n_games": 40,
+          "n_players": 2000
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "54f87027a2010376970541364636ef7e2cef12c9572ef243d6f17b1a0c651a50"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_PL_UNIFORM",
+      "factor": "placement",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {},
+      "placement_mode": "uniform_land",
+      "resolved_table_sha256": "128c5bfbe150c2dfc964860322a87f851af4a31e24d9433959d9f3ffe30d4436"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_PL_FIELD",
+      "factor": "placement",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {},
+      "placement_mode": "field_concentrated",
+      "resolved_table_sha256": "ee5424e27d0aca75b49e22a5370e700b44908d1d726c42d60528f2e6e8cf3d89"
+    },
+    {
+      "arrival_mode": "peak_hour",
+      "config_id": "S10_AR_PEAK",
+      "factor": "arrivals",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {},
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "6281f8f515d21db4aae35689b1f6a9c44189fdc18729bc488695b2daccb17199"
+    },
+    {
+      "arrival_mode": "bursty",
+      "config_id": "S10_AR_BURST",
+      "factor": "arrivals",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {},
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "cc004fd5cfe246263dea85d478db1efc1f05d5bd38c148343ca71a0b3a41dee8"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_CX_NEARKO",
+      "factor": "cancellation pattern",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {
+        "sim": {
+          "cancel_time_dist": "near_kickoff"
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "6e43f094b795a1fe397976ba938285f17056f7b5094ec2e6895280b281afc0ca"
+    },
+    {
+      "arrival_mode": "constant",
+      "config_id": "S10_CX_RHO050",
+      "factor": "cancellation pattern",
+      "field_count": 8,
+      "is_gamma_cell": false,
+      "overrides": {
+        "sim": {
+          "correlation_rho": 0.5
+        }
+      },
+      "placement_mode": "clustered",
+      "resolved_table_sha256": "c9fbba013c9ba108b3c83011cbf25ada370d9f8ed48d9ee0d9d165faaaca50b2"
+    }
+  ],
+  "counter_definitions": {
+    "cx_arrival_checks": {
+      "definition": "effective added pairs, summed over events (R9.8)",
+      "must_be_zero": false,
+      "unit": "added pair"
+    },
+    "cx_arrival_failed": {
+      "definition": "added pairs whose player arrives after the event time; initial players arrive at 0 (R9.8)",
+      "must_be_zero": true,
+      "unit": "added pair"
+    },
+    "cx_cap_checks": {
+      "definition": "games of the simulation instance, summed over events (R9.8)",
+      "must_be_zero": false,
+      "unit": "game"
+    },
+    "cx_cap_failed": {
+      "definition": "checked games whose roster exceeds U (R9.8)",
+      "must_be_zero": true,
+      "unit": "game"
+    },
+    "cx_donor_checks": {
+      "definition": "audit.donor_games_used (R9.8)",
+      "must_be_zero": false,
+      "unit": "donor game"
+    },
+    "cx_donor_failed": {
+      "definition": "audit.donor_viability_failures: a donor game below L after the event (R9.8)",
+      "must_be_zero": true,
+      "unit": "donor game"
+    },
+    "cx_dup_checks": {
+      "definition": "effective added pairs, summed over events (R9.8)",
+      "must_be_zero": false,
+      "unit": "added pair"
+    },
+    "cx_dup_failed": {
+      "definition": "added pairs already in the replayed state before the event (R9.8)",
+      "must_be_zero": true,
+      "unit": "added pair"
+    },
+    "cx_elig_checks": {
+      "definition": "pairs in the replayed state, summed over events (R9.8)",
+      "must_be_zero": false,
+      "unit": "pair"
+    },
+    "cx_elig_failed": {
+      "definition": "checked pairs that are not an Eligible_Edge of the simulation graph (R9.8)",
+      "must_be_zero": true,
+      "unit": "pair"
+    },
+    "cx_events_handled": {
+      "definition": "number of event records (R9.9)",
+      "must_be_zero": false,
+      "unit": "event"
+    },
+    "cx_excl_pairs_examined": {
+      "definition": "effective added pairs at every event from the first accepted cancellation on, that event included (R9.5)",
+      "must_be_zero": false,
+      "unit": "added pair"
+    },
+    "cx_excl_readded": {
+      "definition": "examined pairs whose player had an accepted cancellation at an earlier event or is the cancelling player of the same event (R9.5)",
+      "must_be_zero": true,
+      "unit": "added pair"
+    },
+    "cx_freeze_pairs_examined": {
+      "definition": "pairs in the raw added and removed sets of every event record (R9.6)",
+      "must_be_zero": false,
+      "unit": "pair"
+    },
+    "cx_freeze_pairs_kicked_off": {
+      "definition": "examined pairs on a game whose kickoff is at or before the event time; reported as rolled-back attempts, not as changes of the assignment (R9.6, F11)",
+      "must_be_zero": false,
+      "unit": "pair"
+    },
+    "cx_gamma_dec_arrival": {
+      "definition": "selections after arrivals whose chosen candidate differs after re-scoring at gamma = 0 (R9.10, R9.11)",
+      "must_be_zero": false,
+      "unit": "selection"
+    },
+    "cx_gamma_dec_cancel": {
+      "definition": "selections after cancellations whose chosen candidate differs from the first candidate after re-scoring at gamma = 0 (R9.10, R9.11)",
+      "must_be_zero": false,
+      "unit": "selection"
+    },
+    "cx_gamma_sel_arrival": {
+      "definition": "candidate selections in the repair loop after arrivals; same scope (R9.10, R9.11)",
+      "must_be_zero": false,
+      "unit": "selection"
+    },
+    "cx_gamma_sel_cancel": {
+      "definition": "candidate selections in the repair loop after cancellations; Gamma_Cells, S9-Recovery-Main and Proposed only, from the Shadow_Pass (R9.10, R9.11)",
+      "must_be_zero": false,
+      "unit": "selection"
+    },
+    "cx_multi_game_games_listed": {
+      "definition": "sum of len(per_game) over the records counted in cx_multi_game_records; not_applicable under the same condition (R9.2, R9.3)",
+      "must_be_zero": false,
+      "unit": "game listed"
+    },
+    "cx_multi_game_records": {
+      "definition": "accepted cancel records whose per_game lists two or more games; not_applicable when every accepted cancel record of the run has an empty per_game (R9.2, R9.3)",
+      "must_be_zero": false,
+      "unit": "cancel record"
+    },
+    "cx_overlap_checks": {
+      "definition": "pairs of games held by one player in the replayed state, summed over events (R9.8)",
+      "must_be_zero": false,
+      "unit": "game pair"
+    },
+    "cx_overlap_failed": {
+      "definition": "checked game pairs that are an Overlapping_Games pair of the simulation graph (R9.8)",
+      "must_be_zero": true,
+      "unit": "game pair"
+    },
+    "cx_roster_changed_after_kickoff": {
+      "definition": "games whose roster in the final assignment differs from the replayed roster at their kickoff (the state after the last event with time before the kickoff, or time zero) (R9.7)",
+      "must_be_zero": true,
+      "unit": "game"
+    },
+    "cx_state_pairs_sum": {
+      "definition": "sum over events of the number of pairs in the replayed state after the event (R9.9)",
+      "must_be_zero": false,
+      "unit": "pair"
+    }
+  },
+  "d1_approval": {
+    "date": "2026-12-09",
+    "text": "The 168-of-200 rule stays the label of every Cell on Final_Seeds; the extension analysis of 12.12 to 12.16 is added for Cells the pilot projects to miss it."
+  },
+  "default_timeout_s": 300.0,
+  "evidence_labels": [
+    "descriptive",
+    "development",
+    "exploratory",
+    "exploratory, reliable comparison",
+    "post hoc",
+    "reproduction check"
+  ],
+  "frozen_commit": "e85f700c9d4ae1d72020543e0ec23f576b94b6cf",
+  "loop_order": "cell, then seed, then method in the order B1, B2, B3, B4, LR, SG, LQ-Greedy, Rolling",
+  "methods_by_cell": {
+    "S10_AR_BURST": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_AR_PEAK": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_BASE": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_CX_NEARKO": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_CX_RHO050": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_GAM050": [
+      "S9-Recovery-Main",
+      "Proposed"
+    ],
+    "S10_GAM100": [
+      "S9-Recovery-Main",
+      "Proposed"
+    ],
+    "S10_GAM200": [
+      "S9-Recovery-Main",
+      "Proposed"
+    ],
+    "S10_N1000G10": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_N1000G20": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_N2000G40": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_N250G10": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_N250G5": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_P010": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_P020": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_P040": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_P050": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_PL_FIELD": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_PL_UNIFORM": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_TAU075": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ],
+    "S10_TAU100": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "S9-Recovery-Main",
+      "Proposed",
+      "S9-Recovery-LQ-Greedy",
+      "S9-Recovery-Rolling"
+    ]
+  },
+  "metrics": {
+    "change_from_baseline": [
+      "recovery_rate",
+      "churn_total",
+      "runtime_s",
+      "formation_rate_t0"
+    ],
+    "definitions": "evaluation.s9 and engine.metrics.dynamic_metrics, unchanged (R10.1)",
+    "primary": "recovery_rate",
+    "reading_rule_inputs": [
+      "recovery_rate",
+      "churn_total",
+      "runtime_s",
+      "lost_games",
+      "restored_games"
+    ]
+  },
+  "output_roots": {
+    "configs": "evaluation/s10/configs",
+    "development": "evaluation/s10_development",
+    "results": "evaluation/results_v5",
+    "tests": "tests/s10"
+  },
+  "parent_amendment_sha256": {
+    "amendment_freeze.json": "1e845d5538606d678b2cb4501115ae564c741da654b1f9c46898ec3971f669e0",
+    "amendment_recovery_v2.json": "76f3faf75b8e30a60640d864846e42cc5dd93818910f70e040998a2e9a1bb190"
+  },
+  "placement": {
+    "field_sd_mi": 0.5,
+    "max_fields": 97,
+    "modes": [
+      "clustered",
+      "uniform_land",
+      "field_concentrated"
+    ],
+    "rejection_failure_prefix": "placement_rejection_limit",
+    "rejection_rounds": 1000,
+    "stream_tag": 1395732560,
+    "stream_tag_hex": "0x53313050"
+  },
+  "reading_rules": {
+    "sha256": "f7883351daba9c2a3d21b59d98734a9667a3561a558398c91bd260b61c06c3e0",
+    "text": {
+      "disruption": "For LR against each of LQ-Greedy, SG and Rolling: holds when LR's churn per Restored_Game is lower than the competitor's and the 95 percent BCa interval of the mean paired difference in churn_total (LR minus competitor) over all shared Final_Seeds lies wholly below 0; undefined when either churn per Restored_Game is undefined; does not hold otherwise (R21.6). An interval that cannot be computed (fewer than 10 paired seeds) is shown with its reason and the rule does not hold.",
+      "ranking": "For each pair (LR, X) of the Cell_Family: ranking changed when the 95 percent BCa intervals of the mean paired recovery_rate difference in the Cell and in the Baseline_Cell both exclude 0 with opposite signs; ranking not changed when both exclude 0 with the same sign; not determined otherwise (R21.8).",
+      "repair": "holds: for each of B1, B2, B3 and B4 the mean paired difference LR minus that baseline in recovery_rate is positive, its Holm-adjusted p-value within the Cell_Family is below 0.05, and the comparison is a Reliable_Comparison (both methods have at least 168 Defined_Seeds out of 200). does not hold: all four comparisons are Reliable_Comparisons and at least one fails a condition above. not assessable: at least one of the four is not a Reliable_Comparison; the four differences and p-values are still reported with Evidence_Label descriptive (R21.2 to R21.4). On Extension_Seeds the same rule is reported separately, labelled exploratory, with 168 Defined_Seeds out of the Cell's planned Final_Run_Seeds (R21.5).",
+      "runtime": "For LR against each of LQ-Greedy and Rolling: holds when the 95 percent BCa interval of the mean paired difference in runtime_s (LR minus competitor) over all shared Final_Seeds with a Raw_Row for both lies wholly below 0; does not hold otherwise. The maximum runtime_s of each method is reported beside it (R21.7).",
+      "scope": "Reading rules of Requirement 21. They are exploratory (R21.11). They are fixed before the smoke run and no S10 file changes them after any smoke, pilot or final result is seen (R21.1). LR is S9-Recovery-Main. Rules 21.2 to 21.7 apply in a Cell that is not a Gamma_Cell."
+    }
+  },
+  "reliability_threshold": {
+    "defined_seeds_required": 168,
+    "extension_rule": {
+      "base_n": 200,
+      "margin_z": 1.28,
+      "max_n": 600,
+      "none_when_unreachable": true,
+      "q": "lowest, over the methods of the Cell_Family, of the share of Pilot_Seeds with lost_games > 0",
+      "step": 50
+    },
+    "final_seed_range": [
+      1700,
+      1899
+    ],
+    "final_seeds": 200
+  },
+  "schema": "s10_amendment_v1",
+  "seeds": {
+    "bounds": "inclusive",
+    "diagnostic": [
+      1300,
+      1309
+    ],
+    "extension_range": [
+      1900,
+      2299
+    ],
+    "final": [
+      1700,
+      1899
+    ],
+    "fixture": [
+      0,
+      999
+    ],
+    "pilot": [
+      1300,
+      1329
+    ],
+    "protected": [
+      [
+        1000,
+        1299
+      ],
+      [
+        1400,
+        1699
+      ]
+    ],
+    "repro": [
+      1500,
+      1509
+    ],
+    "smoke": [
+      1300,
+      1302
+    ]
+  },
+  "start_commit": "b1c2ba9b5ba41660813b8c069a43ea1a1fd6ccca",
+  "stats_config_path": "evaluation/configs/s9/stats.toml",
+  "stats_config_sha256": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4",
+  "status": "approved",
+  "version": "v1",
+  "worker_model": "fresh_process_per_replication"
+}

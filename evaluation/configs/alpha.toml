@@ -1,0 +1,23 @@
+# alpha.toml — alpha sweep, part (i) of the sensitivity study (Req 14.1(i))
+#
+# INPUT PARAMETERS, not results. Run Proposed_Static under the lexicographic
+# Static_Objective at alpha in {0, 0.25, 0.5, 0.75, 1} with >= 30 paired seeds,
+# holding every other Config parameter at the baseline value, reporting
+# formation rate, fill rate, mean Haversine_Distance, and mean
+# Temporal_Compatibility per Replication and per alpha (Req 14.1(i)). The same
+# seed list is used for every alpha (paired design, Req 14.7). Inherits
+# baseline.toml.
+#
+# FIXED by Req 14.1(i): the alpha grid below and the single method (Proposed).
+
+id = "alpha"
+base = "baseline"
+description = "Alpha sweep: Proposed_Static (lexicographic) at alpha in {0,0.25,0.5,0.75,1}."
+
+[run]
+methods = ["Proposed"]
+
+[sweep]
+# Overrides config.alpha; one configuration per value (Req 14.1(i), FIXED).
+field = "config.alpha"
+values = [0.0, 0.25, 0.5, 0.75, 1.0]

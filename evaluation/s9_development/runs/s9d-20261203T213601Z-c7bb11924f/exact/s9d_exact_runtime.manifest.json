@@ -1,0 +1,264 @@
+{
+  "amendment_ancestor_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "amendment_path": "/Users/saullopez/LTU Assignments/Senior Project/.kiro/specs/s9-static-formation-recovery-v4/amendment.json",
+  "amendment_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "analysis_script_sha256": {
+    "evaluation/s9/analyze_exact.py": "a786fc0765976871ea39ee6c5ed7eafab0bdd09f656d96ce5b97f39ba299b6e5"
+  },
+  "argv": [
+    "/tmp/s9_task10_report.py"
+  ],
+  "code_git_commit": "",
+  "command_line": "'/Users/saullopez/LTU Assignments/Senior Project/evaluation/s9/runner.py' --config evaluation/configs/s9/s9_development_exact.toml --run-type diagnostic",
+  "config": {
+    "base": "baseline",
+    "cells": [
+      {
+        "config_id": "S9D_EXACT_50x5",
+        "n_games": 5,
+        "n_players": 50,
+        "scenario": {
+          "name": "S9D_EXACT_50x5"
+        }
+      },
+      {
+        "config_id": "S9D_EXACT_100x10",
+        "n_games": 10,
+        "n_players": 100,
+        "scenario": {
+          "name": "S9D_EXACT_100x10"
+        }
+      },
+      {
+        "config_id": "S9D_EXACT_200x20",
+        "n_games": 20,
+        "n_players": 200,
+        "scenario": {
+          "name": "S9D_EXACT_200x20"
+        }
+      },
+      {
+        "config_id": "S9D_EXACT_250x25",
+        "n_games": 25,
+        "n_players": 250,
+        "scenario": {
+          "name": "S9D_EXACT_250x25"
+        }
+      },
+      {
+        "config_id": "S9D_EXACT_300x30",
+        "n_games": 30,
+        "n_players": 300,
+        "scenario": {
+          "name": "S9D_EXACT_300x30"
+        }
+      }
+    ],
+    "config_ids": [
+      "S9D_EXACT_50x5",
+      "S9D_EXACT_100x10",
+      "S9D_EXACT_200x20",
+      "S9D_EXACT_250x25",
+      "S9D_EXACT_300x30"
+    ],
+    "description": "R4 development exact grid at the five pre-registered sizes.",
+    "id": "S9D_development_exact",
+    "output_dir": "evaluation/s9_development",
+    "run": {
+      "methods": [
+        "B5",
+        "Proposed",
+        "B3-repair",
+        "S9-Diag-Add-none",
+        "S9-Diag-Add-free",
+        "S9-Diag-Add-unformed",
+        "S9-Diag-Add-surplus",
+        "S9-Diag-Add-free_surplus",
+        "S9-Diag-Add-unformed_surplus",
+        "S9-Diag-Add-all",
+        "S9-Diag-Sub-all",
+        "S9-Diag-Sub-no_free",
+        "S9-Diag-Sub-no_unformed",
+        "S9-Diag-Sub-no_surplus",
+        "S9-Diag-Sub-none"
+      ],
+      "n_seeds": 30,
+      "seed0": 1300
+    }
+  },
+  "config_hashes": {
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_development_exact.toml": "ba9a918d3bd262c9f4ef4a459f6fb1c2a530f804052bcfb34f60a826de15ee09",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4",
+    "evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "evaluation/configs/s9/s9_development_exact.toml": "ba9a918d3bd262c9f4ef4a459f6fb1c2a530f804052bcfb34f60a826de15ee09",
+    "evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4"
+  },
+  "config_id": "S9D_EXACT_50x5",
+  "config_sha256": "ba9a918d3bd262c9f4ef4a459f6fb1c2a530f804052bcfb34f60a826de15ee09",
+  "derivation": "one B5SolveRecord per configured seed; gaps derived from Evaluator formed_count/quality",
+  "evidence_status": "development-only",
+  "experiment": "S9D",
+  "family_definitions": {
+    "development": "S9_DEVELOPMENT",
+    "recovery_exploratory": "S9_RECOVERY_EXPLORATORY",
+    "recovery_primary": "S9_RECOVERY_PRIMARY",
+    "secondary_descriptive": "S9_SECONDARY_DESCRIPTIVE",
+    "static_fallback": "S9_FALLBACK_STATIC",
+    "static_primary": "S9_PRIMARY_STATIC"
+  },
+  "freeze_record_sha256": "",
+  "git_commit": "uncommitted",
+  "grids": null,
+  "hardware": {
+    "cpu_model": "Apple M5",
+    "logical_cores": 10,
+    "machine": "arm64",
+    "physical_cores": 10,
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "ram_gb": 24.0
+  },
+  "method_code_sha256": {
+    "B3-repair": "2b985319a6749c576efbe8148839afbd4488ab62f5455e4a648bd80dcffd9c2d",
+    "B5": "34254af379b31bae9053dd122006e50379a42d138a49970d349b19880de85732",
+    "Proposed": "299254ed5be991f78b9f3956669a2d566d80369bc17804490b555838302ae757",
+    "S9-Diag-Add-all": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-free": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-free_surplus": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-none": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-surplus": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-unformed": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Add-unformed_surplus": "07088e3c4d0a79ca6785e70701851928ae4baf776d055acc05c24487c786738b",
+    "S9-Diag-Sub-all": "4a318f0940e24e25f25919043b9fa93423187d79ce36a3ec9fb9e9ba754f2c99",
+    "S9-Diag-Sub-no_free": "4a318f0940e24e25f25919043b9fa93423187d79ce36a3ec9fb9e9ba754f2c99",
+    "S9-Diag-Sub-no_surplus": "4a318f0940e24e25f25919043b9fa93423187d79ce36a3ec9fb9e9ba754f2c99",
+    "S9-Diag-Sub-no_unformed": "4a318f0940e24e25f25919043b9fa93423187d79ce36a3ec9fb9e9ba754f2c99",
+    "S9-Diag-Sub-none": "4a318f0940e24e25f25919043b9fa93423187d79ce36a3ec9fb9e9ba754f2c99"
+  },
+  "method_ids": [
+    "B5",
+    "Proposed",
+    "B3-repair",
+    "S9-Diag-Add-none",
+    "S9-Diag-Add-free",
+    "S9-Diag-Add-unformed",
+    "S9-Diag-Add-surplus",
+    "S9-Diag-Add-free_surplus",
+    "S9-Diag-Add-unformed_surplus",
+    "S9-Diag-Add-all",
+    "S9-Diag-Sub-all",
+    "S9-Diag-Sub-no_free",
+    "S9-Diag-Sub-no_unformed",
+    "S9-Diag-Sub-no_surplus",
+    "S9-Diag-Sub-none"
+  ],
+  "method_roles": {
+    "B3-repair": "reference",
+    "B5": "exact_benchmark",
+    "Proposed": "reference",
+    "S9-Diag-Add-all": "variant",
+    "S9-Diag-Add-free": "variant",
+    "S9-Diag-Add-free_surplus": "variant",
+    "S9-Diag-Add-none": "variant",
+    "S9-Diag-Add-surplus": "variant",
+    "S9-Diag-Add-unformed": "variant",
+    "S9-Diag-Add-unformed_surplus": "variant",
+    "S9-Diag-Sub-all": "variant",
+    "S9-Diag-Sub-no_free": "variant",
+    "S9-Diag-Sub-no_surplus": "variant",
+    "S9-Diag-Sub-no_unformed": "variant",
+    "S9-Diag-Sub-none": "variant"
+  },
+  "method_versions": {
+    "B3-repair": "v3",
+    "B5": "v3",
+    "Proposed": "v3",
+    "S9-Diag-Add-all": "s9-v1",
+    "S9-Diag-Add-free": "s9-v1",
+    "S9-Diag-Add-free_surplus": "s9-v1",
+    "S9-Diag-Add-none": "s9-v1",
+    "S9-Diag-Add-surplus": "s9-v1",
+    "S9-Diag-Add-unformed": "s9-v1",
+    "S9-Diag-Add-unformed_surplus": "s9-v1",
+    "S9-Diag-Sub-all": "s9-v1",
+    "S9-Diag-Sub-no_free": "s9-v1",
+    "S9-Diag-Sub-no_surplus": "s9-v1",
+    "S9-Diag-Sub-no_unformed": "s9-v1",
+    "S9-Diag-Sub-none": "s9-v1"
+  },
+  "packages": {
+    "hypothesis": "6.155.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "ortools": "9.15.6755",
+    "pandas": "3.0.3",
+    "pytest": "9.0.3",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2",
+    "statsmodels": "0.15.0"
+  },
+  "parent_config_paths": [
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/baseline.toml"
+  ],
+  "parent_config_sha256": [
+    "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4"
+  ],
+  "protocol_version": "2026-11-19",
+  "python": "3.13.13",
+  "quantile_method": "linear",
+  "region": null,
+  "result_file": "s9d_exact_runtime.csv",
+  "row_filter": "configured seed frame left-joined to B5 raw rows, solve-time status events, and failures",
+  "run_id": "s9d-20261203T213601Z-c7bb11924f",
+  "seed_range": [
+    1300,
+    1329
+  ],
+  "seed_role": "development",
+  "seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309,
+    1310,
+    1311,
+    1312,
+    1313,
+    1314,
+    1315,
+    1316,
+    1317,
+    1318,
+    1319,
+    1320,
+    1321,
+    1322,
+    1323,
+    1324,
+    1325,
+    1326,
+    1327,
+    1328,
+    1329
+  ],
+  "solver": null,
+  "source_csv": [
+    "exact/s9d_exact_raw.csv"
+  ],
+  "sources": [
+    {
+      "path": "exact/s9d_exact_raw.csv"
+    }
+  ],
+  "stats": null,
+  "utc_timestamp": "2026-12-03T23:13:03.838405+00:00",
+  "worker_model": "fresh_process_per_replication"
+}

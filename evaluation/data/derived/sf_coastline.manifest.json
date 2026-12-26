@@ -1,0 +1,27 @@
+{
+  "source_file": "california-latest.osm.pbf",
+  "source_md5": "9404eb0954aba61134a843e05d906c99",
+  "source_sha256": "a57cd1265bf249be047839a694402b726ad9c3b3698d3eb19a762913b0c87cf8",
+  "box_min_lat_min_lon_max_lat_max_lon": [
+    37.7,
+    -122.52,
+    37.83,
+    -122.36
+  ],
+  "margin_deg": 0.1,
+  "search_box_min_lat_min_lon_max_lat_max_lon": [
+    37.6,
+    -122.61999999999999,
+    37.93,
+    -122.26
+  ],
+  "coastline_ways_in_extract": 3621,
+  "coastline_ways_written": 248,
+  "coastline_nodes_written": 14971,
+  "convention": "land on the left of each way (OSM wiki); water on the right",
+  "inland_water": "not modelled: lakes and other natural=water count as land",
+  "licence": "Contains information from OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0",
+  "generated_utc": "2026-11-11T00:59:38+00:00",
+  "osmium_version": "4.3.2",
+  "shapely_version": "2.2.0"
+}

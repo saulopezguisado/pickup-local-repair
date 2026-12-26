@@ -1,0 +1,31 @@
+{
+  "amendment_v1_first_sha256": "8807c564874f96bbaff06eda83b191faa2c9aa0a5221b4924869dac0952cf30d",
+  "amendment_v1_sha256": "8807c564874f96bbaff06eda83b191faa2c9aa0a5221b4924869dac0952cf30d",
+  "amendment_v2_sha256": "",
+  "code_git_commit": "uncommitted",
+  "command_line": "'/Users/saullopez/LTU Assignments/Senior Project/evaluation/s10/runner.py' repro --run-id s10d-20261212T004500Z-repro-1",
+  "config_ids": [
+    "S9R_FINAL_p030"
+  ],
+  "ended_utc": "2026-12-12T01:04:12Z",
+  "evidence_label": "reproduction check",
+  "exit_code": 0,
+  "experiment": "S10R",
+  "freeze_record_sha256": "",
+  "instrumentation": "on",
+  "row_counts": {
+    "failures.csv": 0,
+    "raw/S9R_FINAL_p030_raw.csv": 70,
+    "reference_streams.csv": 10,
+    "solver_events.csv": 0
+  },
+  "run_id": "s10d-20261212T004500Z-repro-1",
+  "run_type": "repro",
+  "seed_list_sha256": {
+    "S9R_FINAL_p030": "b870d02d30a5a4711bd70970e21729a45663a921978dbec03acbc839f2cf13eb"
+  },
+  "start_method": "spawn",
+  "started_utc": "2026-12-12T01:02:42Z",
+  "status": "complete",
+  "worker_model": "fresh_process_per_replication"
+}

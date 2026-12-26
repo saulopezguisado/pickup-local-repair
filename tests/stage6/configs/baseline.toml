@@ -1,0 +1,57 @@
+# tests/stage6/configs/baseline.toml — TINY test-only base config (task 23.2)
+#
+# Not an experiment config: this is a fast, self-contained fixture for the
+# Stage 6 integration test (task 25.5). It uses only 3 seeds and tiny instance
+# sizes so the whole run_all pipeline (runner -> stats -> figures -> index) is
+# quick. The structure mirrors evaluation/configs/baseline.toml so the loader is
+# exercised the same way. These are INPUTS; no values here are results.
+#
+# n_seeds = 3 here is INTENTIONALLY below the >= 30 production rule (Req 13.12);
+# it exists purely to make the integration test fast and must never be used for
+# the real run.
+
+id = "baseline"
+description = "Tiny test-only base scenario and Config (3 seeds)."
+
+[run]
+seed0 = 0
+n_seeds = 3                                       # test-only; production requires >= 30
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+
+[scenario]
+name = "test_baseline"
+n_players = 12
+n_games = 2
+bbox = [37.70, -122.52, 37.83, -122.36]
+location = "clustered"
+n_clusters = 2
+cluster_sd_mi = 1.0
+mixed_uniform_frac = 0.3
+n_fields = 2
+kickoff_slots = [
+    ["weekday_evening", 1.0],
+    ["weekend_evening", 1.0],
+]
+durations_min = [60, 90]
+availability = "medium"
+horizon_days = 7
+epoch_utc = "2025-06-02T00:00:00Z"
+
+[scenario.format_mix]
+"5v5" = 1.0
+
+[scenario.formats]
+"5v5" = [3, 5]
+
+[config]
+radius_mi = 50.0
+tau = 0.1
+alpha = 0.5
+beta = 0.0
+gamma = 0.0
+cpsat_max_time_s = 10.0
+cpsat_max_deterministic_time = 5.0
+cpsat_num_workers = 1
+cpsat_interleave_search = false
+cost_scale = 10000
+encoding = "two-stage"

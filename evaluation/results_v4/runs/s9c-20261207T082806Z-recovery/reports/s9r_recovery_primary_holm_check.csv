@@ -1,0 +1,5 @@
+family_id,config_id,method_pair,p_uncorrected,p_holm_statsmodels,p_holm_manual,abs_difference,tolerance,check_passed,n_paired,defined_seeds_main,defined_seeds_comparator,gate_main,gate_comparator
+S9_RECOVERY_PRIMARY,S9R_FINAL_p030,S9-Recovery-Main vs B1,5.983023905154417e-13,1.1966047810308835e-12,1.1966047810308835e-12,0.0,1e-15,True,175,193,177,True,True
+S9_RECOVERY_PRIMARY,S9R_FINAL_p030,S9-Recovery-Main vs B2,2.597781994820414e-10,2.597781994820414e-10,2.597781994820414e-10,0.0,1e-15,True,184,193,187,True,True
+S9_RECOVERY_PRIMARY,S9R_FINAL_p030,S9-Recovery-Main vs B3,3.7510778242852496e-16,1.1253233472855749e-15,1.1253233472855749e-15,0.0,1e-15,True,179,193,179,True,True
+S9_RECOVERY_PRIMARY,S9R_FINAL_p030,S9-Recovery-Main vs B4,2.6919245391919925e-18,1.076769815676797e-17,1.076769815676797e-17,0.0,1e-15,True,187,193,188,True,True

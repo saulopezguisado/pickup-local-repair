@@ -1,0 +1,50 @@
+# scalability.toml — scalability study (Req 14.3, 14.4, 14.5, 14.6)
+#
+# INPUT PARAMETERS, not results. Run B1,B2,B3,B4,Proposed_Static on player
+# counts {50,100,250,500,1000} crossed with game counts {5,10,25,50,100}, with
+# >= 30 seeds per size, recording per Replication wall-clock runtime (s), |P|,
+# |G|, |E|, and the Overlapping_Games pair count (Req 14.3). The same seed list
+# is used for every Method at a given size (paired design, Req 14.7).
+#
+# The study then EXTENDS beyond 1000 players by DOUBLING the player count at
+# each step, stopping when any run at a step exceeds the per-run time limit OR
+# the cumulative runtime exceeds the total budget, and records the largest
+# players x games size at which every seed completed within the per-run limit
+# (Req 14.4). Timed-out runs go to the failures CSV and are excluded from
+# runtime aggregates (Req 14.6).
+#
+# FIXED by Req 14.3: the base players grid, games grid, and the method list.
+# Values below frozen by V3.A14 at their current settings, unchanged:
+#   [limits].per_run_time_limit_s = 300.0
+#       -> per-run wall-clock limit; a run exceeding it is a timeout (Req 14.4,
+#          14.6). Frozen at 300.0 s per run, V3.A14, unchanged.
+#   [limits].total_budget_s = 36000.0
+#       -> total scalability budget (10 h here); extension stops when cumulative
+#          runtime exceeds it (Req 14.4). Frozen at 14400.0 s, V3.A14, unchanged.
+#   [extension].game_count = 100
+#       -> game count held while doubling players beyond 1000 (the largest base
+#          games value). Frozen as the extension column, V3.A14, unchanged.
+
+id = "scalability"
+base = "baseline"
+description = "Scalability: methods over players x games grid, with doubling extension."
+
+[run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+
+[grid]
+# Full cross product players x games (Req 14.3, FIXED).
+players = [50, 100, 250, 500, 1000]
+games = [5, 10, 25, 50, 100]
+
+[limits]
+# Req 14.4 requires a per-run limit (seconds) and a total budget (seconds);
+# the values are a choice.
+per_run_time_limit_s = 300.0                     # frozen at 300.0 s per run, V3.A14, unchanged
+total_budget_s = 14400.0                         # frozen at 14400.0 s (4 h) per V3.A14, unchanged
+
+[extension]
+# Doubling extension beyond 1000 players (Req 14.4): 2000, 4000, ... until a
+# stop condition fires. game_count is the column the extension runs at.
+start_players = 2000
+game_count = 100                                 # frozen at 100 games, V3.A14, unchanged

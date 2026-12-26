@@ -1,0 +1,19 @@
+# e5_temporal_availability.toml — E5 temporal availability (Req 13.5)
+#
+# INPUT PARAMETERS, not results. Run B1,B2,B3,B4,Proposed at the Generator's
+# tight, medium, and broad availability presets, holding every other parameter
+# at the baseline values (Req 13.5). Everything else inherited from baseline.toml.
+#
+# FIXED by Req 13.5: the preset sweep below (the three named Generator presets).
+
+id = "E5"
+base = "baseline"
+description = "E5 temporal availability: methods at tight/medium/broad presets."
+
+[run]
+methods = ["B1", "B2", "B3", "B4", "Proposed"]
+
+[sweep]
+# Overrides scenario.availability; one configuration per preset (Req 13.5, FIXED).
+field = "scenario.availability"
+values = ["tight", "medium", "broad"]

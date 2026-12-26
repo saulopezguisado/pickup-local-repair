@@ -1,0 +1,25 @@
+# PitchUp S2 Research Engine — pinned dependencies (Requirement 18.1)
+#
+# Exactly one version per entry, no ranges or wildcards. Every version below was
+# verified against the local environment with importlib.metadata and resolved
+# together in a fresh venv of the pinned Python (Requirement 18.4); `pip check`
+# reported no broken requirements. Re-verify before changing any pin.
+#
+# Pinned Python interpreter (major.minor.patch). Not a pip-installable entry;
+# read by the test suite version gate (Requirement 18.6, task 1.2).
+# python_version == 3.13.13
+
+ortools==9.15.6755
+numpy==2.4.6
+simpy==4.1.2
+scipy==1.18.1
+statsmodels==0.15.0
+pandas==3.0.3
+matplotlib==3.11.2
+pytest==9.0.3
+hypothesis==6.155.2
+python-dotenv==1.2.3
+osmium==4.3.2
+shapely==2.2.0
+pyshp==3.1.8
+certifi==2026.5.20

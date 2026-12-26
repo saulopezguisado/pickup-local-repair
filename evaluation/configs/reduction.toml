@@ -1,0 +1,32 @@
+# reduction.toml — 3DM reduction / NP-hardness evidence check (Req 17.1, 17.2, 17.7)
+#
+# INPUT PARAMETERS, not results. The Experiment_Runner runs the reduction
+# property check (the same check as the Stage 3 property test, Req 17.2) and
+# writes one CSV row per checked 3DM instance: q, |M|, brute-force perfect-
+# matching result, Exact_Solver Formed_Game count, Exact_Solver status, and
+# whether the two agree (Req 17.7). The Exact_Solver (B5) decides each instance.
+#
+# FIXED by Req 17.2: 1 <= q <= 4, 1 <= |M| <= 3q, and the fixed-fixture rule
+# (at least one perfect and one non-perfect instance for each q in {1,2,3,4}).
+# VALUES FROZEN BY V3.A14:
+#   [check].n_random_per_q = 10
+#       -> how many additional randomly-generated 3DM instances to check per q
+#          beyond the fixed fixtures. Req fixes the q/|M| ranges and the fixture
+#          requirement, not this count. Frozen value: 10 (V3.A14).
+#   [check].rng_seed = 20250602
+#       -> seed for generating those random 3DM instances (reproducibility).
+#          Frozen value: 20250602 (V3.A14).
+# NOTE: B5 CP-SAT limits come from baseline.toml ([config].cpsat_*). A result
+# not marked exact is a FAILURE here, not a discard (Req 17.2, Req 17.7).
+
+id = "reduction"
+base = "baseline"
+description = "3DM reduction check feeding the complexity-evidence CSV (Req 17.7)."
+
+[run]
+methods = ["B5"]
+
+[check]
+q_values = [1, 2, 3, 4]                          # FIXED by Req 17.2
+n_random_per_q = 10                              # frozen (V3.A14)
+rng_seed = 20250602                              # frozen (V3.A14)

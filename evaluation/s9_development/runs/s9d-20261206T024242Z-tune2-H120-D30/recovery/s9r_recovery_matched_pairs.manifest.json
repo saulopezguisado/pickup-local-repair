@@ -1,0 +1,216 @@
+{
+  "S9R_TUNE_p030_candidate_recovery_applicable": false,
+  "S9R_TUNE_p030_confirmatory_claim_applicable": false,
+  "S9R_TUNE_p030_evidence_status": "exploratory",
+  "amendment_ancestor_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "amendment_path": "/Users/saullopez/LTU Assignments/Senior Project/.kiro/specs/s9-static-formation-recovery-v4/amendment.json",
+  "amendment_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "analysis_script_sha256": {
+    "evaluation/s9/__init__.py": "50638d1eb2765dfb39eb46fa04ea10a9514e4507df3fc8fa26758a70066b7c6a",
+    "evaluation/s9/amendment_guard.py": "1a08dcf81e4b4b2ff9624272b0093b934cf716d08499a9d8343e9ee0bc9ab700",
+    "evaluation/s9/analyze_exact.py": "a786fc0765976871ea39ee6c5ed7eafab0bdd09f656d96ce5b97f39ba299b6e5",
+    "evaluation/s9/analyze_recovery.py": "f546eadb5e1b044713ee07b5df59a874a57bc95f6ffa1a9c29cd2d9fb188f275",
+    "evaluation/s9/analyze_static.py": "309de12c7f85e84ec13a24f686cf57956121775dfa2de18d3f381d25e593f331",
+    "evaluation/s9/config.py": "b74052d9ba3ab75ca1dbf4c204f79d8276ddc57cf333b6afa49b191e587255d4",
+    "evaluation/s9/diagnostics_report.py": "34bcb71462c264da9d1b379e3623792c604b27dcb8be0c8a8649595b5e7e73a7",
+    "evaluation/s9/freeze_guard.py": "285fea8f51edd2c2ed97b2c1b3afe12c770085e3198c97669736d8f813396dba",
+    "evaluation/s9/frozen_guard.py": "4739b3f958b13745dabd3e014af65b9cf92cd9c5ead70961800542b153d498d8",
+    "evaluation/s9/paths.py": "3cd0b4a7c6c7f98cc16c1942791b6854702ab9c3ce5b27ae22665e08cb46519d",
+    "evaluation/s9/recovery_audit.py": "6f25d3a51680653510e74a766c5c1b4b75562d9eb9a961f8de89dbaf7358fb82",
+    "evaluation/s9/runner.py": "c2c9713814bee9d16acc465b6b478336211847ea191a4b75df34bf6150d3138b",
+    "evaluation/s9/schemas.py": "55b22d2290789ea083a19b949bb44291ec2e43f112ff1339d269afd27e3f5717",
+    "evaluation/s9/seed_guard.py": "dd153f35400ee609676059ad18592766fbf582a2f78322513c2590a37b8a15f6",
+    "evaluation/s9/test_gates.py": "ba6b5692dd03316133ab694fbbf87279a8c78bc37a4f01ba908d6adbee2a129b"
+  },
+  "argv": [
+    "evaluation/s9/runner.py",
+    "--config",
+    "evaluation/configs/s9/s9_recovery_rolling_tuning.toml",
+    "--run-type",
+    "development",
+    "--run-id",
+    "s9d-20261206T024242Z-tune2-H120-D30",
+    "--recovery-addendum-path",
+    ".kiro/specs/s9-static-formation-recovery-v4/amendment_recovery.json",
+    "--recovery-addendum-sha256",
+    "14de1a3677ab93737c90291ea0b8c243319b7e228d0eff34138e46eecbb66ac2",
+    "--method-filter",
+    "S9D-Recovery-Rolling-H120-D30"
+  ],
+  "code_git_commit": "",
+  "command_line": "evaluation/s9/runner.py --config evaluation/configs/s9/s9_recovery_rolling_tuning.toml --run-type development --run-id s9d-20261206T024242Z-tune2-H120-D30 --recovery-addendum-path .kiro/specs/s9-static-formation-recovery-v4/amendment_recovery.json --recovery-addendum-sha256 14de1a3677ab93737c90291ea0b8c243319b7e228d0eff34138e46eecbb66ac2 --method-filter S9D-Recovery-Rolling-H120-D30",
+  "config": {
+    "base": "baseline",
+    "cells": [
+      {
+        "cancel_prob": 0.3,
+        "config_id": "S9R_TUNE_p030",
+        "scenario": {
+          "name": "S9R_TUNE_p030"
+        }
+      }
+    ],
+    "config_ids": [
+      "S9R_TUNE_p030"
+    ],
+    "description": "Rolling H/Delta grid at p=0.30 on seeds 1300-1309.",
+    "id": "S9R_TUNE_p030",
+    "output_dir": "evaluation/s9_development",
+    "run": {
+      "methods": [
+        "S9D-Recovery-Rolling-H30-D15",
+        "S9D-Recovery-Rolling-H30-D30",
+        "S9D-Recovery-Rolling-H30-D60",
+        "S9D-Recovery-Rolling-H60-D15",
+        "S9D-Recovery-Rolling-H60-D30",
+        "S9D-Recovery-Rolling-H60-D60",
+        "S9D-Recovery-Rolling-H120-D15",
+        "S9D-Recovery-Rolling-H120-D30",
+        "S9D-Recovery-Rolling-H120-D60"
+      ],
+      "n_seeds": 10,
+      "seed0": 1300
+    },
+    "sim": {
+      "arrival_rate_per_min": 0.0063,
+      "cancel_prob": 0.3,
+      "cancel_time_dist": "uniform",
+      "correlation_rho": 0.0,
+      "horizon_min": 180.0
+    },
+    "simulate": true
+  },
+  "config_hashes": {
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_recovery_rolling_tuning.toml": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4",
+    "evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "evaluation/configs/s9/s9_recovery_rolling_tuning.toml": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+    "evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4"
+  },
+  "config_id": "S9R_TUNE_p030",
+  "config_ids": [
+    "S9R_TUNE_p030"
+  ],
+  "config_sha256": "7d2b7a209f1f3dc0c8437b0efe8a09e7b3b36da0ecaad47401d99656653a9d86",
+  "d31_comparator": "B3-repair",
+  "derivation": "per-seed matched pairs on mutually defined recovery rates",
+  "derivation_lineage": {
+    "analysis_version": "s9-v1",
+    "derivation": "per-seed matched pairs on mutually defined recovery rates",
+    "row_filter": "",
+    "source_csv": [
+      "recovery/s9r_recovery_raw.csv"
+    ]
+  },
+  "diagnostic_run_id": "",
+  "evidence_status": "development-only",
+  "experiment": "S9D",
+  "family_definitions": {
+    "development": "S9_DEVELOPMENT",
+    "recovery_exploratory": "S9_RECOVERY_EXPLORATORY",
+    "recovery_primary": "S9_RECOVERY_PRIMARY",
+    "secondary_descriptive": "S9_SECONDARY_DESCRIPTIVE",
+    "static_fallback": "S9_FALLBACK_STATIC",
+    "static_primary": "S9_PRIMARY_STATIC"
+  },
+  "family_id": "S9_DEVELOPMENT",
+  "freeze_record_sha256": "",
+  "git_commit": "uncommitted",
+  "grids": null,
+  "hardware": {
+    "cpu_model": "Apple M5",
+    "logical_cores": 10,
+    "machine": "arm64",
+    "physical_cores": 10,
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "ram_gb": 24.0
+  },
+  "method_code_sha256": {
+    "S9D-Recovery-Rolling-H120-D30": "e0ccd9cc7d8695e2dabda67a3fcf118783d7be42a1cf71a90b94393834edca25"
+  },
+  "method_ids": [
+    "S9D-Recovery-Rolling-H120-D30"
+  ],
+  "method_roles": {
+    "S9D-Recovery-Rolling-H120-D30": "mechanism_competitor"
+  },
+  "method_versions": {
+    "S9D-Recovery-Rolling-H120-D30": "s9-v1"
+  },
+  "p_roles": {
+    "p0.20": "S9_RECOVERY_EXPLORATORY (always exploratory)",
+    "p0.30": "S9_RECOVERY_PRIMARY (only possible confirmatory)"
+  },
+  "packages": {
+    "hypothesis": "6.155.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "ortools": "9.15.6755",
+    "pandas": "3.0.3",
+    "pytest": "9.0.3",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2",
+    "statsmodels": "0.15.0"
+  },
+  "parent_config_paths": [
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/baseline.toml"
+  ],
+  "parent_config_sha256": [
+    "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4"
+  ],
+  "protocol_version": "2026-11-19",
+  "python": "3.13.13",
+  "recovery_reliability_gate": {
+    "100": 84,
+    "200": 168,
+    "30": 25
+  },
+  "region": null,
+  "result_file": "s9r_recovery_matched_pairs.csv",
+  "resume_of": "",
+  "row_filter": "",
+  "run_id": "s9d-20261206T024242Z-tune2-H120-D30",
+  "seed_range": [
+    1300,
+    1309
+  ],
+  "seed_role": "development",
+  "seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309
+  ],
+  "solver": null,
+  "source_csv": [
+    "recovery/s9r_recovery_raw.csv"
+  ],
+  "sources": [
+    {
+      "path": "recovery/s9r_recovery_raw.csv"
+    }
+  ],
+  "stats": {
+    "id": "stats",
+    "stats": {
+      "ci_method": "BCa",
+      "decimals": 6,
+      "n_permutations": 9999,
+      "n_resamples": 9999,
+      "perm_seed": 20250603,
+      "rng_seed": 20250602,
+      "zero_method": "wilcox"
+    }
+  },
+  "utc_timestamp": "2026-12-06T02:52:46.091677+00:00",
+  "worker_model": "fresh_process_per_replication"
+}

@@ -1,0 +1,10 @@
+config_id,method,n_events,n_events_with_donors,donor_games_used,displaced_players,donor_viability_failures,replay_consistent,donor_candidate_events_total,rare_backup_events,d31_comparator,source_csv
+S9R_TUNE_p030,S9D-Recovery-Rolling-H30-D15,2159,35,35,195,0,True,0.0,35,B3-repair,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,S9D-Recovery-Rolling-H30-D30,2159,30,30,148,0,True,0.0,30,B3-repair,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,S9D-Recovery-Rolling-H30-D60,2159,20,20,121,0,True,0.0,20,B3-repair,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,S9D-Recovery-Rolling-H60-D15,2159,42,43,212,0,True,0.0,42,B3-repair,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,S9D-Recovery-Rolling-H60-D30,2159,41,41,205,0,True,0.0,41,B3-repair,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,S9D-Recovery-Rolling-H60-D60,2159,31,33,177,0,True,0.0,31,B3-repair,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,S9D-Recovery-Rolling-H120-D15,2159,56,61,305,0,True,0.0,56,B3-repair,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,S9D-Recovery-Rolling-H120-D30,2159,56,62,311,0,True,0.0,56,B3-repair,recovery/s9r_recovery_raw.csv
+S9R_TUNE_p030,S9D-Recovery-Rolling-H120-D60,2159,51,57,286,0,True,0.0,51,B3-repair,recovery/s9r_recovery_raw.csv

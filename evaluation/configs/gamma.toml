@@ -1,0 +1,38 @@
+# gamma.toml — gamma sweep (Req 14.2)
+#
+# INPUT PARAMETERS, not results. Run Proposed_Dynamic through the Simulator for
+# each gamma in a grid (>= 3 values, including gamma = 0), with >= 30 seeds per
+# gamma and a FIXED cancellation probability p taken from this config file,
+# reporting cancellation recovery rate, Churn, and number of reassignments per
+# Replication and per gamma (Req 14.2). Same seed list for every gamma (paired
+# design, Req 14.7). Inherits baseline.toml; runs through the Simulator.
+#
+# FIXED by Req 14.2: ">= 3 gamma values including 0", the Simulator, and the
+# single method (Proposed_Dynamic).
+# FROZEN VALUES (V3.A14; decisions D27, D5, D19):
+#   [sweep].values (gamma grid) = [0.0, 0.5, 1.0, 2.0]
+#       -> grid 0, 0.5, 1, 2 at p = 0.10, 30 seeds (D27).
+#   [sim].cancel_prob = 0.10
+#       -> the "fixed cancellation probability p taken from the config file"
+#          (Req 14.2). p = 0.10 (D27).
+#   [sim].arrival_rate_per_min = 0.0063, horizon_min = 180.0 (E3; D5, D19).
+
+id = "gamma"
+base = "baseline"
+description = "Gamma sweep: Proposed_Dynamic through the Simulator at a fixed p."
+simulate = true
+
+[run]
+methods = ["Proposed"]                           # Proposed_Dynamic (dynamic handler)
+
+[sim]
+# -> evaluation.simulator.SimParams.
+arrival_rate_per_min = 0.0063                     # about 50 arrivals over the window (PROTOCOL_v3 D5, D5b revised 2026-11-10)
+horizon_min = 180.0                              # v3 (D5b)
+cancel_prob = 0.10                               # fixed p for the sweep; p = 0.10 (D27)
+cancel_time_dist = "uniform"
+
+[sweep]
+# Overrides config.gamma; one configuration per value (Req 14.2).
+field = "config.gamma"
+values = [0.0, 0.5, 1.0, 2.0]                    # gamma grid 0, 0.5, 1, 2 (D27)

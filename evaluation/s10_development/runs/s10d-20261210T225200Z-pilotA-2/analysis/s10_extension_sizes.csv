@@ -1,0 +1,22 @@
+config_id,q,q_method,n_final_run_seeds,extension_seeds,n_extension_seeds,reachable,reason,label,evidence_label
+S10_BASE,0.9,B3,200,"none, projected threshold met at 200",0,True,q = 0.9000; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_TAU075,0.7333333333333333,Proposed,250,1900 to 1949,50,True,q = 0.7333; N = 250 is the smallest multiple of 50 with N q - 1.28 sqrt(N q (1 - q)) >= 168,estimate-based choice (q from 30 pilot seeds),development
+S10_TAU100,0.4,Proposed,500,1900 to 2199,300,True,q = 0.4000; N = 500 is the smallest multiple of 50 with N q - 1.28 sqrt(N q (1 - q)) >= 168,estimate-based choice (q from 30 pilot seeds),development
+S10_GAM050,0.9,Proposed,200,"none, projected threshold met at 200",0,True,q = 0.9000; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_GAM100,0.9,Proposed,200,"none, projected threshold met at 200",0,True,q = 0.9000; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_GAM200,0.9,Proposed,200,"none, projected threshold met at 200",0,True,q = 0.9000; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_P010,0.23333333333333334,B1,200,"none, threshold out of reach",0,False,q = 0.2333: no multiple of 50 up to 600 satisfies N q - 1.28 sqrt(N q (1 - q)) >= 168; the Reliability_Threshold is out of reach in this Cell,estimate-based choice (q from 30 pilot seeds),development
+S10_P020,0.7333333333333333,B1,250,1900 to 1949,50,True,q = 0.7333; N = 250 is the smallest multiple of 50 with N q - 1.28 sqrt(N q (1 - q)) >= 168,estimate-based choice (q from 30 pilot seeds),development
+S10_P040,0.9333333333333333,B2,200,"none, projected threshold met at 200",0,True,q = 0.9333; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_P050,0.9333333333333333,B1,200,"none, projected threshold met at 200",0,True,q = 0.9333; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_N250G5,0.13333333333333333,B1,200,"none, threshold out of reach",0,False,q = 0.1333: no multiple of 50 up to 600 satisfies N q - 1.28 sqrt(N q (1 - q)) >= 168; the Reliability_Threshold is out of reach in this Cell,estimate-based choice (q from 30 pilot seeds),development
+S10_N250G10,0.36666666666666664,B3,500,1900 to 2199,300,True,q = 0.3667; N = 500 is the smallest multiple of 50 with N q - 1.28 sqrt(N q (1 - q)) >= 168,estimate-based choice (q from 30 pilot seeds),development
+S10_N1000G10,0.9666666666666667,B2,200,"none, projected threshold met at 200",0,True,q = 0.9667; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_N1000G20,0.9666666666666667,B1,200,"none, projected threshold met at 200",0,True,q = 0.9667; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_N2000G40,1.0,B1,200,"none, projected threshold met at 200",0,True,q = 1.0000; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_PL_UNIFORM,0.8666666666666667,Proposed,250,1900 to 1949,50,True,q = 0.8667; N = 250 is the smallest multiple of 50 with N q - 1.28 sqrt(N q (1 - q)) >= 168,estimate-based choice (q from 30 pilot seeds),development
+S10_PL_FIELD,0.9333333333333333,B1,200,"none, projected threshold met at 200",0,True,q = 0.9333; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_AR_PEAK,0.9333333333333333,B3,200,"none, projected threshold met at 200",0,True,q = 0.9333; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_AR_BURST,0.9,B3,200,"none, projected threshold met at 200",0,True,q = 0.9000; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_CX_NEARKO,0.9333333333333333,B1,200,"none, projected threshold met at 200",0,True,q = 0.9333; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development
+S10_CX_RHO050,0.9666666666666667,B3,200,"none, projected threshold met at 200",0,True,q = 0.9667; the projected threshold is met at N = 200 (estimate),estimate-based choice (q from 30 pilot seeds),development

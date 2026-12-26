@@ -1,0 +1,239 @@
+{
+  "amendment_ancestor_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "amendment_path": "/Users/saullopez/LTU Assignments/Senior Project/.kiro/specs/s9-static-formation-recovery-v4/amendment.json",
+  "amendment_sha256": "d9057a2a6e1b68be4ded0dafd3644e640ebc72c6c9e0e1d646d0e825ae964c92",
+  "analysis_script_sha256": {
+    "evaluation/s9/__init__.py": "50638d1eb2765dfb39eb46fa04ea10a9514e4507df3fc8fa26758a70066b7c6a",
+    "evaluation/s9/amendment_guard.py": "09bfe85434c40058a4d2a605bedc2248f6e4fa9daaed42a7966ab1f51393aaae",
+    "evaluation/s9/analyze_exact.py": "a786fc0765976871ea39ee6c5ed7eafab0bdd09f656d96ce5b97f39ba299b6e5",
+    "evaluation/s9/analyze_recovery.py": "84d5a1ad5328f4944b2769f22e43b7841e281dca8f0415da4700fb7a1790aeec",
+    "evaluation/s9/analyze_static.py": "309de12c7f85e84ec13a24f686cf57956121775dfa2de18d3f381d25e593f331",
+    "evaluation/s9/config.py": "f2d82f6ed492d400e8823efba6e61d04c4809d830b496f1de0179dcff986c66e",
+    "evaluation/s9/diagnostics_report.py": "34bcb71462c264da9d1b379e3623792c604b27dcb8be0c8a8649595b5e7e73a7",
+    "evaluation/s9/freeze_guard.py": "285fea8f51edd2c2ed97b2c1b3afe12c770085e3198c97669736d8f813396dba",
+    "evaluation/s9/frozen_guard.py": "4739b3f958b13745dabd3e014af65b9cf92cd9c5ead70961800542b153d498d8",
+    "evaluation/s9/paths.py": "3cd0b4a7c6c7f98cc16c1942791b6854702ab9c3ce5b27ae22665e08cb46519d",
+    "evaluation/s9/runner.py": "a4ebd631bfc946bb25e94d08003b6cd402941630164b8e7d4166a9a4197a5091",
+    "evaluation/s9/schemas.py": "a079d9f224147409b85bb9f3c6a4ff27f8c23dbc35aa666f30470f73d37d5b9e",
+    "evaluation/s9/seed_guard.py": "716e72d85cb36138013f47a26e6d34eaaab5534e91419b8ff99ea11c5e22c017",
+    "evaluation/s9/test_gates.py": "f39ddded9144efb62a30d3bc8bb6c0d4c017c6be9dbc40a5200144f360e45d79"
+  },
+  "argv": [
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/s9/runner.py",
+    "--config",
+    "evaluation/configs/s9/s9_candidate_ablation.toml",
+    "--run-type",
+    "candidate_ablation",
+    "--run-id",
+    "s9d-20261204T024300Z-c12abl",
+    "--diagnostic-run-id",
+    "s9d-20261203T205410Z-7db67d211c"
+  ],
+  "code_git_commit": "",
+  "command_line": "'/Users/saullopez/LTU Assignments/Senior Project/evaluation/s9/runner.py' --config evaluation/configs/s9/s9_candidate_ablation.toml --run-type candidate_ablation --run-id s9d-20261204T024300Z-c12abl --diagnostic-run-id s9d-20261203T205410Z-7db67d211c",
+  "config": {
+    "base": "baseline",
+    "cells": [
+      {
+        "config_id": "S9D_ABLATION_500x10",
+        "n_games": 10,
+        "n_players": 500,
+        "scenario": {
+          "name": "S9D_ABLATION_500x10"
+        }
+      },
+      {
+        "config_id": "S9D_ABLATION_250x25",
+        "n_games": 25,
+        "n_players": 250,
+        "scenario": {
+          "name": "S9D_ABLATION_250x25"
+        }
+      }
+    ],
+    "config_ids": [
+      "S9D_ABLATION_500x10",
+      "S9D_ABLATION_250x25"
+    ],
+    "description": "Pre-registered V4_Local_Search component ablations at primary sizes.",
+    "id": "S9D_candidate_ablation",
+    "output_dir": "evaluation/s9_development",
+    "run": {
+      "methods": [
+        "S9-V4-LS",
+        "S9-V4-LS-no_compound",
+        "S9-V4-LS-no_donor_macro",
+        "S9-V4-LS-no_unformed_rebuild",
+        "S9-V4-LS-no_quality",
+        "S9-V4-LS-no_surplus"
+      ],
+      "n_seeds": 30,
+      "seed0": 1300
+    },
+    "selection_path": "candidate"
+  },
+  "config_hashes": {
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_candidate_ablation.toml": "1b5c58d09234310049688ccab6dad2f0ca6e17982f3baaaa48d8268791873459",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4",
+    "evaluation/configs/baseline.toml": "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4",
+    "evaluation/configs/s9/s9_candidate_ablation.toml": "1b5c58d09234310049688ccab6dad2f0ca6e17982f3baaaa48d8268791873459",
+    "evaluation/configs/s9/s9_manifest.toml": "e3c78caf4a09f699d68e77ad39eb747d75173366876bbb63809928d8a8974b05",
+    "evaluation/configs/s9/stats.toml": "b4874208f224c6a95772a40330a310b9035ddfb9854a12a96145bc75d1bf2ff4"
+  },
+  "config_id": "S9D_ABLATION_500x10",
+  "config_ids": [
+    "S9D_ABLATION_500x10",
+    "S9D_ABLATION_250x25"
+  ],
+  "config_sha256": "1b5c58d09234310049688ccab6dad2f0ca6e17982f3baaaa48d8268791873459",
+  "derivation": "per config/method/metric aggregation of this run's raw rows",
+  "derivation_lineage": {
+    "analysis_version": "s9-v1",
+    "derivation": "per config/method/metric aggregation of this run's raw rows",
+    "row_filter": "",
+    "source_csv": [
+      "static/s9d_static_raw.csv"
+    ]
+  },
+  "diagnostic_run_id": "s9d-20261203T205410Z-7db67d211c",
+  "evidence_status": "development-only",
+  "experiment": "S9D",
+  "family_definitions": {
+    "development": "S9_DEVELOPMENT",
+    "recovery_exploratory": "S9_RECOVERY_EXPLORATORY",
+    "recovery_primary": "S9_RECOVERY_PRIMARY",
+    "secondary_descriptive": "S9_SECONDARY_DESCRIPTIVE",
+    "static_fallback": "S9_FALLBACK_STATIC",
+    "static_primary": "S9_PRIMARY_STATIC"
+  },
+  "family_id": "S9_DEVELOPMENT",
+  "freeze_record_sha256": "",
+  "git_commit": "uncommitted",
+  "grids": null,
+  "hardware": {
+    "cpu_model": "Apple M5",
+    "logical_cores": 10,
+    "machine": "arm64",
+    "physical_cores": 10,
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "ram_gb": 24.0
+  },
+  "method_code_sha256": {
+    "S9-V4-LS": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2",
+    "S9-V4-LS-no_compound": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2",
+    "S9-V4-LS-no_donor_macro": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2",
+    "S9-V4-LS-no_quality": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2",
+    "S9-V4-LS-no_surplus": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2",
+    "S9-V4-LS-no_unformed_rebuild": "2d242d421a4041a4660f393dcb52ba953e122ea02097a1a577fe433e779344d2"
+  },
+  "method_ids": [
+    "S9-V4-LS",
+    "S9-V4-LS-no_compound",
+    "S9-V4-LS-no_donor_macro",
+    "S9-V4-LS-no_unformed_rebuild",
+    "S9-V4-LS-no_quality",
+    "S9-V4-LS-no_surplus"
+  ],
+  "method_roles": {
+    "S9-V4-LS": "candidate",
+    "S9-V4-LS-no_compound": "candidate",
+    "S9-V4-LS-no_donor_macro": "candidate",
+    "S9-V4-LS-no_quality": "candidate",
+    "S9-V4-LS-no_surplus": "candidate",
+    "S9-V4-LS-no_unformed_rebuild": "candidate"
+  },
+  "method_versions": {
+    "S9-V4-LS": "s9-v1",
+    "S9-V4-LS-no_compound": "s9-v1",
+    "S9-V4-LS-no_donor_macro": "s9-v1",
+    "S9-V4-LS-no_quality": "s9-v1",
+    "S9-V4-LS-no_surplus": "s9-v1",
+    "S9-V4-LS-no_unformed_rebuild": "s9-v1"
+  },
+  "packages": {
+    "hypothesis": "6.155.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "ortools": "9.15.6755",
+    "pandas": "3.0.3",
+    "pytest": "9.0.3",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2",
+    "statsmodels": "0.15.0"
+  },
+  "parent_config_paths": [
+    "/Users/saullopez/LTU Assignments/Senior Project/evaluation/configs/baseline.toml"
+  ],
+  "parent_config_sha256": [
+    "4f2a51fcf4b7bfc0ca104dc0b35abfc50bbc1eafb14fba4f83b02810f0dacda4"
+  ],
+  "protocol_version": "2026-11-19",
+  "python": "3.13.13",
+  "region": null,
+  "result_file": "s9d_static_agg.csv",
+  "resume_of": "",
+  "row_filter": "",
+  "run_id": "s9d-20261204T024300Z-c12abl",
+  "seed_range": [
+    1300,
+    1329
+  ],
+  "seed_role": "development",
+  "seeds": [
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309,
+    1310,
+    1311,
+    1312,
+    1313,
+    1314,
+    1315,
+    1316,
+    1317,
+    1318,
+    1319,
+    1320,
+    1321,
+    1322,
+    1323,
+    1324,
+    1325,
+    1326,
+    1327,
+    1328,
+    1329
+  ],
+  "solver": null,
+  "source_csv": [
+    "static/s9d_static_raw.csv"
+  ],
+  "sources": [
+    {
+      "path": "static/s9d_static_raw.csv"
+    }
+  ],
+  "stats": {
+    "id": "stats",
+    "stats": {
+      "ci_method": "BCa",
+      "decimals": 6,
+      "n_permutations": 9999,
+      "n_resamples": 9999,
+      "perm_seed": 20250603,
+      "rng_seed": 20250602,
+      "zero_method": "wilcox"
+    }
+  },
+  "utc_timestamp": "2026-12-04T08:55:49.233984+00:00",
+  "worker_model": "fresh_process_per_replication"
+}

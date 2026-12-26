@@ -1,0 +1,1 @@
+V3_Proposed is absent at 256,000 players in the v3 table. S9 method sizes were not run for scalability: NOT FOUND / not measured. No scalability extension and no clustered-placement study is added.

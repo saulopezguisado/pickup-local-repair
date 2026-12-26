@@ -1,0 +1,162 @@
+{
+  "amendments": {
+    ".kiro/specs/s10-robustness-v5/amendment_s10_v1.json": "8807c564874f96bbaff06eda83b191faa2c9aa0a5221b4924869dac0952cf30d",
+    ".kiro/specs/s10-robustness-v5/amendment_s10_v2.json": "00e7622ef9567f0c19e4c3add481b1b69e9c360ed4fdeeba9c8833ef07ca5794"
+  },
+  "analysis_script_sha256_in_v2": {
+    "evaluation/s10/analysis/__init__.py": "c7143b8dcd84e9b50764f6dbe9a0254ee3acae739692c8e9aa6377fc15812bd8",
+    "evaluation/s10/analysis/_cmp.py": "679b3d6cc6a87f27fb092b8eb92e2ed7872d41f1b41024b6d1977b046f25cc2d",
+    "evaluation/s10/analysis/analyze.py": "b9b016af63761b580152ac67e54fe2adc719fd4993200af1ea923f673182ee5d",
+    "evaluation/s10/analysis/baseline_change.py": "bdbd4ad693bae6661387a8d882ebe54a2a782fab017cd3a7554ca1c36bbc5110",
+    "evaluation/s10/analysis/claims.py": "530312711d26bc92f9c936913d143e3daaa219af1f8fbc36e2ce757c14fc03c5",
+    "evaluation/s10/analysis/common.py": "f13da7d3ce0fd0a8ad8e44fdc9ac88394cd65e3edbe2e5aad2988a3f0e00dec8",
+    "evaluation/s10/analysis/diagnostic_report.py": "18ce65a7529a80b7dfbc72410cf516eba67d318b184677ad60f0e6fb9d0980d1",
+    "evaluation/s10/analysis/extension.py": "c2f48dfdbdd6eb1cc871a4d11b4bb44ecec5e55c920bd8029d2af61d7c6f200a",
+    "evaluation/s10/analysis/families.py": "98b84d590b053e4129d5fe12411dd77f50db1928f74804683dad10fbcfb74b3f",
+    "evaluation/s10/analysis/figures.py": "45ee009525a7147992b57ac14890032c5cacd1bcb8f61ec0059f2bc8855460fa",
+    "evaluation/s10/analysis/identity.py": "70034427510b52b7c0da32349a3032ae47b0d0415311d6656ff62d41765836e6",
+    "evaluation/s10/analysis/package.py": "a187974972b46b742cbafaaa7c596dfe6061f1ff45e36f63008a1e986af2ad2d",
+    "evaluation/s10/analysis/reliability.py": "5b0e5023a2374a43d736e4f2062f3eedd2c02ad93fa4bcb24ad58f8bc7947291",
+    "evaluation/s10/analysis/report.py": "22f518eb2ef56958a6b03bf254cf4b1d9626cd8bc5b9c4b9d1353ff3ef87ea22",
+    "evaluation/s10/analysis/repro_compare.py": "fd18864acee3a90bf481f6e7e0236ac2b8a2dd6118bf874ca1d582790b2035f4",
+    "evaluation/s10/analysis/rules.py": "b5ddb154eea00b4acaa45a606f9614ae2a20aeb96157d67165269e3ad8270058",
+    "evaluation/s10/analysis/tables.py": "25962bad54146e05fb448c6b850ee0f8b8273c833fa856761823bf7fbf69b2e2",
+    "evaluation/s10/analysis/timing.py": "76dd9e73acabd0e1a401e26df0422e307425cadae948db66901af594bba14172"
+  },
+  "analysis_scripts": {
+    "evaluation/s10/analysis/__init__.py": "c7143b8dcd84e9b50764f6dbe9a0254ee3acae739692c8e9aa6377fc15812bd8",
+    "evaluation/s10/analysis/_cmp.py": "679b3d6cc6a87f27fb092b8eb92e2ed7872d41f1b41024b6d1977b046f25cc2d",
+    "evaluation/s10/analysis/analyze.py": "b9b016af63761b580152ac67e54fe2adc719fd4993200af1ea923f673182ee5d",
+    "evaluation/s10/analysis/baseline_change.py": "bdbd4ad693bae6661387a8d882ebe54a2a782fab017cd3a7554ca1c36bbc5110",
+    "evaluation/s10/analysis/claims.py": "530312711d26bc92f9c936913d143e3daaa219af1f8fbc36e2ce757c14fc03c5",
+    "evaluation/s10/analysis/common.py": "f13da7d3ce0fd0a8ad8e44fdc9ac88394cd65e3edbe2e5aad2988a3f0e00dec8",
+    "evaluation/s10/analysis/diagnostic_report.py": "18ce65a7529a80b7dfbc72410cf516eba67d318b184677ad60f0e6fb9d0980d1",
+    "evaluation/s10/analysis/extension.py": "c2f48dfdbdd6eb1cc871a4d11b4bb44ecec5e55c920bd8029d2af61d7c6f200a",
+    "evaluation/s10/analysis/families.py": "98b84d590b053e4129d5fe12411dd77f50db1928f74804683dad10fbcfb74b3f",
+    "evaluation/s10/analysis/figures.py": "45ee009525a7147992b57ac14890032c5cacd1bcb8f61ec0059f2bc8855460fa",
+    "evaluation/s10/analysis/identity.py": "70034427510b52b7c0da32349a3032ae47b0d0415311d6656ff62d41765836e6",
+    "evaluation/s10/analysis/package.py": "a187974972b46b742cbafaaa7c596dfe6061f1ff45e36f63008a1e986af2ad2d",
+    "evaluation/s10/analysis/reliability.py": "5b0e5023a2374a43d736e4f2062f3eedd2c02ad93fa4bcb24ad58f8bc7947291",
+    "evaluation/s10/analysis/report.py": "22f518eb2ef56958a6b03bf254cf4b1d9626cd8bc5b9c4b9d1353ff3ef87ea22",
+    "evaluation/s10/analysis/repro_compare.py": "fd18864acee3a90bf481f6e7e0236ac2b8a2dd6118bf874ca1d582790b2035f4",
+    "evaluation/s10/analysis/rules.py": "b5ddb154eea00b4acaa45a606f9614ae2a20aeb96157d67165269e3ad8270058",
+    "evaluation/s10/analysis/tables.py": "25962bad54146e05fb448c6b850ee0f8b8273c833fa856761823bf7fbf69b2e2",
+    "evaluation/s10/analysis/timing.py": "76dd9e73acabd0e1a401e26df0422e307425cadae948db66901af594bba14172"
+  },
+  "code": {
+    "evaluation/s10/__init__.py": "7f737c2ae582ca1182ccce3c3a6045246e5996053aefb03a1a8e917f6da42463",
+    "evaluation/s10/amendment_builder.py": "f90e092ea4c5557a6fb03d6c10684cc16324c51ccf191d90e78b5a37995def92",
+    "evaluation/s10/arrivals.py": "b72590234df345d36e1467116c2f57f0a8c09ccd35b7d0de1a7a663246dbb939",
+    "evaluation/s10/config.py": "c4804bce615f28d972cd7e193fdd73b2dd947fd9dff89f23c776f836083a1be8",
+    "evaluation/s10/constants.py": "3ef0d6c6764bea86368b67067fcc48b45c4655ad539c7ccded7cb34fd5716e36",
+    "evaluation/s10/descriptors.py": "65f90accc19f5dcd135b7b56a40968e427e006bb980c028ea439ec87fe49125b",
+    "evaluation/s10/diagnostic.py": "bb32854fac29259255ef922925f2c2bb0ce3391b6138e794ec511e8fc40f89e1",
+    "evaluation/s10/failures.py": "240225d60e2ce8e5c950bb74ad5497673b0a6cfe87773c075c9bc550cc1648da",
+    "evaluation/s10/guards/__init__.py": "b58e09cfc3ace0f45a825c1800047fa19ae6f0b4d28422c468f999170579c94b",
+    "evaluation/s10/guards/amendments.py": "dcb29bc6da396d4bc69ca2387a70d78d2bc05b13eb35d24797e6c87947a6b244",
+    "evaluation/s10/guards/freeze.py": "a18c63266899681389cf892a82295b63558c50fb33d5e394485bbc9fdb96cd1f",
+    "evaluation/s10/guards/frozen.py": "91521ebaa653718b16b74bb35158919b6a103a6dd42ad59ba3838e48af53492a",
+    "evaluation/s10/guards/paths.py": "8aa9990f1f9cfd15c2d9461d5d5a274874edbedadeeffab87c2b283999695d25",
+    "evaluation/s10/guards/seeds.py": "d1f49c0b1d62e544db43485ed080100220195650b7198a5ab31c83f63ccc1a62",
+    "evaluation/s10/guards/startup.py": "db9fb5a404e22bbebd30b349608177f782b3d153a2acedf3755838baced4d69c",
+    "evaluation/s10/guards/test_gate.py": "c88910dcf98ccd532692a5f40ecd46506a0b72935264f3a842e27214061e4202",
+    "evaluation/s10/observer.py": "6e53c79ca9e5a0a211fd945ec6c6069116b05b1eab0c8c49e6a0b5c3f46f412b",
+    "evaluation/s10/outcomes.py": "b01253206e60c4a89be31a3e9b89ae9b2c66163d7ee9449719f9c183d996bfb8",
+    "evaluation/s10/outputs.py": "fea226c80439ca805e8e50317ec3bc031fd8bc7bae7a5f384dfad20eac2843fb",
+    "evaluation/s10/placement.py": "91bcaec01bf868465fca131aaa356cdb6521be14e9611d9dc4496b15a5213d58",
+    "evaluation/s10/record_frozen_digests.py": "ee9c3152f0c5547dd9510f215e2b02426813ac050a0034b7c81c82ec22f61858",
+    "evaluation/s10/runner.py": "2547b6ebb404f2d9e5fd597e48a244f9f6923d5974801cb95af654961d628f97",
+    "evaluation/s10/shadow.py": "680d115df6eb1475dddc1eb98af2d197052d89a8cac983b3cd2ce9af5aa3a43a",
+    "evaluation/s10/stream_timing_check.py": "6bef570adf64670edc9a9d10917ae90e9cdb719a40af60eed045b41b79b59f08",
+    "evaluation/s10/substitution.py": "a968578b72f8e9d258aa7b016a1a1180fef0d932e034e0b54e19113707e2d517",
+    "evaluation/s10/worker.py": "bd0117f409151a622fd177a0321e34283c0271df256d5d2690430fe13006be9c"
+  },
+  "configs": {
+    "evaluation/s10/configs/base.toml": "b3a55ae41f2973fa657c5197097c4c051c85d2addda89f6451955e801fe787ce",
+    "evaluation/s10/configs/cells.toml": "19b3ce05318372a27265f0e6125fa560de21c488ffcff30885683ddf19319e69",
+    "evaluation/s10/configs/diagnostic.toml": "665121931d761c5258dc84445c107f45b40850dafc97683030368b0dc873d341",
+    "evaluation/s10/configs/final.toml": "2b11b1ccf5abd1ce40de686f7d630afd74e6749f2e73cc87f51c6c03f573684e",
+    "evaluation/s10/configs/pilot.toml": "6c9b5aaf35ddf06f7279f20c27236c9a8180c9d1249019a4fdd0cb1a4e90b7c5",
+    "evaluation/s10/configs/repro.toml": "f8f1133b5eecf529c7b7d1ce560413348d28e5b7aed63c310479f45ab3ece98f",
+    "evaluation/s10/configs/smoke.toml": "4dbaab0a4115b7a61aaa03dfb67251dd172880b35eae53823322d969d4dec4e4"
+  },
+  "licence": "left to Saul",
+  "package_versions": {
+    "hypothesis": "6.155.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "ortools": "9.15.6755",
+    "pandas": "3.0.3",
+    "pytest": "9.0.3",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2",
+    "statsmodels": "0.15.0"
+  },
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "publication_place": "left to Saul",
+  "python_version": "3.13.13",
+  "raw_per_seed_csv": {
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_AR_BURST_raw.csv": "a7574d2f7086f3507beea6bbb5501de1ff4bd21830f781a4450d31ad38624465",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_AR_PEAK_raw.csv": "b053dc49828b0d949b09c755b2c959d95075863e20c12b5f9cece96cbe947425",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_BASE_raw.csv": "c08ddd5ae00a08394c01d43fdb61ee4d8d4ff603699c0ea18cdc1a7bd0720200",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_CX_NEARKO_raw.csv": "0cd423a681e85b02e28be4e8225a577f43ba28bab40eb0ded4efe8175a35dc0d",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_CX_RHO050_raw.csv": "b222cfe0eedfbd6be1f378748031ed247587d3240eb01b1ded7a80027febbb37",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_GAM050_raw.csv": "b85925e241d6c024cbf0af0718e0819e248c4510cf34b265147050ad001cf83b",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_GAM100_raw.csv": "8ff542b71195e919ec5ae6130ec07450c75262d5d8bd373fbd46d7194dba0150",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_GAM200_raw.csv": "61bd1ab0f84bc2fd1ecbed0c36058ec60ff18fb00781a4221b380799d2df62c8",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_N1000G10_raw.csv": "720eb56f964b762463c2294bf59f8c4900398e855fceee3b5188bc3ed193081d",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_N1000G20_raw.csv": "3285402fc745e77d478e9ec27fec15c3be42e0e496478c8082d9fb0be9b7656f",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_N2000G40_raw.csv": "016485a7db8c4eb4f901a747217c0ff41ac467f11526a84f6e374e1df8c7b8cf",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_N250G10_raw.csv": "a9d5c0a73da85886bbf4879dcb3083b8cece439ed32a80e06931952ea92cd0e1",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_N250G5_raw.csv": "60578331c09100390f80484299198fab0173c40f97dbbf54364f4cced534516b",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_P010_raw.csv": "f3ad614582e51a9038600922e58cde05d9d8e6161c2e937032afaf04a0f7aaae",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_P020_raw.csv": "f573857b54ba23f57fc91236678a3d83130c8a141d8cdee9e247cab3f8c8c779",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_P040_raw.csv": "f2e04e8af8135679ab59984165af5fc390be4f1b552e46f37876cecc9cf7d50d",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_P050_raw.csv": "9811babee801d32e3ccdf0e0583fce108fe3422121f6ba83e00c0d6a82ca747e",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_PL_FIELD_raw.csv": "9f022e0991807bf1ebed35625dc08a3d5c3b4f71d7cfc7611b299a169c6d9398",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_PL_UNIFORM_raw.csv": "bb089a6e80434e36fa1037e9af7bfa90f6ba5d2724e99c65c41b7d72c0df36a5",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_TAU075_raw.csv": "2c37d7aacb120bc3247192a34dac916a2293b029b4a10246297d8cb46fb63acd",
+    "evaluation/results_v5/runs/s10f-20261212T185232Z/raw/S10_TAU100_raw.csv": "17a0d206af1d724f95942f8dd46058eb67e8433a8243ad19ed316d84ed6226d4"
+  },
+  "run_id": "s10f-20261212T185232Z",
+  "schema": "s10_package_manifest_v1",
+  "seed_lists": {
+    "diagnostic": {
+      "count": 10,
+      "first": 1300,
+      "last": 1309
+    },
+    "extension": {
+      "first": 1900,
+      "last": 2299,
+      "note": "per-Cell lists in S10_Amendment_V2"
+    },
+    "final": {
+      "count": 200,
+      "first": 1700,
+      "last": 1899
+    },
+    "pilot": {
+      "count": 30,
+      "first": 1300,
+      "last": 1329
+    },
+    "repro": {
+      "count": 10,
+      "first": 1500,
+      "last": 1509
+    },
+    "smoke": {
+      "count": 3,
+      "first": 1300,
+      "last": 1302
+    }
+  },
+  "table_and_figure_scripts": {
+    "evaluation/s10/analysis/claims.py": "530312711d26bc92f9c936913d143e3daaa219af1f8fbc36e2ce757c14fc03c5",
+    "evaluation/s10/analysis/figures.py": "45ee009525a7147992b57ac14890032c5cacd1bcb8f61ec0059f2bc8855460fa",
+    "evaluation/s10/analysis/package.py": "a187974972b46b742cbafaaa7c596dfe6061f1ff45e36f63008a1e986af2ad2d",
+    "evaluation/s10/analysis/report.py": "22f518eb2ef56958a6b03bf254cf4b1d9626cd8bc5b9c4b9d1353ff3ef87ea22",
+    "evaluation/s10/analysis/tables.py": "25962bad54146e05fb448c6b850ee0f8b8273c833fa856761823bf7fbf69b2e2"
+  }
+}
