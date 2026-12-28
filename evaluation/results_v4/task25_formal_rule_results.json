@@ -1,6 +1,0 @@
-{
-  "static_success_rule_fallback_family": true,
-  "recovery_success_rule_primary_family": true,
-  "static_input": "runs/s9c-20261207T063249Z-static/static/s9c_static_primary_stats.csv",
-  "recovery_input": "runs/s9c-20261207T082806Z-recovery/reports/s9r_recovery_primary_stats.csv"
-}
