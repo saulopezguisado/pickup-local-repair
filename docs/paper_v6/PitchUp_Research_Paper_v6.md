@@ -791,7 +791,7 @@ All results come from simulation on synthetic data, and real-world validation is
 
 ## Data and code availability
 
-The code, configurations, seed lists, synthetic data, raw per-seed results, analysis scripts and dependency versions are available at https://github.com/saulopezguisado/pickup-local-repair. The README gives the command for each results table and figure. The geographic inputs include OpenStreetMap data (© OpenStreetMap contributors, ODbL) and United States Census data.
+The code, configurations, seed lists, synthetic data, raw per-seed results, analysis scripts and dependency versions are available at https://github.com/saulopezguisado/pickup-local-repair, and the README gives the command for each results table and figure. The geographic inputs include OpenStreetMap data (© OpenStreetMap contributors, ODbL) and United States Census data.
 
 ## References
 
